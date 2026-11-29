@@ -67,7 +67,12 @@ The pillars look down when the building bakes. If you move the building undernea
 
 ### Extend a cell
 
-Hover a wall cell with the building inspector and open its card. **Extend this floor out** builds a new polygon building one cell wide and one cell deep against that cell, with its floor level with the host's. **Extend from here to the roof** builds it from that floor up to the host's top floor. The extension has the host's piece sets, theme and seed. Its side against the host is a blank party wall, and it has no corner pieces, so each of its sides keeps a window. One built off an upper floor stands on **Pillars to the ground**. Select it to reshape it with its corner discs, change its stories, or turn its pillars off.
+Hover a wall cell with the building inspector and open its card. **Extend this floor out** builds a new building against that cell, with its floor level with the host's. **Extend from here to the roof** builds it from that floor up to the host's top floor. The extension has the host's piece sets, theme and seed. One built off an upper floor has no ground floor pieces and stands on **Pillars to the ground**.
+
+What it builds depends on the host:
+
+- On a tiled building, the extension is a tiled building too, the same kind you get when you duplicate the host. It joins the host the way a duplicate pushed against it does: the walls between them drop out and the roof edges meet. A tiled building is at least two cells each way, so the extension covers the hovered cell and the next one toward the middle of that wall, and stands two cells out. No pillar stands against the host's wall.
+- On a polygon building, the extension is a polygon building one cell wide and one cell deep. Polygon buildings don't join, so its side against the host is a blank party wall instead. It has no corner pieces, so each of its sides keeps a window. Select it to reshape it with its corner discs, change its stories, or turn its pillars off.
 
 ### Arcades
 
