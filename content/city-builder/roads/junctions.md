@@ -46,13 +46,15 @@ What the tool lays is ordinary roads. Edit them afterwards like any other. On a 
 
 **Interchanges.** Overpass, diamond, cloverleaf, cloverleaf with loops only, trumpet and roundabout interchange.
 
+An interchange's highway and ramps have no sidewalks. **Guardrails**, on by default, stands a steel guardrail along both edges of each on the ground. The bridge keeps its concrete parapet. A cloverleaf's rails are about 13,600 parts, so switch it off for a lighter build. The preview at the cursor never shows them.
+
 ## Change how a junction is controlled
 
 Pick **Junctions**, set **Click to** to **Control**, pick a **Type / control** and click a junction.
 
 | Option | Result |
 | --- | --- |
-| **Automatic** | The road types decide. A narrower side street that meets a road running straight through gets a give-way sign. |
+| **Automatic** | The road types decide. A narrower side street that meets a road running straight through gets a give-way sign. On a highway, a slip road that joins gets a give-way sign with no line across it, and the lanes before an exit get arrows. |
 | **Traffic signals** | Lights and a stop line on every arm. |
 | **Stop signs**, **Yield signs** | Signs on the minor arms, with a solid stop line or a broken yield line. |
 | **Uncontrolled** | No lights, signs or lines. |
