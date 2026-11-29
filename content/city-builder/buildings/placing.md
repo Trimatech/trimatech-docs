@@ -56,6 +56,14 @@ Civic buildings do the same. A larger parking lot gets more stalls, and a larger
 
 Buildings of the tiled kind join when they overlap or touch. Stack one on a roof, or push a smaller extension against a side, and the covered walls are trimmed. Set a building's `JoinBuildings` attribute to false to keep it separate.
 
+Their roof edges only meet when both roofs are at the same height, which is hard to hit by dragging. So when you move or resize a building and its roof ends up within 0.4 of a story of a building it touches, it snaps level with that roof once you let go:
+
+- A building you moved goes up or down onto the other roof.
+- A building on **Pillars to the ground** that you resized has its top face moved, so its floors and roof go level and its pillars keep their feet.
+- A building standing on the ground that you resized is left alone. Its roof only moves a whole story at a time.
+
+The snap is a separate undo step. Press Ctrl+Z once to undo the snap and keep your move.
+
 ## Color themes
 
 A building takes its wall colors from a theme: red brick, terracotta, sandstone, ochre, oxblood, moss, seafoam, powder blue, limestone, whitewash, slate or charcoal. The default, Random, lets the building's seed pick. Pin a theme in the [Building Designer](./building-designer.md).

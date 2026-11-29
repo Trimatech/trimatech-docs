@@ -65,9 +65,11 @@ Move a building up with Studio's Move tool, or set it on top of a smaller buildi
 
 The pillars look down when the building bakes. If you move the building underneath, move the lifted one a little so it re-bakes and its pillars find the new roof.
 
+With **Pillars to the ground** on, the floors hang from the top of the model's box rather than stand on its bottom. Drag the bottom face down with the Scale tool and the floors and roof stay where they are; the space under them is open, and the pillars run through it to the ground, or to the bottom of the box if nothing is under it. Set **Stories** so the extra height never becomes another floor. Extensions set it for you. Tiled buildings have **Pillars to the ground** and **Stories** too, in the Building Designer's **Grid and slabs** group.
+
 ### Extend a cell
 
-Hover a wall cell with the building inspector and open its card. **Extend this floor out** builds a new building against that cell, with its floor level with the host's. **Extend from here to the roof** builds it from that floor up to the host's top floor. The extension has the host's piece sets, theme and seed. One built off an upper floor has no ground floor pieces and stands on **Pillars to the ground**.
+Hover a wall cell with the building inspector and open its card. **Extend this floor out** builds a new building against that cell, with its floor level with the host's. **Extend from here to the roof** builds it from that floor up to the host's top floor. The extension has the host's piece sets, theme and seed. One built off an upper floor has no ground floor pieces and stands on **Pillars to the ground**. Its box ends where the host's cornice starts, and its floors hang from there, so you can drag its bottom down for longer pillars and its roof edge stays level with the host's.
 
 What it builds depends on the host:
 
