@@ -10,6 +10,18 @@ The City Generator builds a city in three steps: pick a place, pick an area, bui
 
 *Tallinn's Old Town, 520 metres across, built from its map with the Realistic bundle.*
 
+| From above | From the street |
+| :-: | :-: |
+| ![Midtown Manhattan seen from above, with the Empire State Building in the middle](../img/new-york-aerial.jpg) | ![A Manhattan avenue between towers, with crosswalks and traffic signals](../img/new-york-street.jpg) |
+
+*Midtown Manhattan, built from its map. Towers take their outlines and heights from the map.*
+
+| From above | From the street |
+| :-: | :-: |
+| ![A district of houses around a large park, seen from above](../img/liberty-park-aerial.jpg) | ![An avenue meeting a side street lined with parked cars and low apartment blocks](../img/liberty-park-street.jpg) |
+
+*Liberty Park, a district of houses and low blocks around a park.*
+
 ## Step 1: Select place
 
 Find the place one of three ways.

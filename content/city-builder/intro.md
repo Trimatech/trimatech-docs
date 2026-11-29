@@ -21,6 +21,17 @@ City Builder is a Roblox Studio plugin for making cities. You can draw one road 
 | ![Roads on terrain with an overpass, a tunnel, a roundabout and a river bridge](./img/roads-network.jpg) | ![A row of buildings from glass towers down to houses](./img/buildings-lineup.jpg) | ![Tallinn's Old Town built from its map](./img/tallinn-aerial.jpg) |
 | Draw roads that bridge, tunnel and join by themselves. | Place buildings that lay themselves out at any size. | Generate a city from a real map or from a seed. |
 
+## Whole cities
+
+![Midtown Manhattan seen from above, with the Empire State Building in the middle](./img/new-york-aerial.jpg)
+
+*Midtown Manhattan, built from its map. The building outlines and heights come from OpenStreetMap.*
+
+| Liberty Park | A generated island |
+| :-: | :-: |
+| ![A district of houses around a large park, seen from above](./img/liberty-park-aerial.jpg) | ![A city on an island with towers in the middle and houses at the rim](./img/island-city-aerial.jpg) |
+| A whole district around its park. | A layout made from a seed, ringed by sea. |
+
 ## What is in it
 
 The plugin adds one toolbar with these buttons.

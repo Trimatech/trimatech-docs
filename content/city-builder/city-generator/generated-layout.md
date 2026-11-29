@@ -43,6 +43,12 @@ Rivers and seas are dug as water on Terrain ground. Part ground lays them as fla
 
 *An organic layout of 7 by 5 blocks with a river, a coast, ponds and roundabouts.*
 
+| Island | On its streets |
+| :-: | :-: |
+| ![A city on an island with towers in the middle and houses at the rim](../img/island-city-aerial.jpg) | ![A signalized junction on the island with the downtown towers behind it](../img/island-city-street.jpg) |
+
+*A generated city with sea all round it: towers in the middle and houses at the rim.*
+
 ## Land shape
 
 With **Land** set to **Hills**, **Land shape** picks the hills.
