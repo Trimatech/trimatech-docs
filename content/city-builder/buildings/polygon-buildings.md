@@ -13,7 +13,7 @@ A polygon building stands on any outline you draw, convex or not. It borrows its
 ## Draw one
 
 1. Pick the **Polygon building** tile.
-2. Pick a **Style** and set **Stories**.
+2. Pick a **Style** and set **Stories**. Tick **Gutters and downpipes**, **Satellite dish**, **Arcade on the front** and **Pillars to the ground** as you want them. With no building selected, these boxes set up the next building you draw.
 3. Press **Start drawing polygon buildings**.
 4. Click the corners on the ground.
 5. Click the first corner again, or press **Enter** or **Space**, to build it.
@@ -34,9 +34,55 @@ Select a placed polygon building. Discs appear on its corners and on the middle 
 
 When the handle settles the building re-bakes as one undo step. An outline that crosses itself is refused. Studio's Scale tool stretches the whole outline.
 
+While a building is selected, the tile shows its own **Gutters and downpipes**, **Satellite dish**, **Arcade on the front** and **Pillars to the ground** boxes under its name. Ticking one changes that building and re-bakes it. The building inspector has the same switches: hover any wall of the building, open its card and pick **Pillars, arcade and gutters**.
+
 ## How it is built
 
 Each side gets a run of wall pieces, stretched a little along the wall so whole pieces close it. Corners close to square get the style's corner pieces, and other corners get a seam column. The building uses the style's wide and multi-storey windows, balconies, window addons and fire escapes.
+
+## Gutters, downpipes and dishes
+
+A pitched roof gets a gutter along every eave. The gutter stops where a neighbor's wall stands against the roof, as between two parts of a mapped building.
+
+Each corner of the roof may get a downpipe a little in from it, running from the ground up to the gutter. Under a flat roof the pipe ends in a rainwater head at the top of the walls. A corner gets no pipe when a door, a window or an addon is within the pipe's width plus 10 cm of it. Flat-roofed buildings over five stories get none, because towers drain inside.
+
+Some buildings get a satellite dish, high on the top floor's wall between the windows or standing on a flat roof.
+
+Turn them on or off for one building on the **Polygon building** tile while it is selected, or on the inspector card. Set how often each appears under **Gutters, pipes and dishes** in the Building Designer. **Fixture detail** picks how they are drawn. **Low detail** uses one or two parts each. The City Generator sets it from the bundle.
+
+## Overhangs and pillars
+
+A building can stand on pillars in four ways:
+
+- Lift it, or rest it on a smaller building so it sticks out past it, and turn on **Pillars to the ground**.
+- Extend a cell out with the inspector (see below).
+- Punch a hole under a floor with the inspector's **Punch a hole here**, or place a **Hole** model there. The floors over the hole get pillars or corbels.
+- Turn on an arcade. The ground floor steps back and the floors above it stand on pillars.
+
+### Pillars to the ground
+
+Move a building up with Studio's Move tool, or set it on top of a smaller building, and turn on **Pillars to the ground**. Pillars go all round its base, at the corners and no more than two wall widths apart. Each one reaches down to whatever is under it: the ground, a road or another building's roof. A building re-bakes when you move it, so its pillars follow it. No pillar is drawn where the base already sits on something, or where a pillar would straddle the edge of the building below. The tile and the inspector card both say how high the building stands above what is under it.
+
+The pillars look down when the building bakes. If you move the building underneath, move the lifted one a little so it re-bakes and its pillars find the new roof.
+
+### Extend a cell
+
+Hover a wall cell with the building inspector and open its card. **Extend this floor out** builds a new polygon building one cell wide and one cell deep against that cell, with its floor level with the host's. **Extend from here to the roof** builds it from that floor up to the host's top floor. The extension has the host's piece sets, theme and seed. Its side against the host is a blank party wall, and it has no corner pieces, so each of its sides keeps a window. One built off an upper floor stands on **Pillars to the ground**. Select it to reshape it with its corner discs, change its stories, or turn its pillars off.
+
+### Arcades
+
+**Arcade** in the Building Designer sets the ground floor back from the outline on the front, on the front and street sides, or all round. **Arcade depth (studs)** sets how far. The floors above stand on pillars along the old wall line, about two wall widths apart at most and lined up with the joints between the wall pieces above. Sides against a neighbor never get an arcade. The door moves to the arcade's back wall.
+
+### Overhangs over a hole
+
+Floors that stand out over a hole cut into a wall below are held up too. **Overhang supports** in the Building Designer or on the inspector card picks how:
+
+- **Auto** puts corbels under an overhang up to 1.5 m deep and pillars under a deeper one.
+- **Corbels** uses corbels up to 3 m.
+- **Pillars** always uses pillars.
+- **None** leaves the overhang unsupported.
+
+A pillar only stands where its whole base is clear of the floor below. It stands on whatever is under it, the ground or a lower floor's roof. An arcade always stands on pillars unless supports are **None**. Pillars collide; corbels don't.
 
 ## Holes
 
@@ -52,7 +98,8 @@ What the building does depends on where the box stands.
 
 - **A hole through an outside wall, above the ground floor.** The storeys it crosses stand on a smaller outline. They get new walls along the cut from the same style, with corner pieces where the cut turns. The storey under the cut keeps its cap row along the edge and gets a roof terrace. A hole through the top storey takes the roof with it, so the roof follows the smaller outline. Cut a corner off the top floors and the building steps down there.
 - **A balcony-sized hole in a wall.** This works the same way. The hole's back wall gets wall pieces, the storey below gives it a ledge and a low parapet, and the storey above gets a slab over it.
-- **A passage or tunnel.** A hole across the ground floor, or one inside the outline, leaves out the cells it covers. A hole that reaches deep inside is lined with walls and a ceiling.
+- **A shop recess.** A hole across the ground floor that reaches at most a wall and a half in reshapes the ground floor the same way. Its back wall gets the style's ground-floor pieces, and the floors above it get corbels or pillars (see above).
+- **A passage or tunnel.** A deeper hole across the ground floor, or one inside the outline, leaves out the cells it covers. A hole that reaches deep inside is lined with walls and a ceiling.
 - On a facade building, the walls step back around the hole the same way, with facade on its sides. On a graybox building the opening is cut exactly where the box stands.
 - Move, resize or delete the hole and the building closes up or opens to match.
 
