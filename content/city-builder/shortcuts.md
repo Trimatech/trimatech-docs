@@ -1,7 +1,7 @@
 ---
 title: Keyboard shortcuts
 sidebar_position: 10
-description: Every key the road, rail and polygon tools answer to.
+description: Every key the road, rail, polygon and cinematic tools answer to.
 ---
 
 A running tool shows its keys on a card in the corner of the viewport. **Show shortcuts panel** under Advanced settings hides the card. The keys work either way.
@@ -55,6 +55,23 @@ A running tool shows its keys on a card in the corner of the viewport. **Show sh
 | **Enter** / **Space** | Build the outline. |
 | **Backspace** | Take back the last corner. |
 | **Esc** | Clear the outline. |
+
+## Cinematic
+
+These work in the viewport while the [Cinematic](./cinematic.md) dock has a shot open.
+
+| Key | Action |
+| --- | --- |
+| Drag a dot | Move it across the ground at its height. |
+| **Shift** | While you drag a dot or handle, move it up or down. A preset's **Start**, **End** and **Looks here** dots work the same way. |
+| **Alt** | While you drag a handle, make a sharp corner at its dot. |
+| Click the path | Add a dot there. |
+| Drag the path | Bend it. |
+| Click or drag the **+** past an end | Add a dot past that end. |
+| Click a key | Select it and open its card. |
+| Drag a key | Move it along the path. |
+| Mouse wheel over a card value | Step the value up or down. |
+| Hold the right mouse button and move | While you look through the camera, save where it looks as a key. |
 
 ## Everywhere
 

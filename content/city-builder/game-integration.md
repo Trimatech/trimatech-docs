@@ -75,6 +75,33 @@ Doors on stop buildings are shut. Your game opens them.
 | `RaceGridSlot` | Each invisible `GridSlot` part behind the start line | `GridPosition` |
 | `RaceTimingGate` | The invisible `FinishLine` gate and each sector gate | `Checkpoint`. The start line is 0 and ends the lap. |
 
+## Prop Scatter
+
+Each item [Prop Scatter](./set-dressing.md) places is one Model.
+
+| Tag | On |
+| --- | --- |
+| `CityDressing` | Every placed item. |
+| `CityDressing:<Kind>` | Every placed item, by kind. The built-in kinds are `Suitcase`, `Cart`, `Stroller`, `Paper`, `Sandbag`, `SandbagWall`, `Tent`, `Dumpster`, `Wreck`, `PoliceCar`, `Cone`, `Barricade`, `Barrier` and `Ramp`. Your own models use their **Tag kind**. |
+| `CityDressing:Loose` | Loose items. |
+| `CityProp`, `CityProp:<Kind>` | Passable items, which a walk grid looks through. Solid items don't carry them. |
+
+A loose item is unanchored, and its parts are welded to one part. Its parts sit in the rule's collision group, `CityDressingLoose` by default.
+
+Each item Model carries these attributes:
+
+| Attribute | Holds |
+| --- | --- |
+| `DressingRule` | The id of the rule that placed it. |
+| `DressingItem` | The item's id, or `model:<name>` for one of your own models. |
+| `DressingVariant` | Which car a wreck or police car was made from. |
+| `DressingLoose` | Whether it is loose. |
+| `DressingGroup` | Items of one group, line, row set or ring share a value. |
+
+A part with the `DressingPlaceholder` attribute is a box standing in for a model the place's set doesn't have.
+
+The props go in a `Dressing` folder under the city, or under `CityBuilderOutput` for **Roads only (no city)**, split into 512-stud `Chunk_<x>_<z>` folders. The folder's `DressingPreset`, `DressingSeed` and `DressingCounts` attributes hold the preset, the seed and each rule's count from the run. An add-mode preset such as **Stunt jumps** fills its own folder inside `Dressing`, named after the preset and marked with a `DressingLayer` attribute.
+
 ## Buildings at runtime
 
 By default the code that bakes buildings stays in the plugin, so a published game holds only geometry. If your game resizes or re-bakes buildings while it runs, set **Generator code** to a copy in ServerStorage or ReplicatedStorage. See [generator code](./buildings/building-designer.md#generator-code).
@@ -87,6 +114,7 @@ By default the code that bakes buildings stays in the plugin, so a published gam
 | `ServerStorage.ProceduralSources` | The piece sets buildings are made from. |
 | `ServerStorage.CityBuilderStyles` | Your building styles. |
 | `ServerStorage.CityBuilderBundles` | Your bundles. |
+| `ServerStorage.CityBuilderDressing` | Your Prop Scatter presets and models. |
 | `MaterialService.CityBuilder` | Material variants the buildings use. |
 
 ## Drivable cars

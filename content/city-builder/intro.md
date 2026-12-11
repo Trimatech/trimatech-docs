@@ -43,6 +43,8 @@ The plugin adds one toolbar with these buttons.
 | **Building Designer** | Turns a placed building into your own style: pieces, colors, materials, roof. |
 | **Inspect Buildings** | Hover a placed building to see and change the piece in each cell. |
 | **Lighting** | Lighting presets and one section per effect: sun, atmosphere, clouds, color grading. |
+| **Prop Scatter** | Scatters small props over a city by rules, such as litter, sandbags, roadblocks or stunt ramps. See [Prop Scatter](./set-dressing.md). |
+| **Cinematic** | Camera shots for trailers and intros, made from presets and played in Studio or when a player joins. See [Cinematic](./cinematic.md). |
 | **Spawn Car** | Puts every drivable car on the ground in front of the camera. Press Play and walk up to one to drive. |
 
 ## At street level
@@ -56,6 +58,7 @@ The plugin adds one toolbar with these buttons.
 - New to the plugin? Follow the [quick start](./quick-start.md). It draws a road, places a building and generates a small city.
 - Building a road network by hand? Start with [drawing roads](./roads/drawing.md).
 - Want a city in a few minutes? Go to the [City Generator](./city-generator/real-place.md).
+- Filming a trailer or a game intro? Open the [Cinematic](./cinematic.md) dock.
 - Making a game on top of a generated city? Read [using a city in your game](./game-integration.md) for the tags the plugin leaves on lights, parking spaces and props.
 
 ## How the plugin treats your place
