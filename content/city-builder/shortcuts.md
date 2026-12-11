@@ -13,7 +13,7 @@ A running tool shows its keys on a card in the corner of the viewport. **Show sh
 | **C** | Switch between straight and curved roads. |
 | Hold the mouse button | Lay this one road the other way, curved or straight. |
 | Drag | Bend this road. |
-| **Shift** | Use the road type under the cursor. |
+| **Shift** | Copy the road under the cursor: its type, widths, sidewalks, guardrail and bridge. |
 | **Z** / **X** | Lower or raise the next road by one level. |
 | **Esc** | End the chain, then stop the road builder. |
 
