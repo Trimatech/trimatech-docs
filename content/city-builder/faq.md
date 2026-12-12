@@ -30,6 +30,8 @@ You edited a building or the road layout by hand, and the plugin will not overwr
 
 Read the message by the cursor. Most refusals are about room: a rail bend under 40 studs, or a layout that would cross other roads. Steep roads warn and build anyway.
 
+Roads reach up to 32,000 studs in every direction from the first road in the place. Past that the message says the road is too far from the place's other roads.
+
 ### Roads look wrong after a plugin update
 
 Press **Rebuild all roads** once. It lays every road again with the current code.
