@@ -48,11 +48,11 @@ While you draw a road onto a bridge, the tip by the cursor names the bridge it b
 
 ### Mesh bridges
 
-Tick **Mesh bridge** before you draw, and the bridge is built as a few meshes instead of a part per block: usually one each for the steel, the concrete, the cables, and the beams that cross over the road. Cables and the beams over the road don't collide, so nothing can block the way under them. Each beam or cable runs as one piece through its joints, and faces hidden inside another block or under the ground are left out. That cuts the triangles by a quarter to a half, depending on the type. The tip by the cursor then shows the mesh count and about how many triangles they hold.
+Tick **Mesh bridge** before you draw, and the bridge is built as a few meshes instead of a part per block. It makes one mesh for each color and material, and keeps the parts you can walk on apart from the parts you can't. Cables, hangers and the beams that cross over the road don't collide, so nothing can block the way under them. Each beam or cable runs as one piece through its joints, and faces hidden inside another block or under the ground are left out. That cuts the triangles by about a third. The tip by the cursor then shows the mesh count and about how many triangles they hold.
 
 To switch a bridge you already built, click the disc over its deck with the Edit tool and pick **Mesh bridge**. This works in a Parts road network too, so you can keep roads as parts and only make the bridges meshes.
 
-A mesh made in Studio has to be uploaded before you save the place, the same as a mesh road. While some wait, an **Upload** button shows under the **Mesh bridge** box. See [uploading meshes](./drawing.md). If Roblox refuses a mesh, the bridge is built from parts and counted under **Road settings** as needing a rebuild, which tries the meshes again.
+A mesh made in Studio has to be uploaded before you save the place, the same as a mesh road. While some wait, an **Upload** button shows under the **Mesh bridge** box. See [mesh roads](./drawing.md#mesh-roads). If Roblox refuses a mesh, the bridge is built from parts and counted under **Road settings** as needing a rebuild, which tries the meshes again.
 
 With **Bridge water** on, a road drawn across water climbs to a bridge deck and comes back down by itself. With it off, the road is refused until you raise it with Level.
 

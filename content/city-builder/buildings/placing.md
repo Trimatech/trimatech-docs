@@ -14,10 +14,14 @@ The **Buildings** tile holds the catalog. Buildings are grouped on shelves by wh
 
 1. Pick the **Buildings** tile.
 2. Click a building on a shelf. A ghost follows the mouse.
-3. Click to place it. Keep clicking to place more.
-4. Press **Stop placing**, or **Esc**.
+3. Click to place it. The new building is selected, Studio's Scale tool is picked, and the **Building Settings** pane opens with its settings.
+4. Click a building on a shelf again to place another one.
+
+Press **Stop placing**, or **Esc**, to put the ghost away without placing it.
 
 Each ghost rolls its own color theme, so a street built from one entry does not come out in one color. What the ghost shows is what the click places.
+
+Bring the ghost close to a road and it snaps beside it, facing the road. Its base goes level with the sidewalk in front of it, so the door opens onto the sidewalk, even on a hill. On a side with no sidewalk it goes level with the edge of the road. Next to a bridge or a tunnel it stands on the ground under it instead.
 
 ## What is on the shelves
 
@@ -51,6 +55,18 @@ Select a building and use Studio's Scale tool.
 ![One brick building at four sizes](../img/buildings-resize.jpg)
 
 Civic buildings do the same. A larger parking lot gets more stalls, and a larger park gets more trees.
+
+## Building Settings
+
+**Building Settings** is a pane that **Inspect Buildings** on the toolbar opens. Placing a building opens it too. It shows every setting of the building you selected, and a change there rebuilds that building. Select a group of buildings, like a **BuildingParts** model, and a change goes to every building in it at once. See [the Building Designer](./building-designer.md#inspect) for more.
+
+At the top of the pane are up to three buttons. Each one shows only when it can do something for the buildings you picked:
+
+- **Rebuild** builds buildings of a generated city again with that city's settings. Use it on a city building that lost its settings or came from an older version of the plugin.
+- **Flatten** keeps only the outside walls of a Facade tower made of parts.
+- **Mesh** turns Facade buildings into a few meshes.
+
+A mesh made in Studio is lost if you save the place before uploading it. Press the **Upload** button in the pane before you save, or turn on **Auto-upload building meshes** in the City Generator so new building meshes upload by themselves.
 
 ## Join buildings
 

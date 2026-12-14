@@ -56,7 +56,7 @@ A style shows up in three places: on its entry's shelf in the City Builder dock,
 
 ## Inspect
 
-Pick the **Inspect** tile, or press **Inspect Buildings** on the toolbar, and press **Start inspecting**.
+Press **Inspect Buildings** on the toolbar. Press it again to stop. Placing a building turns it on too.
 
 Hover a placed building and rest the mouse on a cell. A card opens that names the piece in that cell, and the highlight follows the wall. Change the piece from the card, for example a window for a door.
 
@@ -64,7 +64,7 @@ Hover a placed building and rest the mouse on a cell. A card opens that names th
 
 *The card for one cell. **Pick a piece** swaps the piece, and **Punch a hole here** cuts the cell out.*
 
-While Inspect is on, a **Building Settings** pane opens on the left. It shows every setting of the building you last selected in Studio or rested the mouse on, in the same groups as the designer's **Building settings**, each with its tooltip. **Find** at the top narrows them to the settings whose name, tooltip or options hold every word you type. A change there changes that building only: it is not saved into its style. **Open in Building Designer** loads the building in the designer for everything else. Closing the pane leaves Inspect on, and turning Inspect off closes it.
+While Inspect is on, a **Building Settings** pane opens on the left. It shows every setting of the building you last selected in Studio or rested the mouse on, in the same groups as the designer's **Building settings**, each with its tooltip. **Find** at the top narrows them to the settings whose name, tooltip or options hold every word you type. A change there is not saved into the building's style. It changes only the buildings you picked. Pick a group, like a **BuildingParts** model, and it changes every building in it at once. **Open in Building Designer** loads the building in the designer for everything else. Closing the pane leaves Inspect on, and turning Inspect off closes it.
 
 Buildings placed before cell editing existed need a refresh first. Load the building in the designer and press **Update building generator**.
 

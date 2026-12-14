@@ -58,6 +58,15 @@ In every mode the [bundle](./bundles.md) still picks building types, plants, str
 
 ![A gas station stop with its canopy, pumps and price sign on a street corner](../img/stop-gas-station.jpg)
 
+### Facade buildings as meshes
+
+With **Build as** on **Facade**, two more rows show:
+
+- **Build with** picks **Parts** or **Mesh**. Parts keep each building editable. Mesh joins each building's outside faces into a few meshes, which is far fewer parts. Switch it after a build and **Change buildings** turns the city's buildings into meshes, or back into parts, where they stand.
+- **Auto-upload building meshes** uploads new building meshes to your Roblox account as they are made, from the City Generator and from the **Building Settings** pane.
+
+A mesh made in Studio is lost if you save the place before uploading it. With auto-upload off, an **Upload** button shows at the end of the **Buildings** group while some wait. To make only some buildings meshes, select them and press **Mesh** in the [Building Settings pane](../buildings/placing.md#building-settings).
+
 *A gas station from **Game stops**, with its driveways cut into the curb.*
 
 ### Change buildings
@@ -69,6 +78,8 @@ After a build, change one of these settings and **Change buildings** appears at 
 **Style** sets the materials of the city's streets, and **Build with** picks parts or meshes. After a build, **Change roads** applies a new style to the city.
 
 Roads built as meshes have to be uploaded before the place is saved. See [mesh roads](../roads/drawing.md#mesh-roads).
+
+**Road round the city** lays a road all the way round a city from the map, just inside its edge. Every street that leaves the city ends on it in a junction, so they all join up instead of stopping at the edge. Pick its size, from **2 lanes** to a **4-lane boulevard**, or **Auto** to match the widest street that leaves the city, up to 4 lanes. No buildings go outside it, and a wall from **Walls** can still stand round it. A [generated layout](./generated-layout.md) doesn't have this row. Its own **Ring road** option makes the outer streets four-lane avenues instead.
 
 ## Props
 

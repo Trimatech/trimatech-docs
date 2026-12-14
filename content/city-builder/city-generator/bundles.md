@@ -19,7 +19,7 @@ A bundle is the kit a city is built from. It holds:
 | **Realistic** | Houses, blocks and towers with kit facades, service buildings, forest trees, gardens around the houses, graded lots. |
 | **Cartoony** | Part-built buildings in bright themes, low-poly gardens, round trees, plinths. |
 | **Low detail** | Plain part-built buildings, sparse trees, no gardens or street furniture. |
-| **Breakable** | Realistic, with every generated building baked to be knocked down: hollow, cut into chunks of storeys and wall panels, each part marked for a game to read. See [breakable buildings](../game-integration.md#breakable-buildings). |
+| **Breakable** | Realistic, with its buildings baked to be knocked down: hollow, cut into chunks of stories and wall panels, each part marked for a game to read. Only polygon buildings break this way. See [breakable buildings](../game-integration.md#breakable-buildings). |
 
 | Realistic | Cartoony | Low detail |
 | :-: | :-: | :-: |
@@ -61,6 +61,8 @@ Street lights, bus stops, traffic signals and road signs stand on the roads, so 
 | **Grade** | The terrain under each lot is levelled and banked. |
 | **Plinth** | A solid base under each building. **Plinth depth** is how far it reaches below the lowest ground beside it. **Plinth looks like the selected part** copies a part's look. |
 | **Straight on the ground** | Each building sinks into its uphill side. |
+
+On **Grade**, a polygon building stands on a plinth of its own: its **Plinth depth (studs)** setting, in Concrete of the building's own slab color. Change it or set it to 0 for one building in the **Building Settings** pane. Square buildings and kit models still stand on plinths in the bundle's look.
 
 ### Wall
 

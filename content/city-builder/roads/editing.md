@@ -31,6 +31,7 @@ Point at a road and dots appear on it. Each dot sets one thing when you drag it.
 | Chevrons | White | A painted gore between two lanes. Hold **Shift** to set it along the whole road. |
 | Left-right arrows | Teal | Where the road meets a junction: centered, or with one curb lined up with the road across. |
 | Flag disc | Violet | How a dead end finishes. |
+| Bridge disc | Violet | A bridge. The disc floats over its deck. Click it to pick another bridge type, a **Color** for its towers, cables, arches or truss, or **Mesh bridge** to build it as a few meshes. See [Bridges](./heights.md#bridges). |
 | Walking figure disc | Violet | A junction's crosswalk. Drag it along the road to move the crosswalk, click it to turn it off or on, or to add a stop or yield line. See [Junction crosswalks and lines](#junction-crosswalks-and-lines). |
 | Stop disc | Violet | A junction's stop or yield line. Drag it along the road to move the line, click it to change its kind or remove it. |
 | Target disc | Violet | A junction's traffic light. Drag it to stand the light elsewhere near its corner, click it to take it out or put it back. |

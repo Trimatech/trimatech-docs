@@ -38,7 +38,7 @@ The plugin adds one toolbar with these buttons.
 
 | Button | What it opens |
 | --- | --- |
-| **City Builder** | The main dock. Its tool tiles are Roads, Rails, Buildings, Polygon building and Inspect. |
+| **City Builder** | The main dock. Its tool tiles are Roads, Rails, Buildings and Polygon building. |
 | **City Generator** | Builds a city from OpenStreetMap or from a layout made by a seed. |
 | **Building Designer** | Turns a placed building into your own style: pieces, colors, materials, roof. |
 | **Inspect Buildings** | Hover a placed building to see and change the piece in each cell. Its settings open in a pane on the left. |

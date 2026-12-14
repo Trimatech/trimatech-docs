@@ -62,11 +62,34 @@ Game stops are plain Models in the city's `Stops` folder.
 | `SpotBay` | A car service's invisible bay over the curb lane. |
 | `CitySpot`, `CitySpot:<Kind>` | The building behind the stop. |
 
-Doors on stop buildings are shut. Your game opens them.
+Doors on stop buildings are shut. Your game opens them. See [Doors](#doors).
 
 ![A police station stop with two patrol cars parked in its yard](./img/stop-police.jpg)
 
 *A police station stop. Its patrol bays are tagged `ParkingSpot:Police`.*
+
+## Doors
+
+The doors of game stops, and the front and roof doors of a building with a [walkable interior](./buildings/polygon-buildings.md#walkable-interiors), are Models tagged `SpotDoor`. The plugin never moves them. Your game does.
+
+| On the door Model | Holds |
+| --- | --- |
+| `PrimaryPart` | An invisible part named `Hinge`. The door's pivot is its hinge. |
+| `DoorKind` | `Swing`, `Slide` or `Overhead`. Interior doors are always `Swing`. |
+| `DoorOpen` | A CFrame: how the pivot moves to open. Open pivot = shut pivot * `DoorOpen`. |
+| `DoorIsOpen` | Whether the door was built standing open. |
+
+This opens a door that is shut:
+
+```lua
+local function open(door)
+    if door:GetAttribute("DoorIsOpen") then return end
+    door:PivotTo(door:GetPivot() * door:GetAttribute("DoorOpen"))
+    door:SetAttribute("DoorIsOpen", true)
+end
+```
+
+To shut it again, use `door:GetAttribute("DoorOpen"):Inverse()` instead.
 
 ## Race tracks
 
@@ -108,7 +131,9 @@ By default the code that bakes buildings stays in the plugin, so a published gam
 
 ## Breakable buildings
 
-A polygon building with **Breakable** on (every generated building in the Breakable bundle) is baked for a game that knocks it down. It is hollow. Its walls are one stud thick and split into panels of at most **BreakablePanel** studs, on whole window bays. Floor slabs sit at every chunk of **BreakableStoreys** storeys (about 60 studs when it is 0), and no part reaches across a chunk, so a building that falls lands as floors and wall panels.
+A polygon building with **Breakable** on is baked for a game that knocks it down. The **Breakable** bundle turns it on for the city's buildings. Only polygon buildings come apart this way, so kit models and square buildings in that bundle stay whole.
+
+A breakable building is hollow. Its walls are one stud thick and split into panels no longer than **Longest wall panel** (the `BreakablePanel` attribute), on whole window bays. A floor slab sits at every chunk of **Stories per chunk** stories (`BreakableStoreys`; 0 picks about 60 studs). No part reaches across a chunk, so a building that falls lands as floors and wall panels.
 
 The bake marks what a game needs to cut it and dress the holes, so the game does not have to guess. The marks are version 1.
 
@@ -117,9 +142,9 @@ On the bake's `Facade` folder:
 | Attribute | Meaning |
 | --- | --- |
 | `BreakVersion` | `1`. |
-| `StoreyHeight` | Studs per storey. |
-| `GroundY` | World height of the ground storey's floor. Storey `n` starts `n` storeys above it. |
-| `ChunkStoreys` | Storeys per chunk. |
+| `StoreyHeight` | Studs per story. |
+| `GroundY` | World height of the ground story's floor. Story `n` starts `n` stories above it. |
+| `ChunkStoreys` | Stories per chunk. |
 | `BayWidth` | Studs per window bay along a wall. |
 
 On each part:
@@ -128,10 +153,10 @@ On each part:
 | --- | --- | --- |
 | `Role` | Every part | `wall`, `floor`, `roof` or `trim`. |
 | `Floor` | Every part | The chunk it belongs to, counted from 0 at the ground. |
-| `StoreyFrom`, `StoreyTo` | Walls | The storeys it covers, `StoreyTo` not included. |
+| `StoreyFrom`, `StoreyTo` | Walls | The stories it covers, `StoreyTo` not included. |
 | `BayOffset` | Walls | Where its first window bay starts, in bays from its -X end. Cut a wall there and every `BayWidth` studs on, and the windows stay in step. |
 | `Section`, `Panel` | Walls | The outline edge it stands on, and its place along that edge. |
-| `Storey` | Floors and roofs | The storey the slab is the floor of. A roof's is the storey it would carry. |
+| `Storey` | Floors and roofs | The story the slab is the floor of. A roof's is the story it would carry. |
 
 A wall's `LookVector` points out of the building, so its back face is inside. The window texture is on every face of a wall, the inside too. A game that opens a hole sees it from inside, and can cover the back face where the hole shows.
 

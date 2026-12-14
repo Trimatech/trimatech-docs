@@ -4,7 +4,7 @@ sidebar_position: 2
 description: Draw a building on any outline, reshape it by its corners, and cut holes through it.
 ---
 
-A polygon building stands on any outline you draw, convex or not. It borrows its walls, storey height and roof from one of the catalog's buildings.
+A polygon building stands on any outline you draw, convex or not. It borrows its walls, story height and roof from one of the catalog's buildings.
 
 ![Tallinn's Old Town, where every building stands on its mapped outline](../img/tallinn-aerial.jpg)
 
@@ -13,10 +13,11 @@ A polygon building stands on any outline you draw, convex or not. It borrows its
 ## Draw one
 
 1. Pick the **Polygon building** tile.
-2. Pick a **Style** and set **Stories**. Tick **Gutters and downpipes**, **Satellite dish**, **Arcade on the front** and **Pillars to the ground** as you want them. With no building selected, these boxes set up the next building you draw.
-3. Press **Start drawing polygon buildings**.
-4. Click the corners on the ground.
-5. Click the first corner again, or press **Enter** or **Space**, to build it.
+2. Set **Stories**, then click a style tile. Drawing starts right away. You don't need to press **Start drawing polygon buildings**.
+3. Click the corners on the ground.
+4. Click the first corner again, or press **Enter** or **Space**, to build it.
+
+To change gutters, satellite dishes, an arcade or pillars, draw the building first. Then select it and change them in the **Building Settings** pane, which **Inspect Buildings** on the toolbar opens.
 
 <img src={require("../img/dock-polygon.png").default} alt="The Polygon building tile with the Style and Stories rows and the shelves the style is picked from" width="380" />
 
@@ -34,11 +35,11 @@ Select a placed polygon building. Discs appear on its corners and on the middle 
 
 When the handle settles the building re-bakes as one undo step. An outline that crosses itself is refused. Studio's Scale tool stretches the whole outline.
 
-While a building is selected, the tile shows its own **Gutters and downpipes**, **Satellite dish**, **Arcade on the front** and **Pillars to the ground** boxes under its name. Ticking one changes that building and re-bakes it. The building inspector has the same switches: hover any wall of the building, open its card and pick **Pillars, arcade and gutters**.
+To change a placed building's gutters, dish, arcade or pillars, select it and use the **Building Settings** pane. The building inspector has the same switches: hover any wall of the building, open its card and pick **Pillars, arcade and gutters**.
 
 ## How it is built
 
-Each side gets a run of wall pieces, stretched a little along the wall so whole pieces close it. Corners close to square get the style's corner pieces, and other corners get a seam column. The building uses the style's wide and multi-storey windows, balconies, window addons and fire escapes.
+Each side gets a run of wall pieces, stretched a little along the wall so whole pieces close it. Corners close to square get the style's corner pieces, and other corners get a seam column. The building uses the style's wide and multi-story windows, balconies, window addons and fire escapes.
 
 ## Gutters, downpipes and dishes
 
@@ -48,7 +49,7 @@ Each corner of the roof may get a downpipe a little in from it, running from the
 
 Some buildings get a satellite dish, high on the top floor's wall between the windows or standing on a flat roof.
 
-Turn them on or off for one building on the **Polygon building** tile while it is selected, or on the inspector card. Set how often each appears under **Gutters, pipes and dishes** in the Building Designer. **Fixture detail** picks how they are drawn. **Low detail** uses one or two parts each. The City Generator sets it from the bundle.
+Turn them on or off for one building in the **Building Settings** pane, or on the inspector card. Set how often each appears under **Gutters, pipes and dishes** in the Building Designer. **Fixture detail** picks how they are drawn. **Low detail** uses one or two parts each. The City Generator sets it from the bundle.
 
 ## Overhangs and pillars
 
@@ -61,7 +62,7 @@ A building can stand on pillars in four ways:
 
 ### Pillars to the ground
 
-Move a building up with Studio's Move tool, or set it on top of a smaller building, and turn on **Pillars to the ground**. Pillars go all round its base, at the corners and no more than two wall widths apart. Each one reaches down to whatever is under it: the ground, a road or another building's roof. A building re-bakes when you move it, so its pillars follow it. No pillar is drawn where the base already sits on something, or where a pillar would straddle the edge of the building below. The tile and the inspector card both say how high the building stands above what is under it.
+Move a building up with Studio's Move tool, or set it on top of a smaller building, and turn on **Pillars to the ground**. Pillars go all round its base, at the corners and no more than two wall widths apart. Each one reaches down to whatever is under it: the ground, a road or another building's roof. A building re-bakes when you move it, so its pillars follow it. No pillar is drawn where the base already sits on something, or where a pillar would straddle the edge of the building below. The inspector card says how high the building stands above what is under it.
 
 The pillars look down when the building bakes. If you move the building underneath, move the lifted one a little so it re-bakes and its pillars find the new roof.
 
@@ -104,26 +105,37 @@ The front and roof doors are tagged **SpotDoor**, the same tag the game stops us
 
 A footprint too small for the stair core opens the ground floor only and leaves the stories above solid. The core is about 13 studs wide and 17 to 27 long, depending on the story height, with 3 studs clear in front of it. A building that a passage or a hole model runs through stays solid. The Output window says which of the two happened.
 
+## Breakable buildings
+
+**Breakable**, in the Building Designer's **Graybox and flat facade** group, builds a polygon building that a game can knock down. It turns **Flat facade** on by itself. The building is hollow and comes apart in floors and wall panels:
+
+- **Stories per chunk** sets how many stories break off together. 0 picks about 60 studs' worth.
+- **Longest wall panel (studs)** sets the longest piece a wall splits into. The cuts fall between windows.
+
+Each part carries `Role` and `Floor` attributes, so your game knows what it is and which chunk it belongs to. See [breakable buildings](../game-integration.md#breakable-buildings) for the full list.
+
+A breakable building has no walkable interior, even with **Walkable interior** on, since it is hollow in its own way. In graybox mode **Breakable** does nothing. The City Generator's **Breakable** bundle turns it on for the city's buildings.
+
 ## Holes
 
 A **Hole** model subtracts its box from the buildings it touches. Place one on a building, or move one into it, and the building re-bakes with the opening.
 
 | Before | With a Hole model |
 | :-: | :-: |
-| ![A five-storey brick building](../img/hole-before.jpg) | ![The same building with a two-storey passage cut through it](../img/hole-after.jpg) |
+| ![A five-story brick building](../img/hole-before.jpg) | ![The same building with a two-story passage cut through it](../img/hole-after.jpg) |
 
 *The red box is the Hole model. The building re-bakes around it and lines the passage with walls.*
 
 What the building does depends on where the box stands.
 
-- **A hole through an outside wall, above the ground floor.** The storeys it crosses stand on a smaller outline. They get new walls along the cut from the same style, with corner pieces where the cut turns. The storey under the cut keeps its cap row along the edge and gets a roof terrace. A hole through the top storey takes the roof with it, so the roof follows the smaller outline. Cut a corner off the top floors and the building steps down there.
-- **A balcony-sized hole in a wall.** This works the same way. The hole's back wall gets wall pieces, the storey below gives it a ledge and a low parapet, and the storey above gets a slab over it.
+- **A hole through an outside wall, above the ground floor.** The stories it crosses stand on a smaller outline. They get new walls along the cut from the same style, with corner pieces where the cut turns. The story under the cut keeps its cap row along the edge and gets a roof terrace. A hole through the top story takes the roof with it, so the roof follows the smaller outline. Cut a corner off the top floors and the building steps down there.
+- **A balcony-sized hole in a wall.** This works the same way. The hole's back wall gets wall pieces, the story below gives it a ledge and a low parapet, and the story above gets a slab over it.
 - **A shop recess.** A hole across the ground floor that reaches at most a wall and a half in reshapes the ground floor the same way. Its back wall gets the style's ground-floor pieces, and the floors above it get corbels or pillars (see above).
 - **A passage or tunnel.** A deeper hole across the ground floor, or one inside the outline, leaves out the cells it covers. A hole that reaches deep inside is lined with walls and a ceiling.
 - On a facade building, the walls step back around the hole the same way, with facade on its sides. On a graybox building the opening is cut exactly where the box stands.
 - Move, resize or delete the hole and the building closes up or opens to match.
 
-The sides of a hole move to the nearest joint between wall pieces, at most half a piece, so the new walls line up with the storeys under them. Some styles use windows three storeys tall for their middle floors, Brick Shopfront among them. If a hole cuts through only one or two storeys, those windows don't fit, so the new walls get the style's plain one-storey pieces.
+The sides of a hole move to the nearest joint between wall pieces, at most half a piece, so the new walls line up with the stories under them. Some styles use windows three stories tall for their middle floors, Brick Shopfront among them. If a hole cuts through only one or two stories, those windows don't fit, so the new walls get the style's plain one-story pieces.
 
 Use a hole for a gateway to a courtyard or a street-level passage. Generated cities do this themselves: where a block's buildings close in its courtyard, one or two of them get a passage named Tunnel.
 
