@@ -64,6 +64,18 @@ Their roof edges only meet when both roofs are at the same height, which is hard
 
 The snap is a separate undo step. Press Ctrl+Z once to undo the snap and keep your move.
 
+## Shape the ground under a building
+
+A building placed on a hill leaves Terrain poking through its floor or gaps under its walls. Select the building and use **Ground** in the **Building Settings** pane:
+
+- **Level the ground** flattens the Terrain under the building and slopes it back to the hill around it.
+- **Stand on a plinth** cuts away only the ground above the base. A stone plinth fills down to the lowest ground under the building.
+- **Leave as is** puts the ground back the way it was.
+
+**Height** moves the building onto the ground first: its **Lowest ground**, the **Middle of the ground** or its **Highest ground**. **Where it stands** keeps the height you placed it at. **Slope width** sets how wide the slope back to the hill is; 0 makes a sharp step.
+
+Each choice reshapes the ground at once, so try them in turn to see which looks best. Every change starts from the ground as it was and is one undo step. Move or resize the building and its ground follows, as an undo step of its own. Deleting a building leaves its ground shaped.
+
 ## Color themes
 
 A building takes its wall colors from a theme: red brick, terracotta, sandstone, ochre, oxblood, moss, seafoam, powder blue, limestone, whitewash, slate or charcoal. The default, Random, lets the building's seed pick. Pin a theme in the [Building Designer](./building-designer.md).
