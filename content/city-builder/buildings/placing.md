@@ -66,7 +66,9 @@ The snap is a separate undo step. Press Ctrl+Z once to undo the snap and keep yo
 
 ## Shape the ground under a building
 
-A building placed on a hill leaves Terrain poking through its floor or gaps under its walls. Select the building and use **Ground** in the **Building Settings** pane:
+A building you place levels the Terrain under it, at the height you placed it, so no hill pokes through its floor and no gap shows under its walls. One Ctrl+Z takes away the building and its leveled ground together. Gardens, holes, parks and parking lots leave the ground as it is, and so does a building placed where there is no Terrain.
+
+To change how the ground fits, select the building and use **Ground** in the **Building Settings** pane:
 
 - **Level the ground** flattens the Terrain under the building and slopes it back to the hill around it.
 - **Stand on a plinth** cuts away only the ground above the base. A stone plinth fills down to the lowest ground under the building.
