@@ -30,6 +30,30 @@ A road far enough above the ground stands on a deck with piers. You do not pick 
 
 **Auto, by span** is the default. A road raised over land stays a deck on piers, however long it runs: over flat ground, across a dry valley or over another road. Arches, cable-stayed and suspension bridges only go up where the road crosses water. There Auto measures the span as the water plus 24 studs of each bank and picks by its length: a beam under 100 studs, an arch to 260, cable-stayed to 700, suspension past that. On a long raised road that crosses a stream, only the stream gets the bridge, and the rest of the road stays on piers. Pick a type yourself and the road builds it over land too. The [Edit](./editing.md) tool's violet bridge disc changes the type of a road you already drew.
 
+### Light bridges
+
+Big bridges take a lot of parts. A long steel arch can take over 300. Each of these types has a light version built from far fewer:
+
+| Type | Light version | Parts over a 240-stud gap |
+| --- | --- | --- |
+| Steel arch | **Light arch**: 8 straight pieces per arch and a few hangers | about 160 → about 50 |
+| Steel truss | **Light truss**: a zigzag truss with no upright posts | about 90 → about 50 |
+| Cable-stayed | **Light cable-stayed**: 3 parallel cables each way | about 50 → about 30 |
+
+A plain **Beam on piers** is lightest of all, at around a dozen.
+
+**Auto, fewer parts** picks by the span the same way Auto does, but from the light types: a light arch up to 260 studs and light cable-stayed up to 700.
+
+While you draw a road onto a bridge, the tip by the cursor names the bridge it builds and about how many parts it takes. Press **B** to switch to the next type. The tip names the type for a moment, and the number changes. The count covers piers, beams, railings and steelwork, not the road surface on the deck, which is the same for every type.
+
+### Mesh bridges
+
+Tick **Mesh bridge** before you draw, and the bridge is built as a few meshes instead of a part per block: usually one each for the steel, the concrete, the cables, and the beams that cross over the road. Cables and the beams over the road don't collide, so nothing can block the way under them. Each beam or cable runs as one piece through its joints, and faces hidden inside another block or under the ground are left out. That cuts the triangles by a quarter to a half, depending on the type. The tip by the cursor then shows the mesh count and about how many triangles they hold.
+
+To switch a bridge you already built, click the disc over its deck with the Edit tool and pick **Mesh bridge**. This works in a Parts road network too, so you can keep roads as parts and only make the bridges meshes.
+
+A mesh made in Studio has to be uploaded before you save the place, the same as a mesh road. While some wait, an **Upload** button shows under the **Mesh bridge** box. See [uploading meshes](./drawing.md). If Roblox refuses a mesh, the bridge is built from parts and counted under **Road settings** as needing a rebuild, which tries the meshes again.
+
 With **Bridge water** on, a road drawn across water climbs to a bridge deck and comes back down by itself. With it off, the road is refused until you raise it with Level.
 
 ## Tunnels

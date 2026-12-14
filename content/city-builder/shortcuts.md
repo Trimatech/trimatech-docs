@@ -15,6 +15,7 @@ A running tool shows its keys on a card in the corner of the viewport. **Show sh
 | Drag | Bend this road. |
 | **Shift** | Copy the road under the cursor: its type, widths, sidewalks, guardrail and bridge. |
 | **Z** / **X** | Lower or raise the next road by one level. |
+| **B** | Switch to the next bridge type. |
 | **Esc** | End the chain, then stop the road builder. |
 
 ## Roads: Edit
