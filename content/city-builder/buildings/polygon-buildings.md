@@ -91,6 +91,19 @@ Floors that stand out over a hole cut into a wall below are held up too. **Overh
 
 A pillar only stands where its whole base is clear of the floor below. It stands on whatever is under it, the ground or a lower floor's roof. An arcade always stands on pillars unless supports are **None**. Pillars collide; corbels don't.
 
+## Walkable interiors
+
+**Walkable interior** in the Building Designer's **Outline and entrance** group hollows a polygon building out so players can go in. It works in piece, facade and graybox mode.
+
+- Every story gets a floor that runs out to the building's own walls. Inside, you see the backs of the wall pieces or the facade.
+- A stair core runs up through the floors: two flights per story with a landing between them, open to the room on each floor. It goes against a wall of the top story, as far from the front door as it fits.
+- Under a flat roof the stair carries on up through a small bulkhead with a door out onto the roof. Under a pitched roof it stops at the top floor, which gets a ceiling. **Stairs up to the roof** turns the bulkhead off for a flat roof too. The house buildings, whose top row is a sloped roof, come with it off.
+- The front door opens. In piece mode it is the entrance piece's own door, hinged at its outer edge, when the set's door parts can be told apart; otherwise a plain door stands just behind the piece.
+
+The front and roof doors are tagged **SpotDoor**, the same tag the game stops use, for a game to swing. **Doors shut** builds them closed, so players stay out until the game opens them. **Doors open** builds them standing open. The plugin never moves them.
+
+A footprint too small for the stair core opens the ground floor only and leaves the stories above solid. The core is about 13 studs wide and 17 to 27 long, depending on the story height, with 3 studs clear in front of it. A building that a passage or a hole model runs through stays solid. The Output window says which of the two happened.
+
 ## Holes
 
 A **Hole** model subtracts its box from the buildings it touches. Place one on a building, or move one into it, and the building re-bakes with the opening.

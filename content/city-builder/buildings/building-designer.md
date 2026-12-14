@@ -64,6 +64,8 @@ Hover a placed building and rest the mouse on a cell. A card opens that names th
 
 *The card for one cell. **Pick a piece** swaps the piece, and **Punch a hole here** cuts the cell out.*
 
+While Inspect is on, a **Building Settings** pane opens on the left. It shows every setting of the building you last selected in Studio or rested the mouse on, in the same groups as the designer's **Building settings**, each with its tooltip. **Find** at the top narrows them to the settings whose name, tooltip or options hold every word you type. A change there changes that building only: it is not saved into its style. **Open in Building Designer** loads the building in the designer for everything else. Closing the pane leaves Inspect on, and turning Inspect off closes it.
+
 Buildings placed before cell editing existed need a refresh first. Load the building in the designer and press **Update building generator**.
 
 ## Generator code

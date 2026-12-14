@@ -19,6 +19,7 @@ A bundle is the kit a city is built from. It holds:
 | **Realistic** | Houses, blocks and towers with kit facades, service buildings, forest trees, gardens around the houses, graded lots. |
 | **Cartoony** | Part-built buildings in bright themes, low-poly gardens, round trees, plinths. |
 | **Low detail** | Plain part-built buildings, sparse trees, no gardens or street furniture. |
+| **Breakable** | Realistic, with every generated building baked to be knocked down: hollow, cut into chunks of storeys and wall panels, each part marked for a game to read. See [breakable buildings](../game-integration.md#breakable-buildings). |
 
 | Realistic | Cartoony | Low detail |
 | :-: | :-: | :-: |

@@ -106,6 +106,37 @@ The props go in a `Dressing` folder under the city, or under `CityBuilderOutput`
 
 By default the code that bakes buildings stays in the plugin, so a published game holds only geometry. If your game resizes or re-bakes buildings while it runs, set **Generator code** to a copy in ServerStorage or ReplicatedStorage. See [generator code](./buildings/building-designer.md#generator-code).
 
+## Breakable buildings
+
+A polygon building with **Breakable** on (every generated building in the Breakable bundle) is baked for a game that knocks it down. It is hollow. Its walls are one stud thick and split into panels of at most **BreakablePanel** studs, on whole window bays. Floor slabs sit at every chunk of **BreakableStoreys** storeys (about 60 studs when it is 0), and no part reaches across a chunk, so a building that falls lands as floors and wall panels.
+
+The bake marks what a game needs to cut it and dress the holes, so the game does not have to guess. The marks are version 1.
+
+On the bake's `Facade` folder:
+
+| Attribute | Meaning |
+| --- | --- |
+| `BreakVersion` | `1`. |
+| `StoreyHeight` | Studs per storey. |
+| `GroundY` | World height of the ground storey's floor. Storey `n` starts `n` storeys above it. |
+| `ChunkStoreys` | Storeys per chunk. |
+| `BayWidth` | Studs per window bay along a wall. |
+
+On each part:
+
+| Attribute | On | Meaning |
+| --- | --- | --- |
+| `Role` | Every part | `wall`, `floor`, `roof` or `trim`. |
+| `Floor` | Every part | The chunk it belongs to, counted from 0 at the ground. |
+| `StoreyFrom`, `StoreyTo` | Walls | The storeys it covers, `StoreyTo` not included. |
+| `BayOffset` | Walls | Where its first window bay starts, in bays from its -X end. Cut a wall there and every `BayWidth` studs on, and the windows stay in step. |
+| `Section`, `Panel` | Walls | The outline edge it stands on, and its place along that edge. |
+| `Storey` | Floors and roofs | The storey the slab is the floor of. A roof's is the storey it would carry. |
+
+A wall's `LookVector` points out of the building, so its back face is inside. The window texture is on every face of a wall, the inside too. A game that opens a hole sees it from inside, and can cover the back face where the hole shows.
+
+Floor slabs and roofs end inside the walls, at least 0.15 studs behind their outside faces. Two faces closer than that flicker through each other from a distance, so a part a game adds against a wall should keep as far off its face.
+
 ## Where things are stored
 
 | Location | Holds |
