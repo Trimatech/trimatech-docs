@@ -19,13 +19,13 @@ The **Rails** tile draws railways. The gestures are the ones the Roads tool uses
 
 **Straight tracks** decides what a plain click lays, as **Straight roads** does for roads. When it is on, the track first curves off the end of the last one, as gently as a train likes, then runs straight to your click. A click too close for that gets one curve instead. When it is off, the track curves on from the last one. Press **C** to switch it. Hold still before releasing to reverse it for one track.
 
-Ends snap to the ends of existing tracks. Start or end a track on the middle of another one to branch off it. The other track is cut in two there, so the three tracks meet at one point. A track gets concrete sleepers, fasteners and ballast. An end that joins nothing gets a buffer stop. Where a track meets a surface road, the plugin lays crossing panels and a pair of crossing signals.
+Ends snap to the ends of existing tracks. Start or end a track on the middle of another one to branch off it. The other track is cut in two there, so the three tracks meet at one point. A track gets sleepers, fasteners and ballast. An end that joins nothing gets a buffer stop. Where a track meets a surface road, the plugin lays crossing panels and a pair of crossing signals.
 
 ![A level crossing with crossing signals on both sides of the street and buffer stops on the tracks behind](./img/rails-crossing.jpg)
 
 ## Height
 
-**Follow** uses the surface under the track. **Slope** grades between its ends. **Hold** keeps the start height. Ends that join another track keep that track's height.
+**Follow** uses the surface under the track. Over water it runs straight from bank to bank and stays at least 6 studs above the water. **Slope** grades between its ends. **Hold** keeps the start height. Ends that join another track keep that track's height.
 
 **Level** is how many studs the track runs above or below the surface. **X** raises it by 48 studs and **Z** lowers it while drawing.
 
