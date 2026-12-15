@@ -17,9 +17,9 @@ The **Rails** tile draws railways. The gestures are the ones the Roads tool uses
 
 <img src={require("./img/dock-rails.png").default} alt="The City Builder dock with the Rails tile picked, its Draw, Edit and Remove actions, and the Straight tracks, Height and Level rows" width="380" />
 
-**Straight tracks** decides what a plain click lays: straight tracks when on, flowing curves when off. Press **C** to switch it. Hold still before releasing to reverse it for one track.
+**Straight tracks** decides what a plain click lays, as **Straight roads** does for roads. When it is on, the track first curves off the end of the last one, as gently as a train likes, then runs straight to your click. A click too close for that gets one curve instead. When it is off, the track curves on from the last one. Press **C** to switch it. Hold still before releasing to reverse it for one track.
 
-Ends snap to the ends of existing tracks. A track gets concrete sleepers, fasteners and ballast. An end that joins nothing gets a buffer stop. Where a track meets a surface road, the plugin lays crossing panels and a pair of crossing signals.
+Ends snap to the ends of existing tracks. Start or end a track on the middle of another one to branch off it. The other track is cut in two there, so the three tracks meet at one point. A track gets concrete sleepers, fasteners and ballast. An end that joins nothing gets a buffer stop. Where a track meets a surface road, the plugin lays crossing panels and a pair of crossing signals.
 
 ![A level crossing with crossing signals on both sides of the street and buffer stops on the tracks behind](./img/rails-crossing.jpg)
 
@@ -29,17 +29,53 @@ Ends snap to the ends of existing tracks. A track gets concrete sleepers, fasten
 
 **Level** is how many studs the track runs above or below the surface. **X** raises it by 48 studs and **Z** lowers it while drawing.
 
-## Limits
+## Track options
 
-- A bend needs a radius of at least 40 studs.
-- A slope cannot be steeper than 8%.
+The **Track** panel sets how the next track looks. **Restyle** gives a track you click the panel's settings.
+
+- **Tracks**: one line, or two lines side by side on one wide bed.
+- **Bed**: ballast, a concrete slab or grass.
+- **Sleepers**: wood or concrete.
+- **Overhead wires**: masts and a wire over each line.
+- **Bridge**: what holds the track up where it stands high. It has the same types as roads. Press **B** while drawing for the next type.
+- **Tunnel** and **Tunnel lights**: the shape and lights of any tunnel the track digs.
+
+Press **Shift** over a track in **Draw** or **Restyle** to copy its settings into the panel.
+
+## Tunnels and bridges
+
+Use **Hold** or **Slope** to run a track into a hill. Tracks dig into hills the same way roads do. Where the hill is tall enough, the track digs a tunnel with a portal at each end, and walls run along the way in until the ground is low again. Where the hill is lower, the track cuts through it with smooth sloped sides.
+
+Where the track runs more than 3 studs above the ground, it gets a bridge. Lower than that, it stands on a bank of earth that slopes down into the ground, like a road's.
+
+Before you click, the preview shows the tunnel's walls and portals and the bridge. The tip says whether the track digs a tunnel, digs a cutting or bridges the drop.
+
+Only Terrain is dug or built up. Ground made of parts is not. The rail network remembers what the ground looked like before a track first dug into it. When you remove or move a track, that ground comes back.
+
+Tunnels are as tall as road tunnels. Inside one, the overhead wire hangs lower so it fits under the roof, and no masts stand there.
+
+## Tight turns and steep slopes
+
+You decide how a track runs. A bend with a radius under 120 studs, a sharp corner where two tracks meet, or a slope over 8% still builds. The tip by the cursor turns amber and says what is hard for a train. A track is refused only when its bed would fold over itself.
 
 ## Edit and remove
 
-**Edit** shows blue handles on track ends and orange handles on curves. Drag one to reshape the track. **Remove** deletes the track you click.
+**Edit** shows blue handles on track ends and orange handles on curves. Drag one to reshape the track. Dragging an end where several tracks meet moves all of them. Drop an end on another track's end to join the two. **Shift-click** a track to cut it in two there.
+
+**Remove** deletes the track you click, with everything that stands beside it.
+
+## Things beside the track
+
+**Add** puts things beside a track: a signal, a platform, a sign board, a lamp post, or your own model. Click on the side of the track where the item goes. A signal and a sign face trains coming toward them.
+
+- Set **Repeat every** above 0 to line that whole side of the track, one item every that many studs.
+- A platform runs **Length** studs along the track from where you click.
+- **Your model** works like it does on roads. Select a model in Studio and click **Use**. Its front faces the track.
+
+Items stay where they are along the track. When you edit the track they move with it. **Shift-click** an item to remove it.
 
 ## What to know
 
 - A place has one rail network, so any two tracks can meet. It is saved in the place under `CityBuilderOutput`, supports undo and redo, and can be edited after reopening the place.
-- Ballast is built from parts and does not carve terrain.
+- Ballast is built from parts. Only tunnels, cuttings and banks change the terrain.
 - Railways that the City Generator lays from a map are separate from the tracks you draw here.

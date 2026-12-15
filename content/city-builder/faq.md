@@ -28,7 +28,7 @@ You edited a building or the road layout by hand, and the plugin will not overwr
 
 ### A road will not build where I click
 
-Read the message by the cursor. Most refusals are about room: a rail bend under 40 studs, or a layout that would cross other roads. Steep roads warn and build anyway.
+Read the message by the cursor. Most refusals are about room, such as a layout that would cross other roads. Steep roads, and tight or steep rail tracks, warn and build anyway.
 
 Roads reach up to 32,000 studs in every direction from the first road in the place. Past that the message says the road is too far from the place's other roads.
 
