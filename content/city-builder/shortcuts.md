@@ -22,6 +22,9 @@ A running tool shows its keys on a card in the corner of the viewport. **Show sh
 
 | Key | Action |
 | --- | --- |
+| Drag + **C** | Make the road you drag straight, or curved again. Grab, press **C** and let go to straighten a road where it is. |
+| Drag + **Z** / **X** | Lower or raise the end you drag by one level. |
+| Drag + **B** | Switch the road you drag to the next bridge type. |
 | **Shift** | Set an island's width all along its road. |
 | **Esc** | Cancel the drag, then stop the road builder. |
 
