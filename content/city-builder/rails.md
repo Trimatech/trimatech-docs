@@ -62,6 +62,10 @@ You decide how a track runs. A bend with a radius under 120 studs, a sharp corne
 
 **Edit** shows blue handles on track ends and orange handles on curves. Drag one to reshape the track. Dragging an end where several tracks meet moves all of them. Drop an end on another track's end to join the two. **Shift-click** a track to cut it in two there.
 
+Once you click a track, a green disc marks each thing beside it. Click a disc to change that item in the dock: its model, distance and facing, its **Repeat every** or **Length**, and which side of the track it stands on. **Remove** in the same panel takes it away. The tracks themselves are not rebuilt.
+
+**Rebuild tracks** lays every track again. Use it after you change one of your models in the bundle.
+
 **Remove** deletes the track you click, with everything that stands beside it.
 
 ## Things beside the track
@@ -70,9 +74,9 @@ You decide how a track runs. A bend with a radius under 120 studs, a sharp corne
 
 - Set **Repeat every** above 0 to line that whole side of the track, one item every that many studs.
 - A platform runs **Length** studs along the track from where you click.
-- **Your model** works like it does on roads. Select a model in Studio and click **Use**. Its front faces the track.
+- **Your model** uses the same models as roads, kept in the roads' bundle. Select a model in Studio and click **Use**, or pick one you already added for roads. See [your own models](roads/roadside-and-items.md#your-own-models). **Distance** counts from the edge of the track's stones, at least 1 stud. **Faces** turns its front to the track, along it or away from it. **Stands** applies to roads only, so the track dock hides it.
 
-Items stay where they are along the track. When you edit the track they move with it. **Shift-click** an item to remove it.
+Items stay where they are along the track. When you edit the track they move with it. To remove one, **Shift-click** it with **Add**, or use its disc in **Edit**. You can't drag an item along the track. Remove it and add it where you want it.
 
 ## What to know
 

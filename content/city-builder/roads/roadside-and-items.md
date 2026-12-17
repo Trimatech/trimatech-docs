@@ -52,6 +52,44 @@ Crosswalks that a junction laid by itself can be removed the same way. A removed
 
 Junction control is under **Junctions**, and corners and dead ends are changed with **Edit**. Both are covered in [junctions](./junctions.md#change-how-a-junction-is-controlled). The race start and sector lines are covered in [race tracks](./race-tracks.md#start-line-and-sectors).
 
+## Your own models
+
+**Your model** in **Details** stands a model of yours beside the road. Select the model in Studio and press the dock's **Use** button, which names it. The plugin copies it into the roads' bundle as a roadside model, then you click the side of a road to put it there.
+
+If the roads use a built-in bundle, the plugin first makes **My Realistic** (or My Cartoony...) built on it, and switches the roads and the City Generator to it. Plugin updates to Realistic still reach My Realistic. See [bundles](../city-generator/bundles.md#make-your-own).
+
+Three settings say where the model stands. The bundle keeps them, and each copy you place keeps its own:
+
+| Setting | What it does |
+| --- | --- |
+| **Stands** | The line it is measured from: **By the curb**, **Middle of the sidewalk** or **Back of the sidewalk**. On a side with no sidewalk all three are the road's edge. |
+| **Distance (studs)** | How far out from that line. Below 0 moves it toward the road, but never onto it. |
+| **Faces** | Which way its front, the pivot's LookVector, looks: **The road**, **Along the road** (the way traffic on that side drives) or **Away from the road**. |
+
+A model can carry its place with it. Give it the attributes `RoadsideAnchor` (`curb`, `walk` or `back`), `RoadsideOffset`, `RoadsideFacing` (`road`, `along` or `away`), `RoadsideEvery` and `RoadsideStreets` (`all`, `main` or `side`, for [generated cities](#in-generated-cities)) before you add it, and the bundle takes those.
+
+**Repeat every** above 0 fills the whole side of the road you click as one row, a model every that many studs. The row grows and shrinks with its road. In **Edit**, click the row's disc to change its gap, its model or where it stands. If you split the road, the row stays with the part its disc is on. A model can also keep a gap of its own, set in the bundle's Road tab. **Repeat every** starts there when you pick that model.
+
+### Groups
+
+Select several models and press **Use 3 models as a group** to keep them as one entry. Each spot stands one of them and keeps it when the roads rebuild, so a row of trees is not the same tree over and over. The group stands where its first model says.
+
+Set the odds, add models or take them out on the group's card in the bundle's **Road** tab. Raising one model's odds only changes the spots it takes over. You can name a group there when you add it. The name can't change afterward, because the roads find the group by it.
+
+### When the roads change bundle
+
+Each copy remembers the bundle it came from. Switch the roads to another bundle, and a model the new bundle has under the same name takes the old one's place. A model it doesn't have stays as it is. So if your low-poly and your detailed bundle both hold a "Kiosk", switching between them swaps every kiosk, beside roads and tracks alike.
+
+Keep a bundle while its models stand beside your roads or tracks. When you delete one, the dock says in how many places they stand. Those copies stay until the next rebuild, then they are gone.
+
+### In generated cities
+
+On the model's card in the bundle's **Road** tab, **In generated cities** lets the City Generator stand it along the sidewalks by itself: on every street, on main streets or on local streets. It uses the card's **Repeat every**, or 80 studs at 0. It skips streets with no sidewalk, bridges and tunnels, and leaves room for street lights, bus stops, driveways and crossings. A city you already built changes when you regenerate it.
+
+Tracks use the same models. **Your model** in the rail builder's **Add** lists them, and a model you add there goes into the roads' bundle as well. See [rails](../rails.md#things-beside-the-track).
+
+Each copy is built from the model in the bundle's Models folder. Change the model there, its colors and decals included, and press **Rebuild all roads** to update every copy. For the copies beside tracks, press **Rebuild tracks** in the rail builder. Roads and tracks from before bundles held these models still find them in `ServerStorage.CityBuilderRoadModels`. The dock lists those as "saved before bundles", and picking one copies it into the bundle.
+
 ## Road signs
 
 **Sign** lists about 60 kinds: stop and yield, bans, mandatory turns, warnings, and service signs such as parking, bus stop and gas station. **Speed limit (by road type)** shows the speed for the road the sign stands beside. It is 30 km/h on a side street, 50 on a 2- or 3-lane street, 70 on a 4-lane road and 110 on a 6-lane road, or the nearest value the country posts. **Speed limit 20** to **Speed limit 130** pick a value. A country without that value shows its nearest one.

@@ -36,8 +36,8 @@ Point at a road and dots appear on it. Each dot sets one thing when you drag it.
 | Stop disc | Violet | A junction's stop or yield line. Drag it along the road to move the line, click it to change its kind or remove it. |
 | Target disc | Violet | A junction's traffic light. Drag it to stand the light elsewhere near its corner, click it to take it out or put it back. |
 | Plus disc | Violet | Adds an item to the road, or changes one side of it. See [Items on the road](#items-on-the-road). |
-| Item disc | Violet | A bus stop, sign, driveway, street light, crosswalk or race line on the road. Drag it to move the item, click it for its settings. |
-| Prop disc | Violet | A bench, trash can, fire hydrant, planter, mailbox, newspaper stand, utility pole or box, street tree or parked car beside the road. See [Street furniture](#street-furniture). |
+| Item disc | Violet | A bus stop, sign, driveway, street light, crosswalk, race line, piece of street furniture or model of yours on the road. Drag it to move the item, click it for its settings. |
+| Prop disc | Violet | A bench, trash can, fire hydrant, planter, mailbox, newspaper stand, utility pole or box, street tree or parked car a generated city stood beside the road. See [Street furniture](#street-furniture). |
 
 ![A crossroads in the Edit tool with white compass dots and sand footprints dots at its corners, blue car dots on one arm, and a card that reads Curb radius 48](../img/edit-dots.jpg)
 
@@ -63,7 +63,7 @@ A busy junction or a short road can carry so many dots that they cover each othe
 
 The road you point at shows three plus discs: one on its center line and one on each sidewalk.
 
-Click a sidewalk's plus to add a bus stop, a sign, a driveway, a street light or street furniture there. Most open a list to pick from: the bus stop's kind, the sign, the driveway's width, or the piece of furniture. The same card changes that side along the whole road: its edge, guardrail, street lights, curb lane and race items.
+Click a sidewalk's plus to add a bus stop, a sign, a driveway, a street light, street furniture or one of your models there. Most open a list to pick from: the bus stop's kind, the sign, the driveway's width, the piece of furniture or the model. **Your models…** lists the roadside models in the roads' bundle, and shows only once the bundle has one. The same card changes that side along the whole road: its edge, guardrail, street lights, curb lane and race items.
 
 Click the center plus to add a crosswalk, a race start line or a sector line across the road. Its rows for the edge, guardrail, lights and curb lane change both sides at once.
 
@@ -73,6 +73,7 @@ Every item on the road has its own violet disc with the item's icon:
 
 - Drag the disc along the road to move the item. Drag it across the road to put a bus stop, sign or driveway on the other side.
 - Click the disc to change the item, such as a shelter into a bus bay or one sign into another, or to remove it.
+- A piece of street furniture or a model of yours has three more rows. **Stands** picks the line it is measured from: the curb, the middle of the sidewalk or the back of the sidewalk. **Distance** moves it out from that line, or back toward the road below 0. **Faces** turns its front to the road, along the road, or away from it. A row of models also has **Every**, the gap between them.
 
 Rest the mouse on a row of either card to see what it would do before you click. The item gets a green outline and its model stands faint and green where it would go. Whatever the row takes away turns red, and a sidewalk or curb lane change draws the road's new surface. Rows for something that has no model, such as a crosswalk, show only the outline.
 
@@ -82,11 +83,12 @@ A road's own street lights get item discs too. Drag one along the curb to move i
 
 ## Street furniture
 
-Benches, trash cans, fire hydrants, planters, mailboxes, newspaper stands, utility poles and boxes, street trees and parked cars beside the road you point at each get a disc. These are the ones a generated city places, and any you add.
+Street furniture you add from a sidewalk's plus is part of the road. **Street furniture…** lists the benches, trash cans, planters, fire hydrants, mailboxes, newspaper stands and utility poles and boxes the roads' bundle has. Each one you add gets an item disc like a sign's. It rebuilds with the road, and a spot keeps the same bench from the bundle on every rebuild. Change the bundle's benches and the next rebuild uses the new ones.
+
+The furniture a generated city stands beside its roads is loose models in the place. Each piece beside the road you point at gets a prop disc:
 
 - Drag the disc to move the piece. It sits down on the ground where you let go and turns with the road, so a bench keeps facing the street, even if you drag it to the other side.
 - Click the disc to turn the piece round, copy it a few studs along the road, or remove it.
-- Add one from a sidewalk's plus: **Street furniture…** lists what the roads' bundle has.
 
 Furniture keeps its place against the curb. Widen a road and the benches and hydrants on its sidewalks move out with the curbs; narrow it and they come in. Parked cars stay the same distance from the curb. Bend or move a road and its furniture goes along, and turns with it. This is part of the road edit's own undo step. Furniture beside a road you delete stays where it is.
 

@@ -1,7 +1,7 @@
 ---
 title: Bundles
 sidebar_position: 4
-description: A bundle is what a generated city is made of. Duplicate a built-in one and add your own buildings, plants and walls.
+description: A bundle is what a generated city is made of. Change a built-in one to make your own, and keep getting its updates.
 ---
 
 A bundle is the kit a city is built from. It holds:
@@ -29,7 +29,21 @@ A bundle is the kit a city is built from. It holds:
 
 ## Make your own
 
-The built-in bundles cannot be changed. In the **Bundles** section, press **Duplicate** on one and edit the copy. The copy is saved in the place under `ServerStorage.CityBuilderBundles`.
+Pick a built-in bundle and change anything in it. The plugin saves your change in a new bundle, **My Realistic** for example, and switches to it. Your bundle is saved in the place under `ServerStorage.CityBuilderBundles`.
+
+Your bundle is **built on** the one you started from. It holds everything Realistic holds, with your changes on top. When a plugin update changes Realistic, your bundle gets those changes too, and keeps yours:
+
+- An item you removed stays removed, even if Realistic changes it later. Each list that has items you removed shows a **Show hidden** button that brings them back.
+- An item you changed, such as its odds, keeps your change.
+- An item Realistic adds later shows up in your bundle.
+
+Each item says where it comes from: **From Realistic**, **Changed from Realistic**, or nothing when you added it.
+
+**Built on** picks the bundle yours follows. It can be a built-in bundle or one of your own, so you can build a bundle on a bundle. Pick **Nothing** to stop following any bundle. Your bundle then keeps what it holds now, and later updates no longer reach it.
+
+The **Road** tab's **Your roadside models** lists the models you put beside roads with **Your model** in the Details tool, with where each one stands, which way it faces and how far apart copies go. **In generated cities** has the City Generator stand a model along the sidewalks too. Select several models to add them as a group, where each spot picks one by the odds. See [your own models](../roads/roadside-and-items.md#your-own-models).
+
+**Duplicate** makes a copy built on the same bundle as the one you copy. **Delete** removes a bundle. Bundles built on a deleted bundle keep everything they held.
 
 ### Buildings
 
@@ -52,6 +66,8 @@ Some of Realistic's trees are kept to parks and woods: the big beech and the red
 
 Street lights, bus stops, traffic signals and road signs stand on the roads, so they are in the Road tab. The Roads tool takes its items from the same bundle.
 
+When a Road tab slot holds more than one item, each spot on a road keeps the item it picked. Add an item to the slot and only the spots the new item takes change. Remove one and only that item's spots change. Roads made with an older version of the plugin keep their old way of picking, so their items stay where they are.
+
 **Sign pack** in the Road tab picks the faces of the plugin's road signs. **Automatic** uses the country of the place a city is built from, and European signs elsewhere. The Realistic bundle is Automatic. Cartoony and Low Detail use the **Simple** set. On a road style whose **Markings** is **Regional**, as Realistic's is, the sign pack also picks the road paint: the US pack paints double yellow center lines, the Europe pack white dashed ones. A generated city also puts a speed limit sign at the start of each long road where it meets a road of another type, showing that road's speed. A bundle with an empty speed limit slot gets none.
 
 ### Lot base
@@ -71,3 +87,7 @@ In the Road tab, the wall is one of the plugin's own, or **Wall is** the model y
 ## Share a bundle
 
 The **Share** section packs a bundle into a Folder you can copy into another place or publish as a model.
+
+The Folder holds the whole bundle and every model it uses, the ones it takes from a bundle of yours it is built on included. Import it in another place and it works there with the City Generator and the road tools as it did at home.
+
+A bundle built on one of the plugin's bundles, such as My Realistic, stays built on it when imported. Items you hid stay hidden, and later plugin updates to Realistic still reach it. A bundle built on a bundle of your own arrives standing alone, since the other place may have a different bundle by that name.
