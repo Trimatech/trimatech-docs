@@ -67,5 +67,5 @@ A few rules hold everywhere in the plugin, and knowing them makes the rest of th
 
 - Every edit is one undo step. A whole generated city is one undo step too.
 - Everything the plugin builds goes under `CityBuilderOutput`. A place has one road network and one rail network, so any two roads can meet.
-- Buildings are generated from settings, not stored as fixed meshes. Resize one with Studio's Scale tool and it lays itself out again at the new size.
+- Buildings are generated from settings, not stored as fixed meshes. Resize one with Studio's Scale tool and it lays itself out again at the new size. The exception is a building you turn into a mesh, which stays the shape it was. See [facade buildings as meshes](./city-generator/build-settings.md#facade-buildings-as-meshes).
 - Lights the plugin places start switched off, so a city does not light itself in the editor. Your game turns them on. The snippet is in [using a city in your game](./game-integration.md#lights).

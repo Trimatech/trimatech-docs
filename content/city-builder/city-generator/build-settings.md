@@ -62,8 +62,12 @@ In every mode the [bundle](./bundles.md) still picks building types, plants, str
 
 With **Build as** on **Facade**, two more rows show:
 
-- **Build with** picks **Parts** or **Mesh**. Parts keep each building editable. Mesh joins each building's outside faces into a few meshes, which is far fewer parts. Switch it after a build and **Change buildings** turns the city's buildings into meshes, or back into parts, where they stand.
+- **Build with** picks **Parts** or **Mesh**. Parts keep each building editable. Mesh joins each building's outside faces into about two meshes, which is far fewer parts and triangles. Switch it after a build and **Change buildings** turns the city's buildings into meshes, or back into parts, where they stand.
 - **Auto-upload building meshes** uploads new building meshes to your Roblox account as they are made, from the City Generator and from the **Building Settings** pane.
+
+Start with **Parts**, and switch to **Mesh** only when the city has too many triangles. A mesh building is no longer generated from settings. It can't be resized with the Scale tool, and its settings in the **Building Settings** pane stop applying. **Change buildings** turns a city's mesh buildings back into parts, so you can switch back at any time.
+
+Each building needs about two mesh uploads, so a city of a few thousand buildings means thousands of uploads to your Roblox account.
 
 A mesh made in Studio is lost if you save the place before uploading it. With auto-upload off, an **Upload** button shows at the end of the **Buildings** group while some wait. To make only some buildings meshes, select them and press **Mesh** in the [Building Settings pane](../buildings/placing.md#building-settings).
 

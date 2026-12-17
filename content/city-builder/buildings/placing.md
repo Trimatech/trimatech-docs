@@ -64,7 +64,7 @@ At the top of the pane are up to three buttons. Each one shows only when it can 
 
 - **Rebuild** builds buildings of a generated city again with that city's settings. Use it on a city building that lost its settings or came from an older version of the plugin.
 - **Flatten** keeps only the outside walls of a Facade tower made of parts.
-- **Mesh** turns Facade buildings into a few meshes.
+- **Mesh** turns Facade buildings into about two meshes each. A mesh building can't be resized and its settings stop applying. **Rebuild** turns a city's buildings back into parts. For a building you placed, use Undo.
 
 A mesh made in Studio is lost if you save the place before uploading it. Press the **Upload** button in the pane before you save, or turn on **Auto-upload building meshes** in the City Generator so new building meshes upload by themselves.
 
