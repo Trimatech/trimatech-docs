@@ -40,6 +40,10 @@ Press **Rebuild all roads** once. It lays every road again with the current code
 
 The place was saved before the meshes were uploaded. Press **Rebuild them** under Road settings, and turn on **Upload meshes automatically** so it does not happen again.
 
+### My mesh roads look white in a playtest
+
+Those meshes are not uploaded yet. A mesh made in Studio lives only in the Studio window you made it in, and Roblox does not copy it into a playtest, so the playtest gets an empty stand-in. Press **Upload** under Road settings and playtest again. Mesh buildings and mesh bridges work the same way.
+
 ## Buildings
 
 ### Buildings stopped changing when I resize them
