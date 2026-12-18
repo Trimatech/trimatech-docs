@@ -41,7 +41,7 @@ Each item says where it comes from: **From Realistic**, **Changed from Realistic
 
 **Built on** picks the bundle yours follows. It can be a built-in bundle or one of your own, so you can build a bundle on a bundle. Pick **Nothing** to stop following any bundle. Your bundle then keeps what it holds now, and later updates no longer reach it.
 
-The **Road** tab's **Your roadside models** lists the models you put beside roads with **Your model** in the Details tool, with where each one stands, which way it faces and how far apart copies go. **In generated cities** has the City Generator stand a model along the sidewalks too. Select several models to add them as a group, where each spot picks one by the odds. See [your own models](../roads/roadside-and-items.md#your-own-models).
+The **Road** tab's **Your roadside models** lists the models you put beside roads with **Your model** in the Details tool, with where each one stands, which way it faces and how far apart copies go by default (**Default spacing**). **Update copies on roads and tracks** shows a model you changed by hand in the bundle's Models folder on every copy. **In generated cities** has the City Generator stand a model along the sidewalks too. Select several models to add them as a group, where each spot picks one by the odds. See [your own models](../roads/roadside-and-items.md#your-own-models).
 
 **Duplicate** makes a copy built on the same bundle as the one you copy. **Delete** removes a bundle. Bundles built on a deleted bundle keep everything they held.
 

@@ -64,7 +64,7 @@ You decide how a track runs. A bend with a radius under 120 studs, a sharp corne
 
 Once you click a track, a green disc marks each thing beside it. Click a disc to change that item in the dock: its model, distance and facing, its **Repeat every** or **Length**, and which side of the track it stands on. **Remove** in the same panel takes it away. The tracks themselves are not rebuilt.
 
-**Rebuild tracks** lays every track again. Use it after you change one of your models in the bundle.
+**Rebuild tracks** lays every track again. Your own models don't need it: **Update** in the dock changes them beside every track. See [your own models](roads/roadside-and-items.md#your-own-models).
 
 **Remove** deletes the track you click, with everything that stands beside it.
 
