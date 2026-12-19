@@ -4,17 +4,28 @@
 
 Open Build → Cartoony apartments. Mint Walk-up and Bluebell Court also appear in medium and high density residential lots in the Cartoony city bundle. Maple Rescue Tower is placed by hand so the right end can face a clear lawn.
 
-Set the placed ProceduralModel's attributes in Properties. The model regenerates from these values.
+Select the building or one of its parts and open **Inspect Buildings**. Change its settings in **Building Settings** or edit the ProceduralModel's attributes in Properties. Both regenerate the building.
 
-| Attribute | Effect |
-| --- | --- |
-| Style | Maple has terracotta walls and a water tank. Mint has striped shades and twin chimneys. Bluebell has shallow balconies and a stepped crown. |
-| Windows | Glaze real openings on the street, rear and ends. Turning this off fills the bays with wall. |
-| RescueWindows | Independently open the +X end above the ground floor and add yellow frames with invisible collision guards. The ground end stays solid. |
-| Stairs | Add two switchback flights per level, landings and an opening in each intermediate floor. Turn off to make continuous slabs. |
-| Furniture | Place sofas, bookcases, TV cabinets and rugs along the back of the rooms. Furniture has no collision. |
+For a street of background buildings, select the apartments and click **Exterior only**. This keeps the roof, facade and window trim, tints the glass, closes the entrance with a solid double door and removes the rooms, floors, stairs, furniture and rescue openings. Undo restores the previous settings in one step. You can also switch any feature back on individually.
 
-Size Y selects one to nine whole storeys. Use 10 + 16 × storeys, so a three-floor tower is 58 studs tall in Properties. The generator keeps at least 37 × 29 studs in X and Z. Decorative ledges and canopies project beyond the box. Widening the building adds rooms, up to six per floor.
+**Randomize style** picks a different named style for each selected apartment. The choice stays on the building when you resize it or change other settings. Pick a name from **Style** to give the whole selection the same look.
+
+| Building Settings | Studio attribute | Effect |
+| --- | --- | --- |
+| Style | `Style` | Choose from 18 palettes with coordinated walls, trim, awnings and roof details. The original styles are Maple, Mint and Bluebell. |
+| See-through windows | `Windows` | Turn off for opaque blue glass. The recessed frames, awnings, balconies and flower boxes stay in place. |
+| Rescue windows | `RescueWindows` | Open the +X end above the ground floor and add yellow frames with invisible collision guards. These openings stay clear even with tinted glass. |
+| Open entrance | `Entrance` | Turn off to fit a fixed double door that blocks players. The canopy and lamps stay in place. |
+| Interior walls | `Interior` | Divide the space into rooms with connecting doorways. Turn off for an open plan. |
+| Floors | `Floors` | Add the ground slab and upper decks. Without them, the building keeps its height, skips stairs and limits rooms and furniture to ground level. |
+| Stairs | `Stairs` | Add switchback flights and landings between floors. Turn off for continuous slabs. |
+| Furniture | `Furniture` | Place sofas, bookcases, TV cabinets and rugs. They have no collision. |
+
+Size Y selects one to nine whole storeys. Use 10 + 16 × storeys, so a three-floor tower is 58 studs tall in Properties. The generator keeps at least 37 × 29 studs in X and Z. Decorative ledges and canopies project beyond the box. Widening the building adds up to six columns of rooms. Increasing Size.Z adds up to eight rows, with windows on both ends unless a rescue bay takes their place. The second row starts at 43 studs of depth, then another fits every 28 studs. For example, a 107 × 58 × 85 Maple has three rows on each floor.
+
+Corner trim wraps onto both ends, with a downpipe at each rear corner. As the building gets deeper, regular side windows pick up striped shades, flower boxes or Bluebell balconies. The single-row rescue tower has a louvred vent on the solid ground-floor end. The yellow throw openings stay clear.
+
+The stairs stay near the entrance. Rooms behind them open sideways, and doorways connect the main rooms in both directions. On upper floors with an even number of rows, the two rooms beside the rescue opening share a space so the centre of the window stays clear.
 
 ## Sample models
 

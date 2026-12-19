@@ -60,7 +60,11 @@ Civic buildings do the same. A larger parking lot gets more stalls, and a larger
 
 ## Building Settings
 
-**Building Settings** is a pane that **Inspect Buildings** on the toolbar opens. Placing a building opens it too. It shows every setting of the building you selected, and a change there rebuilds that building. Select a group of buildings, like a **BuildingParts** model, and a change goes to every building in it at once. See [the Building Designer](./building-designer.md#inspect) for more.
+Open **Inspect Buildings** on the toolbar or place a building to open **Building Settings**. Select a building or one of its parts. The pane follows your selection and clears when you deselect. **Find** searches the attribute names shown in Studio. On [cartoony apartments](../cartoony-apartments.md), it also searches labels and tooltips. Search for `windows` on Bluebell Court to see **See-through windows** and **Rescue windows**. Changing a setting regenerates the building. Undo reverses the edit.
+
+Tiled and polygon buildings keep their [Building Designer controls](./building-designer.md#inspect). Expand **Attributes** to see the underlying values. Other buildings show their generator settings directly. Identifiers such as `CatalogId` are read-only.
+
+When you select a group, the pane shows the first building's values. Edits apply to the selected buildings that use the same generator, up to 100 buildings.
 
 At the top of the pane are up to three buttons. Each one shows only when it can do something for the buildings you picked:
 

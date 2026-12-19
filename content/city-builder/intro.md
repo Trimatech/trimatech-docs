@@ -41,7 +41,7 @@ The plugin adds one toolbar with these buttons.
 | **City Builder** | The main dock. Its tool tiles are Roads, Rails, Buildings and Polygon building. |
 | **City Generator** | Builds a city from OpenStreetMap or from a layout made by a seed. |
 | **Building Designer** | Turns a placed building into your own style: pieces, colors, materials, roof. |
-| **Inspect Buildings** | Hover a placed building to see and change the piece in each cell. Its settings open in a pane on the left. |
+| **Inspect Buildings** | Select a building to edit its settings in the pane on the left. Hover over a cell to change its piece. |
 | **Lighting** | Lighting presets and one section per effect: sun, atmosphere, clouds, color grading. |
 | **Prop Scatter** | Scatters small props over a city by rules, such as litter, sandbags, roadblocks or stunt ramps. See [Prop Scatter](./set-dressing.md). |
 | **Cinematic** | Camera shots for trailers and intros, made from presets and played in Studio or when a player joins. See [Cinematic](./cinematic.md). |
