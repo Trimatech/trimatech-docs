@@ -84,7 +84,21 @@ New trains get one of eight color schemes. The swatch beside **Shuffle colors** 
 
 The default train has three cars and needs 156 studs of connected track. A single car needs 64 studs. Each extra wagon needs another 46. If the line is too short, the train uses the wagons that fit and adds the rest when you extend the track.
 
-Each car follows the bends and slopes on its own wheels. The train takes the straightest route through switches. It keeps going around loops and reverses after a three-second stop at each end of an open line. It runs on its own scripts, even with the plugin closed.
+Each car follows the bends and slopes on its own wheels. The train takes the straightest route through switches. It circles loops and reverses at the ends of an open line. It waits three seconds at a buffer without a station. It runs on its own scripts, even with the plugin closed.
+
+### Add a station stop
+
+In **Rails → Edit**, use **+ → Platform** beside the line the train runs on. Set the platform’s position and **Length**. For the default three-car train, try 140 studs on a straight stretch. On double track, the platform serves the nearest line. For older trains, click **Rebuild tracks** once to refresh the onboard scripts.
+
+Press **Play**. The train brakes at each platform on its route in both directions. Each stop lasts ten seconds. The doors take one second to open, stay open for eight seconds and take one second to close before departure. Only doors alongside the platform open. Short platforms may serve just one car.
+
+### Ride as a passenger
+
+Stand beside an open door and use **Board train** (press **E**, tap the prompt, or use the displayed controller button). You take the nearest available seat in that car. Each car seats 12 players, one per pair of cushions. When a car fills up, try another open door on a different car.
+
+**Jump** while the doors are open to get off at the nearest open doorway, even if the new platform is on the other side. Wait for a stop before jumping. A jump between stations can leave you beside the tracks.
+
+If the route has no usable platforms, you can still board from either side as the train passes and jump off beside the track.
 
 ## Things beside the track
 
