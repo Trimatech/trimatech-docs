@@ -53,17 +53,17 @@ The box is the size of a flag. Its RightVector points out from the pole, and its
 
 ## Game stops
 
-Game stops are plain Models in the city's `Stops` folder.
+In generated cities, game stops are tagged Models on building lots. When you place one from the catalog, the tagged Model is inside the resizable building. Find it by tag so your game works with both.
 
 | Tag | On |
 | --- | --- |
 | `SpotFixture` | The stop's fixture, with a `SpotKind` attribute. |
 | `SpotPrompt` | Each part that should take a prompt, with a `SpotActions` attribute. |
-| `SpotBay` | A car service's invisible bay over the curb lane. |
+| `SpotBay` | An invisible service area under the fuel canopy or in a repair, wash or paint bay. A wider stop can have several. Check each one. |
 | `SpotLoot` | An invisible part named `LootSpot` in front of the stop's door, where a car stands to load up, on the sidewalk short of the curb, with nothing of the stop's standing in it. Every stop has one. |
 | `CitySpot`, `CitySpot:<Kind>` | The building behind the stop. |
 
-Doors on stop buildings are shut. Your game opens them. See [Doors](#doors).
+Shop doors start shut and overhead bay doors start open. Your game moves them. See [Doors](#doors).
 
 ![A police station stop with two patrol cars parked in its yard](./img/stop-police.jpg)
 

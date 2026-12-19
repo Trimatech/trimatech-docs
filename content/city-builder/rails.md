@@ -31,7 +31,7 @@ Ends snap to the ends of existing tracks. Start or end a track on the middle of 
 
 ## Track options
 
-In **Draw**, the **Track** panel sets how the next track looks. In **Edit**, click a track and open its **paint bucket** to change any of these settings for that track.
+In **Draw**, the **Track** panel sets how the next track looks. Choose **Style** to apply those settings to each track you click. Press **Shift** over a track to copy its settings. In **Edit**, open the **paint bucket** to change individual settings on one track.
 
 - **Tracks**: one line, or two lines side by side on one wide bed.
 - **Bed**: ballast, a concrete slab or grass.
@@ -60,13 +60,13 @@ You decide how a track runs. A bend with a radius under 120 studs, a sharp corne
 
 ## Edit and remove
 
-Choose **Edit** and click a track. Blue handles mark its ends and orange handles control the curves. Drag one to reshape the track. Dragging an end where several tracks meet moves all of them. Drop an end on another track's end to join the two. **Shift-click** a track to cut it in two there.
+Choose **Edit** and point at a track. Move the pointer to another segment to show its controls. Blue handles mark its ends and orange handles control the curves. Drag one to reshape the track. Dragging an end where several tracks meet moves all of them. Drop an end on another track's end to join the two. **Shift-click** a track to cut it in two there.
 
 You can also work directly on the selected track.
 
-- Click a **plus** to choose an item for that side. Adjust **From start** to position the preview, then click **Add**.
+- Click a **plus** and choose an item to place it immediately on that side. You can also choose **Add** in the dock, pick the item and click where you want it.
 - Click the **paint bucket** to change one property, such as the bed or bridge type. The other properties and your Draw settings stay the same.
-- Click a **green disc** to edit an existing item. Click **Apply** to keep your changes or **Remove** to take the item away.
+- Drag a **green disc** to move an item along the track, across to the other side or onto another track. Press **Esc** during the drag to cancel. Click the disc to edit settings. Click **Apply** to keep your changes or **Remove** to take the item away.
 
 Press **Esc** or click outside a menu to close it and discard any pending changes. If the discs overlap, open **Visual indicators** and hide the ones you don't need.
 
@@ -76,11 +76,11 @@ Press **Esc** or click outside a menu to close it and discard any pending change
 
 ## Run a train
 
-1. In **Rails → Edit**, select a track and click **+**. On double track, use the plus on the side you want the train to follow.
-2. Choose **Train**. Set **Wagons** to the number of extra cars, from 0 to 8. Choose a speed and use **Reverse direction** to change which cab leads.
-3. Click **Add** and press **Play**. Allow script insertion if Studio asks. To change the train later, click its green disc and choose **Apply** after editing.
+1. In **Rails → Edit**, click **+** and choose **Train**, or choose **Rails → Add → Train** and click the track. On double track, pick the side you want the train to follow.
+2. Drag the green disc to move the train. Click the disc to set **Wagons** (0–8 extra cars), speed or **Reverse direction**, then click **Apply**.
+3. Press **Play**. Allow script insertion if Studio asks.
 
-New trains get one of eight color schemes. The swatch beside **Shuffle colors** shows the main paint. Click it to change the cab, body stripe, accent line and doors together across all cars. Click **Add** or **Apply** to keep the result. Editing the track or changing the wagon count keeps the same colors.
+New trains get one of eight color schemes. The swatch beside **Shuffle colors** shows the main paint. Click it to change the cab, body stripe, accent line and doors together across all cars. Click **Apply** to keep the result. Editing the track or changing the wagon count keeps the same colors.
 
 The default train has three cars and needs 156 studs of connected track. A single car needs 64 studs. Each extra wagon needs another 46. If the line is too short, the train uses the wagons that fit and adds the rest when you extend the track.
 
@@ -102,13 +102,13 @@ If the route has no usable platforms, you can still board from either side as th
 
 ## Things beside the track
 
-In **Edit**, click the **+** on the side where you want a signal, platform, sign board, lamp post or your own model. Set **From start** to position it and click **Add**. Signals and signs face approaching trains.
+In **Edit**, click the **+** on the side where you want a signal, platform, sign board, lamp post or your own model. The item appears as soon as you choose it. Signals and signs face approaching trains.
 
 - Set **Repeat every** above 0 to line that whole side of the track, one item every that many studs.
-- A platform runs **Length** studs along the track from its **From start** position.
+- Drag a platform by its middle. Set **Length** to change how far it runs along the track.
 - **Your model** uses the same models as roads, kept in the roads' bundle. Select a model in Studio and click **Use**, or pick one you already added for roads. See [your own models](roads/roadside-and-items.md#your-own-models). **Distance** counts from the edge of the track's stones, at least 1 stud. **Faces** turns its front to the track, along it or away from it. **Stands** applies to roads only.
 
-Items move with the track when you reshape it. To move an item along the track, click its green disc, change **From start** and click **Apply**. **Shift-click** the disc to remove it.
+Items move with the track when you reshape it. In **Edit** or **Add**, **Shift-click** the green disc to remove the item.
 
 ## What to know
 

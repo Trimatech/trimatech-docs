@@ -36,7 +36,7 @@ Bring the ghost close to a road and it snaps beside it, facing the road. Its bas
 | Civic buildings | Hospital, fire station, police headquarters, school, library, church, cathedral. |
 | Power plants | Coal and solar. |
 | Parks & transport | Park, parking lot, arch bridge. |
-| Game stops | Gas station, garage, car wash, paint shop, pharmacy, hardware store, supermarket. |
+| Game stops | Gas station, garage, car wash, paint shop, police station, pharmacy, hardware store, supermarket. |
 
 ![Cathedral, church, hospital, school, library and fire station](../img/buildings-civic.jpg)
 
@@ -55,6 +55,8 @@ Select a building and use Studio's Scale tool.
 ![One brick building at four sizes](../img/buildings-resize.jpg)
 
 Civic buildings do the same. A larger parking lot gets more stalls, and a larger park gets more trees.
+
+**Game stops** start at their smallest working size. Drag a side to widen the frontage or the back to add depth. The plugin places no upper limit on width or depth. Each stop keeps its height. Doors, cars and equipment stay the same size. Once a full section fits, the stop adds it. A wider garage gains lifts, a car wash gains wash lanes, and a supermarket gains aisles and checkouts. A deeper police station gets more patrol parking.
 
 ## Building Settings
 
