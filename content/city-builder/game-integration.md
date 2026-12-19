@@ -60,6 +60,7 @@ Game stops are plain Models in the city's `Stops` folder.
 | `SpotFixture` | The stop's fixture, with a `SpotKind` attribute. |
 | `SpotPrompt` | Each part that should take a prompt, with a `SpotActions` attribute. |
 | `SpotBay` | A car service's invisible bay over the curb lane. |
+| `SpotLoot` | An invisible part named `LootSpot` in front of the stop's door, where a car stands to load up, on the sidewalk short of the curb, with nothing of the stop's standing in it. Every stop has one. |
 | `CitySpot`, `CitySpot:<Kind>` | The building behind the stop. |
 
 Doors on stop buildings are shut. Your game opens them. See [Doors](#doors).
