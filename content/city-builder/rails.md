@@ -31,7 +31,7 @@ Ends snap to the ends of existing tracks. Start or end a track on the middle of 
 
 ## Track options
 
-The **Track** panel sets how the next track looks. **Restyle** gives a track you click the panel's settings.
+In **Draw**, the **Track** panel sets how the next track looks. In **Edit**, click a track and open its **paint bucket** to change any of these settings for that track.
 
 - **Tracks**: one line, or two lines side by side on one wide bed.
 - **Bed**: ballast, a concrete slab or grass.
@@ -40,7 +40,7 @@ The **Track** panel sets how the next track looks. **Restyle** gives a track you
 - **Bridge**: what holds the track up where it stands high. It has the same types as roads. Press **B** while drawing for the next type.
 - **Tunnel** and **Tunnel lights**: the shape and lights of any tunnel the track digs.
 
-Press **Shift** over a track in **Draw** or **Restyle** to copy its settings into the panel.
+To reuse a track’s look, choose **Copy to Draw** in its paint bucket or press **Shift** over it while drawing. To apply the full look to another track, open that track’s paint bucket and choose **Use Draw settings**.
 
 ## Tunnels and bridges
 
@@ -60,23 +60,41 @@ You decide how a track runs. A bend with a radius under 120 studs, a sharp corne
 
 ## Edit and remove
 
-**Edit** shows blue handles on track ends and orange handles on curves. Drag one to reshape the track. Dragging an end where several tracks meet moves all of them. Drop an end on another track's end to join the two. **Shift-click** a track to cut it in two there.
+Choose **Edit** and click a track. Blue handles mark its ends and orange handles control the curves. Drag one to reshape the track. Dragging an end where several tracks meet moves all of them. Drop an end on another track's end to join the two. **Shift-click** a track to cut it in two there.
 
-Once you click a track, a green disc marks each thing beside it. Click a disc to change that item in the dock: its model, distance and facing, its **Repeat every** or **Length**, and which side of the track it stands on. **Remove** in the same panel takes it away. The tracks themselves are not rebuilt.
+You can also work directly on the selected track.
 
-**Rebuild tracks** lays every track again. Your own models don't need it: **Update** in the dock changes them beside every track. See [your own models](roads/roadside-and-items.md#your-own-models).
+- Click a **plus** to choose an item for that side. Adjust **From start** to position the preview, then click **Add**.
+- Click the **paint bucket** to change one property, such as the bed or bridge type. The other properties and your Draw settings stay the same.
+- Click a **green disc** to edit an existing item. Click **Apply** to keep your changes or **Remove** to take the item away.
+
+Press **Esc** or click outside a menu to close it and discard any pending changes. If the discs overlap, open **Visual indicators** and hide the ones you don't need.
+
+**Rebuild tracks** lays every track again. To replace a model everywhere it appears, select the updated model in Studio and choose **Update** in the **Your model** menu. See [your own models](roads/roadside-and-items.md#your-own-models).
 
 **Remove** deletes the track you click, with everything that stands beside it.
 
+## Run a train
+
+1. In **Rails → Edit**, select a track and click **+**. On double track, use the plus on the side you want the train to follow.
+2. Choose **Train**. Set **Wagons** to the number of extra cars, from 0 to 8. Choose a speed and use **Reverse direction** to change which cab leads.
+3. Click **Add** and press **Play**. Allow script insertion if Studio asks. To change the train later, click its green disc and choose **Apply** after editing.
+
+New trains get one of eight color schemes. The swatch beside **Shuffle colors** shows the main paint. Click it to change the cab, body stripe, accent line and doors together across all cars. Click **Add** or **Apply** to keep the result. Editing the track or changing the wagon count keeps the same colors.
+
+The default train has three cars and needs 156 studs of connected track. A single car needs 64 studs. Each extra wagon needs another 46. If the line is too short, the train uses the wagons that fit and adds the rest when you extend the track.
+
+Each car follows the bends and slopes on its own wheels. The train takes the straightest route through switches. It keeps going around loops and reverses after a three-second stop at each end of an open line. It runs on its own scripts, even with the plugin closed.
+
 ## Things beside the track
 
-**Add** puts things beside a track: a signal, a platform, a sign board, a lamp post, or your own model. Click on the side of the track where the item goes. A signal and a sign face trains coming toward them.
+In **Edit**, click the **+** on the side where you want a signal, platform, sign board, lamp post or your own model. Set **From start** to position it and click **Add**. Signals and signs face approaching trains.
 
 - Set **Repeat every** above 0 to line that whole side of the track, one item every that many studs.
-- A platform runs **Length** studs along the track from where you click.
-- **Your model** uses the same models as roads, kept in the roads' bundle. Select a model in Studio and click **Use**, or pick one you already added for roads. See [your own models](roads/roadside-and-items.md#your-own-models). **Distance** counts from the edge of the track's stones, at least 1 stud. **Faces** turns its front to the track, along it or away from it. **Stands** applies to roads only, so the track dock hides it.
+- A platform runs **Length** studs along the track from its **From start** position.
+- **Your model** uses the same models as roads, kept in the roads' bundle. Select a model in Studio and click **Use**, or pick one you already added for roads. See [your own models](roads/roadside-and-items.md#your-own-models). **Distance** counts from the edge of the track's stones, at least 1 stud. **Faces** turns its front to the track, along it or away from it. **Stands** applies to roads only.
 
-Items stay where they are along the track. When you edit the track they move with it. To remove one, **Shift-click** it with **Add**, or use its disc in **Edit**. You can't drag an item along the track. Remove it and add it where you want it.
+Items move with the track when you reshape it. To move an item along the track, click its green disc, change **From start** and click **Apply**. **Shift-click** the disc to remove it.
 
 ## What to know
 
