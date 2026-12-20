@@ -160,6 +160,11 @@ const config: Config = {
 					label: "More plugins",
 				},
 				{
+					href: "https://discord.gg/rfrTb8wXMg",
+					label: "Discord",
+					position: "right",
+				},
+				{
 					href: "https://trimatech.dev/en#plugins",
 					label: "trimatech.dev",
 					position: "right",
