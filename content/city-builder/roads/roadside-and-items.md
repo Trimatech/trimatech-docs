@@ -42,6 +42,8 @@ Pick **Details**, pick the item's button, and click the road. Clicking a placed 
 | Sign | The side of a road | A sign on the sidewalk, facing the traffic on that side. |
 | Driveway | The curb in front of a building or parking lot | A dropped curb with asphalt across the sidewalk. |
 
+To change the shelter model, edit the **Bus shelters** slot in the bundle’s **Road** tab. The **Realistic** bundle uses a large shelter at the curb and a narrow one behind a bus bay. Emptying it leaves the stop sign in place.
+
 The left picture above has a bus stop with **Bay with shelter**. The curb steps back into the sidewalk to make the pocket.
 
 ![Three houses beside a street with a pedestrian fence, where two driveways drop the curb and break the fence](../img/side-driveways.jpg)

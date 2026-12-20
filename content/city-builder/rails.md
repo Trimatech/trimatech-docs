@@ -1,10 +1,10 @@
 ---
 title: Rails
 sidebar_position: 5
-description: Draw railway tracks with the same gestures as roads, with sleepers, ballast, buffers and level crossings.
+description: Lay single and double tracks, build switches and crossings, name stations and ride a passenger train.
 ---
 
-The **Rails** tile draws railways. The gestures are the ones the Roads tool uses.
+Use **Rails** to draw tracks and place trains. For a first route, draw a straight line about 400 studs long and [add a train and a platform](#run-a-train).
 
 ![A railway that crosses a street, bends, and ends at buffer stops, with a short siding beside it](./img/rails-overview.jpg)
 
@@ -15,13 +15,24 @@ The **Rails** tile draws railways. The gestures are the ones the Roads tool uses
 3. Click the next end. Drag to bend the track.
 4. Keep clicking to continue the chain. Press **Esc** to end it.
 
-<img src={require("./img/dock-rails.png").default} alt="The City Builder dock with the Rails tile picked, its Draw, Edit and Remove actions, and the Straight tracks, Height and Level rows" width="380" />
+<img src={require("./img/rail-actions.png").default} alt="The City Builder dock with the Rails tile picked, the Draw, Edit, Style, Add and Remove actions, and the Track panel" width="380" />
 
 **Straight tracks** decides what a plain click lays, as **Straight roads** does for roads. When it is on, the track first curves off the end of the last one, as gently as a train likes, then runs straight to your click. A click too close for that gets one curve instead. When it is off, the track curves on from the last one. Press **C** to switch it. Hold still before releasing to reverse it for one track.
 
 Ends snap to the ends of existing tracks. Start or end a track on the middle of another one to branch off it. The other track is cut in two there, so the three tracks meet at one point. A track gets sleepers, fasteners and ballast. An end that joins nothing gets a buffer stop. Where a track meets a surface road, the plugin lays crossing panels and a pair of crossing signals.
 
 ![A level crossing with crossing signals on both sides of the street and buffer stops on the tracks behind](./img/rails-crossing.jpg)
+
+## Branches and crossings
+
+| Branch | Crossing |
+| :-: | :-: |
+| ![A curved branch leaves the straight track through a switch with a machine beside the sleepers](./img/rail-turnout.jpg) | ![Two tracks cross at the same height with gaps for the wheel flanges](./img/rail-diamond.jpg) |
+
+- **To join tracks**, start or end the branch on the through track. On double track, point at the line you want to join. Leave space for the rails to separate. A double branch off a single line starts on one lead before it spreads into two.
+- **To split a double track**, join one single track to each line at its end. Any unconnected line keeps its buffer stop.
+- **To cross without joining**, continue through the other track and click beyond it. At the same height, the rails form a diamond. The train stays on its route. Avoid nearly parallel crossings and leave room between switches.
+- **To cross a road**, run the track through a surface street. The road can rise to meet the rails. When there is too little room for a ramp before a nearby junction, that junction can rise too. Check the approaches from street level.
 
 ## Height
 
@@ -76,8 +87,10 @@ Press **Esc** or click outside a menu to close it and discard any pending change
 
 ## Run a train
 
+![Three Northline cars stopped at Market Street with yellow doors open along the platform](./img/train-market-street.jpg)
+
 1. In **Rails → Edit**, click **+** and choose **Train**, or choose **Rails → Add → Train** and click the track. On double track, pick the side you want the train to follow.
-2. Drag the green disc to move the train. Click the disc to set **Wagons** (0–8 extra cars), speed or **Reverse direction**, then click **Apply**.
+2. Drag the green disc to move the train. Click the disc to set **Wagons** (0–8 extra cars), **Speed (studs/s)** from 1 to 120 or **Reverse direction**, then click **Apply**.
 3. Press **Play**. Allow script insertion if Studio asks.
 
 New trains get one of eight color schemes. The swatch beside **Shuffle colors** shows the main paint. Click it to change the cab, body stripe, accent line and doors together across all cars. Click **Apply** to keep the result. Editing the track or changing the wagon count keeps the same colors.
@@ -90,9 +103,15 @@ For older trains, click **Rebuild tracks** once to refresh the cars and their sc
 
 ### Add a station stop
 
-In **Rails → Edit**, use **+ → Platform** beside the line the train runs on. Set the platform’s position and **Length**. For the default three-car train, try 140 studs on a straight stretch. On double track, the platform serves the nearest line.
+1. In **Rails → Edit**, use **+ → Platform** beside the line the train runs on. On double track, the platform serves the nearest line.
+2. Click the green disc. Set **Length (studs)** between 20 and 400. The platform extends along the track from its placement point. For three cars, try 140 studs on a straight stretch.
+3. Enter a **Station name** such as Market Street and click **Apply**. The name appears on the station board when the bundle includes one. Drag the disc to reposition the platform.
 
 Press **Play**. The train brakes at each platform on its route in both directions. Each stop lasts ten seconds. The doors take one second to open, stay open for eight seconds and take one second to close before departure. Only doors alongside the platform open. Short platforms may serve just one car.
+
+<video src={require("./img/train-doors.mp4").default} poster={require("./img/train-doors.jpg").default} controls muted loop playsInline aria-label="Two yellow train doors lift outward, slide apart on the platform side and close again" style={{ width: "100%", borderRadius: 8 }} />
+
+*The doors lift away from the car before they slide apart. This Studio preview shortens the wait between opening and closing.*
 
 ### Ride as a passenger
 
@@ -115,5 +134,5 @@ Items move with the track when you reshape it. In **Edit** or **Add**, **Shift-c
 ## What to know
 
 - A place has one rail network, so any two tracks can meet. It is saved in the place under `CityBuilderOutput`, supports undo and redo, and can be edited after reopening the place.
-- Ballast is built from parts. Only tunnels, cuttings and banks change the terrain.
+- Set the look of the rails, ballast, switches and fences in the [bundle’s Rails tab](./city-generator/bundles.md#rails). Tunnels, cuttings and banks can change the terrain.
 - Railways that the City Generator lays from a map are separate from the tracks you draw here.

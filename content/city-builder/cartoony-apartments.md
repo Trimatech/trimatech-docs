@@ -1,10 +1,39 @@
-# Cartoony apartments
+---
+title: Cartoony apartments, shops and towers
+sidebar_label: Cartoony apartments
+sidebar_position: 6.5
+description: Turn an apartment into a shop, furnish rooms, open rescue windows or make a lightweight skyline.
+---
 
-![Bluebell Court, Mint Walk-up and Maple Rescue Tower](../../assets/cartoony-apartments/Apartments.png)
+In **Buildings → Cartoony apartments**, pick a preset and click beside a road. Select the building or any of its parts and open **Inspect Buildings**. Changes in **Building Settings** or the model’s attributes in Properties regenerate the building.
 
-Open Build → Cartoony apartments. Mint Walk-up and Bluebell Court also appear in medium and high density residential lots in the Cartoony city bundle. Maple Rescue Tower is placed by hand so the right end can face a clear lawn.
+![Corner Market in a generated Cartoony neighborhood, with a sign above the striped awning and a fixed double door](./img/corner-market.jpg)
 
-Select the building or one of its parts and open **Inspect Buildings**. Change its settings in **Building Settings** or edit the ProceduralModel's attributes in Properties. Both regenerate the building.
+## Turn an apartment into a shop
+
+1. Place **Corner shop** to start with a storefront, or select an existing apartment.
+2. Enter a **Shop name**. The ground floor gets a sign, a striped awning and a taller display window. Try **Bluebell** under **Style** for balconies above the shop.
+3. Clear **Shop name** to restore the apartment windows. This leaves the door and interior settings alone.
+
+<video src={require("./img/shop-styles.mp4").default} poster={require("./img/shop-styles.jpg").default} controls muted loop playsInline aria-label="The same building changes from flats to Corner Market, Bluebell Books and Mint Café, then back to flats" style={{ width: "100%", borderRadius: 8 }} />
+
+*The same building with different names and styles. Clearing the name brings back the smaller ground-floor window.*
+
+Corner shop starts with opaque glass, a closed entrance and no upper floors inside. For a shop players can enter, enable **Open entrance**, **Floors** and **See-through windows**. Add **Stairs** for access upstairs. Transparent door panes alone leave the doorway blocked.
+
+## Skyline tower
+
+![Recessed blue windows and projecting columns below the stepped roof and red beacon of a Skyline tower](./img/skyline-crown.jpg)
+
+Use **Skyline tower** for distant offices. Drag the sides to add window bays or the roof to add storeys. **Style** sets the colors. **Spire** trades some of the facade height for a crown and beacon while keeping the overall height. There are no rooms inside.
+
+In the [Cartoony bundle](./city-generator/bundles.md), low-density commercial lots can get Corner shop and high-density ones can get Skyline tower. Choose **Build as → Bundle** and turn off **Polygon buildings** to use the catalog models. The tower starts at 72 × 42 studs. On smaller lots it drops window bays to fit, leaving room for the cornice. It needs at least 24.6 × 20.6 studs.
+
+## Apartment presets
+
+![Bluebell Court, Mint Walk-up and Maple Rescue Tower in a row](./img/apartments.jpg)
+
+*Blender preview of the generated parts. Mint Walk-up and Bluebell Court can also appear on medium- and high-density residential lots. Place Maple Rescue Tower by hand with a clear lawn on its right.*
 
 For a street of background buildings, select the apartments and click **Exterior only**. This keeps the roof, facade and window trim, tints the glass, closes the entrance with a solid double door and removes the rooms, floors, stairs, furniture and rescue openings. Undo restores the previous settings in one step. You can also switch any feature back on individually.
 
@@ -13,13 +42,16 @@ For a street of background buildings, select the apartments and click **Exterior
 | Building Settings | Studio attribute | Effect |
 | --- | --- | --- |
 | Style | `Style` | Choose from 18 palettes with coordinated walls, trim, awnings and roof details. The original styles are Maple, Mint and Bluebell. |
-| See-through windows | `Windows` | Turn off for opaque blue glass. The recessed frames, awnings, balconies and flower boxes stay in place. |
+| Shop name | `ShopName` | Text for the shop sign. Leave blank for a residential entrance. |
+| See-through windows | `Windows` | Controls the glass in both windows and fixed doors. Turn off for opaque blue glass. The recessed frames, awnings, balconies and flower boxes stay in place. |
 | Rescue windows | `RescueWindows` | Open the +X end above the ground floor and add yellow frames with invisible collision guards. These openings stay clear even with tinted glass. |
-| Open entrance | `Entrance` | Turn off to fit a fixed double door that blocks players. The canopy and lamps stay in place. |
+| Open entrance | `Entrance` | Turn off to fit a fixed double door with recessed panes and handles mounted on the solid centre stiles. The door blocks players even with clear glass. The canopy and lamps stay in place. |
 | Interior walls | `Interior` | Divide the space into rooms with connecting doorways. Turn off for an open plan. |
 | Floors | `Floors` | Add the ground slab and upper decks. Without them, the building keeps its height, skips stairs and limits rooms and furniture to ground level. |
 | Stairs | `Stairs` | Add switchback flights and landings between floors. Turn off for continuous slabs. |
 | Furniture | `Furniture` | Place sofas, bookcases, TV cabinets and rugs. They have no collision. |
+
+## Resize an apartment
 
 Size Y selects one to nine whole storeys. Use 10 + 16 × storeys, so a three-floor tower is 58 studs tall in Properties. The generator keeps at least 37 × 29 studs in X and Z. Decorative ledges and canopies project beyond the box. Widening the building adds up to six columns of rooms. Increasing Size.Z adds up to eight rows, with windows on both ends unless a rescue bay takes their place. The second row starts at 43 studs of depth, then another fits every 28 studs. For example, a 107 × 58 × 85 Maple has three rows on each floor.
 
@@ -27,30 +59,12 @@ Corner trim wraps onto both ends, with a downpipe at each rear corner. As the bu
 
 The stairs stay near the entrance. Rooms behind them open sideways, and doorways connect the main rooms in both directions. On upper floors with an even number of rows, the two rooms beside the rescue opening share a space so the centre of the window stays clear.
 
-## Sample models
+![Maple Rescue Tower with the upper storeys and two walls hidden to show its stairs and ground-floor rooms](./img/apartment-cutaway.jpg)
 
-Insert [Maple Rescue Tower](../../assets/cartoony-apartments/MapleRescue.rbxm), [Mint Walk-up](../../assets/cartoony-apartments/MintWalkUp.rbxm) or [Bluebell Court](../../assets/cartoony-apartments/BluebellCourt.rbxm) from a file, or place one from the Build shelf. Each file contains a ProceduralModel with its generated parts. Select the root and edit Size or its attributes with City Builder enabled. The saved geometry remains visible without the plugin.
-
-The [corner detail](../../assets/cartoony-apartments/Corner.png), [window detail](../../assets/cartoony-apartments/Reveal.png), [Maple exterior](../../assets/cartoony-apartments/Maple.png) and [ground floor cutaway](../../assets/cartoony-apartments/Cutaway.png) are Blender renders of the generated parts. The floor above and two walls are hidden in the cutaway. The sidewalk is for presentation.
+*Blender cutaway of Maple Rescue Tower. The sidewalk is for presentation.*
 
 ## Throw to Safety
 
 Maple's default size is 107 × 58 × 29. The entry faces −Z. Its front-left wall centre on the ground floor is at (−53, −28.6, −14) relative to the pivot. To align with the rescue layout, place that point at the game's tower origin. Keep X and Z unchanged for the three 30-stud rooms and 16-stud stairwell.
 
 Panes sit 1.19 studs inside the facade. The 16 × 9 rescue openings start 3 studs above the floor, centred at depth 14. The glass, yellow frames and guards carry TowerGlass, RescueWindow and RescueWindowGuard. The generator supplies geometry only. Round logic, interactive doors, camera, fire and people remain in the game.
-
-## Rebuilding the props
-
-Run `blender -b -P scripts/blender/build-cartoony.py` from the plugin root. Add `-- /path/to/ApartmentKit.blend` to save the editable scene. The script writes the Blender object transforms and colors into the shared kit. It requires no uploads.
-
-Compile with `IS_PLUGIN=true pnpm compile` and check with `scripts/shell/lune-test.sh scripts/lune/test-cartoony.luau`.
-
-
-To regenerate the model files and previews, run these commands from the plugin root after compiling. Review the outputs under `artifacts/cartoony-apartments` before copying the RBXM and PNG files to `assets/cartoony-apartments`.
-
-```sh
-scripts/shell/lune-test.sh scripts/lune/export-cartoony.luau
-for view in maple all cut; do
-    blender -b --python-exit-code 1 -P scripts/blender/render-cartoony.py -- "$view"
-done
-```

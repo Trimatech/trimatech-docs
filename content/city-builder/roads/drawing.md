@@ -50,6 +50,10 @@ Two roads drawn over each other merge into one. The plugin does not refuse an ov
 - 2-lane, 4-lane, 6-lane and 8-lane boulevards, which have a planted island down the middle
 - Race track and Pit lane, covered in [race tracks](./race-tracks.md)
 
+**Street furniture → Auto** adds the bundle’s lights when you draw a road, direction signs on larger roads and reflector posts on eligible bare edges. **Off** leaves them out. These are placed once. Removing one in **Edit** keeps it gone until you add it again.
+
+For an existing network, choose **Add street furniture** to fill missing lights, direction signs and posts. The result depends on the bundle. To place individual benches, planters or shelters, see [editing roads](./editing.md#street-furniture).
+
 **One-way traffic** sets the direction of the lanes. Hold **Shift** while drawing to copy the road under the cursor, which is the fast way to carry on an existing street. The new road gets its type and also any widths, sidewalks, guardrail and bridge you changed on it. Change a road setting in the dock and Draw goes back to the dock's settings.
 
 **Lanes each way** shows for two-way roads of three lanes or more. It sets how many lanes run the way you draw and how many come back, such as 3 one way and 1 the other. Give a road more lanes into a busy junction than out of it, and the junction's turn lanes and arrows follow. The default shares the lanes evenly. A 3-lane road then has a shared middle lane and no center line. **Upgrade** with this set lays existing roads with that split, counted the way each was drawn. Left on the default, Upgrade keeps each road's own split.

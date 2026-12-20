@@ -10,11 +10,33 @@ The whole layout is one step, **Lay out city**. The map in the dock redraws on e
 
 <img src={require("../img/dock-generated-layout.png").default} alt="The City Generator dock with Source set to Generated, showing the layout map and the Blocks and Zoning groups" width="360" />
 
+## Generate Main Street
+
+1. Choose **Generated → Lay out city → Streets → Main Street**. This selects the **Cartoony** bundle, flat part ground, part roads and catalog buildings.
+2. Set **Open field width** from 120 to 440 studs. The default field is 320 by 120 studs. Relative to the build origin it runs from X −70 to 250 and Z 0 to 120. The street runs along X at Z −44.
+3. Use **Shuffle** for different building sizes, colors, heights, shop signs and roof spires. Keep **Max count** at 82 or higher for the full street and skyline. A lower **Max stories** still limits tower heights.
+4. Set **Park swings** and **Ponds in parks**, then enable **Plants and props** to place one editable **Low Poly Park**.
+5. For an optional backdrop, open [**Build → Walls**](./build-settings.md#walls), turn on **Enable walls** and choose **Cartoony hills** or **Cartoony mountains** under **Wall style**. Use **Preview walls** to adjust **Full height** and **Sink below ground** before generating.
+
+To place the same park anywhere, choose **Buildings → Cartoony park → Low Poly Park**. Resize its footprint to grow the pond, extend the paths and fence, and add trees, seating and play areas. Small plots shrink the furniture to fit. In **Inspect Buildings**, turn off **Duck pond** for a picnic lawn, set the duck count from 0 to 12, or toggle the swings, sandbox, picnic tables, benches, arch, fence and boulder groups. Set **Tree density (%)** to 0 for an open lawn or change **Seed** for a different mix of trees. Regenerating **Plants and props** replaces the park using the city settings.
+
+The 32 street buildings include eight named shops and 24 apartments. The 50 skyline towers stand behind them. The street buildings start with recessed opaque windows and closed entrances. Select one in the Building inspector to change its settings. The crossing, shelter, benches and curbside hydrants are road items.
+
+The open field leaves room for your own playable building and equipment. Add game-specific vehicles, signs, interactions and spawn points in your game.
+
+## Try a small Cartoony city
+
+![A four-block Cartoony city with apartments, shops and a library around the central crossing](../img/cartoony-grid.jpg)
+
+1. Choose **Grid**, **Whole city** and **2** blocks in each direction. Set the block width to **180** and depth to **150**, **Avenue every** to **3**, **Parks %** to **0** and the seed to **41**. Leave the river and other extras off.
+2. In [build settings](./build-settings.md), choose **Part ground**, **Flat** land and **Parts** for roads. Set **Build as** to **Bundle** and choose **Cartoony**. Set **Max count** to **100** and **Max stories** to **8**. Turn off **Polygon buildings**, **Door paths** and **Game stops**.
+3. Build the city. In the example above, all 42 lots filled. Lowering **Max count** to **32** left ten empty lots. If you see gaps, check the build report before changing the layout.
+
 ## Streets and districts
 
 | Setting | Options |
 | --- | --- |
-| **Streets** | **Grid** is straight. **Organic** nudges the crossings and leaves a few side streets out. |
+| **Streets** | **Grid** is straight. **Organic** nudges the crossings and leaves a few side streets out. **Main Street** puts a shopping street, open field and park in front of a skyline. |
 | **District** | **Whole city** runs from towers in the middle through mid-rise blocks to houses at the rim, with factories in one corner. **Downtown**, **Apartments**, **Suburb** and **Industrial** zone every block as one kind, which suits a few blocks added to a place. |
 
 ## Blocks

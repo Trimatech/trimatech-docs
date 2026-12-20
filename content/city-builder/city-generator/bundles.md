@@ -60,7 +60,9 @@ A zone with nothing in it borrows from the next density, then from the next zone
 
 Street furniture goes in slots, such as bench, trash can and electrical box. Each slot picks among its entries by their odds. A model you add stands with its pivot's LookVector as its front. Add an Attachment named Ground where it touches the ground.
 
-Every bundle can also take the City Props pack's fire hydrants, mailbox, newspaper stands, planters, wooden utility pole and dumpster from a slot's **Add** list. Realistic places all of them except the dumpster. Utility poles line one side of every local street, and of the bigger streets in about a third of the neighborhoods. Each pole carries three power lines, two low-voltage lines and two telephone and cable lines to the next. The pack's two traffic signals and its glass bus shelter are in the Road tab, under **Add from the City Props pack**.
+The generator puts one or two hydrants along longer streets with a paved sidewalk at least four studs wide. **Cartoony** uses a bright red hydrant with yellow caps. **Realistic** and **Breakable** use a detailed metal hydrant. **Low detail** leaves them out. In **Fire hydrants**, choose **Add** to mix styles or use the City Props pack’s red and yellow hydrants. Empty the slot to leave hydrants out.
+
+Every bundle can also take the City Props pack's mailbox, newspaper stands, planters, wooden utility pole and dumpster from a slot's **Add** list. Realistic places all of them except the dumpster. Utility poles line one side of every local street, and of the bigger streets in about a third of the neighborhoods. Each pole carries three power lines, two low-voltage lines and two telephone and cable lines to the next. The pack's two traffic signals and its glass bus shelter are in the Road tab, under **Add from the City Props pack**.
 
 Some of Realistic's trees are kept to parks and woods: the big beech and the redwoods grow only where there is room for their crowns, shrunk a little where a lot or a road is near. Stumps and large boulders lie in parks and woods, fallen trees only in woods.
 
@@ -69,6 +71,14 @@ Street lights, bus stops, traffic signals and road signs stand on the roads, so 
 When a Road tab slot holds more than one item, each spot on a road keeps the item it picked. Add an item to the slot and only the spots the new item takes change. Remove one and only that item's spots change. Roads made with an older version of the plugin keep their old way of picking, so their items stay where they are.
 
 **Sign pack** in the Road tab picks the faces of the plugin's road signs. **Automatic** uses the country of the place a city is built from, and European signs elsewhere. The Realistic bundle is Automatic. Cartoony and Low Detail use the **Simple** set. On a road style whose **Markings** is **Regional**, as Realistic's is, the sign pack also picks the road paint: the US pack paints double yellow center lines, the Europe pack white dashed ones. A generated city also puts a speed limit sign at the start of each long road where it meets a road of another type, showing that road's speed. A bundle with an empty speed limit slot gets none.
+
+### Rails
+
+In the **Rails** tab, **Track pieces** changes the rails, sleepers, ballast and crossing decks. Pick **Rail kit**, **Low-poly rail kit**, **City Simulator kit** or **Plain parts**. This rebuilds drawn tracks. Each track keeps its own single or double layout, bed, sleeper choice and overhead wires.
+
+Under **Track items**, choose an **Item** to see its models. You can change signals, sign boards, lamps, buffers, masts, crossing barriers, switch machines and fencing. Empty a slot to leave that item out. Fences leave gaps at platforms, crossings, bridges and tunnels. The crossing sign is also in this tab.
+
+These choices apply to drawn tracks and generated railways. To put a train on a line you draw, see [Run a train](../rails.md#run-a-train).
 
 ### Lot base
 

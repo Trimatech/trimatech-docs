@@ -81,9 +81,17 @@ Crosswalks and race lines keep 40 studs from the road's ends, since the junction
 
 A road's own street lights get item discs too. Drag one along the curb to move it, or click it and pick **Remove** to take that one light out. The rest of the side stays lit.
 
+### Speed bumps and reflector posts
+
+Click the **center plus → Speed bump…** and hover over the choices to preview a speed hump, bump, table or cushions. Click to place it across the road. These are raised pieces that cars drive over. Use the item disc to move or remove one.
+
+Use **Reflector posts** on a side plus for an exposed road edge. The row appears where there is no sidewalk, curb or guardrail. Posts stand closer together on tighter bends and leave gaps at rail crossings.
+
 ## Street furniture
 
 Street furniture you add from a sidewalk's plus is part of the road. **Street furniture…** lists the benches, trash cans, planters, fire hydrants, mailboxes, newspaper stands and utility poles and boxes the roads' bundle has. Each one you add gets an item disc like a sign's. It rebuilds with the road, and a spot keeps the same bench from the bundle on every rebuild. Change the bundle's benches and the next rebuild uses the new ones.
+
+For a fire hydrant, choose **Fire hydrant (cartoony)** or **Fire hydrant (detailed)** to keep that style even if you switch bundles. **Fire hydrant (bundle)** follows the bundle’s [Fire hydrants slot](../city-generator/bundles.md) and appears when the slot has a model to place.
 
 The furniture a generated city stands beside its roads is loose models in the place. Each piece beside the road you point at gets a prop disc:
 

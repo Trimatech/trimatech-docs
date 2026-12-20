@@ -14,11 +14,15 @@ Above the build button the dock shows an estimate: how many buildings and parts 
 - **Mesh** roads, which use far fewer parts
 - a smaller rectangle, fewer blocks, or a lower **Max count**
 
+The time beside **Roads** includes shaping the ground under the streets. Untick **Roads** to see how much time that saves. **Ground paint** has a separate estimate. After a build, the plugin uses measured times to improve later estimates for the same settings.
+
 ## Terrain
 
 | Setting | Options |
 | --- | --- |
 | **Ground** | The same three kinds as the road tools' [ground](../roads/ground.md). **Terrain (carve and fill)** paints voxel terrain over the whole area, with water where the map or the layout has it. **Part ground** lays one plate under a flat city, or blocks and wedges under hills, with water as flat blue parts where the map or the layout has it. It builds faster and moves with the city. **On the surface (baseplate)** lays no ground at all: the city stands flat at its build height and whatever is already there shows between the lots. It is the fastest build. |
+| **Ground material** | Appears for **Part ground**. **Bundle** follows **Bundles → Plants → Ground**. Choose a material here to override it for this city. |
+| **Ground color** and **Presets** | Click a preset, enter RGB values or click the color chip to open the picker. The first preset restores the original green. Color tints the material you chose. When editing a city on Part ground, the color and material update in place. Undo restores the previous appearance. |
 | **Land** | **Flat**, **Hills** from noise, or **Real**, which reads the place's real elevation. Real needs Terrain ground and a real place. On the surface is always flat. |
 | **Hill height**, **Hill spacing** | How far the hills rise and about how far apart they are. |
 | **Exaggerate** | Multiplies real elevation differences. 1 keeps the map's scale. |
@@ -98,18 +102,31 @@ Roads built as meshes have to be uploaded before the place is saved. See [mesh r
 
 ## Walls
 
-**Wall round the city** stands a wall along the edge of the city's ground, so nothing drives or walks off it.
+Turn on **Enable walls** to keep players and vehicles inside the city. Choose a **Wall style** and turn on **Preview walls** to see how it fits. The preview follows the ground of an existing city and uses flat ground before generation.
 
 | Setting | What it does |
 | --- | --- |
-| **Look** | **Bundle** lays the bundle's wall. The others are concrete, chain-link fence, shipping containers and quarantine wall. **Invisible** stops cars and people and shows nothing. |
-| **Height** | How high the wall stands over the highest ground under it. |
+| **Wall style** | **Bundle** uses the wall chosen in the bundle's Road tab. You can also pick concrete, chain-link fence, shipping containers, a quarantine wall, a landscape or an invisible barrier. Hover over a built-in style to see a sample. |
+| **Height** | How high the wall stands above the highest ground under each section. |
 | **Thickness** | For the concrete and invisible walls. A thin wall lets a fast car through, so keep it to a stud or more. |
-| **Inset** | How far in from the edge of the ground the wall stands. The outermost streets end 32 studs from that edge. |
-| **Skirt** | How far the wall reaches below the lowest ground under it, so nothing slips under. |
-| **Preview walls** | Shows the wall in the world as you set it. The preview is never saved. |
+| **Distance from edge** | At 0 the boundary sits at the edge of the ground. Increase it to move the boundary toward the city. |
+| **Below ground** | Extends the wall downward to close gaps on uneven ground. Its top stays in place. |
 
-**Lay walls** lays the wall on a city already built, and **Remove walls** takes it away.
+For a landscape, choose **Rolling hills** for open grassland, **Wooded hills** for trees and boulders, or **Mountains** for rocky peaks with snow caps. **Cartoony hills** and **Cartoony mountains** use bright, faceted slopes and low-poly trees.
+
+| Landscape setting | What it does |
+| --- | --- |
+| **Full height** | Maximum height before sinking. Try 80 studs for hills or 160 for mountains. |
+| **Sink below ground** | Lowers the scenery by 0–80% of its full height. The default 10% hides the straight base. At 160 studs and 25%, the landscape drops 40 studs, leaving peaks up to 120 studs above ground. |
+| **Barrier depth** | Extends the invisible barrier underground to close gaps. This leaves the slopes and trees in place. |
+
+| Cartoony hills at 80 studs | Cartoony mountains at 160 studs |
+| :-: | :-: |
+| ![Blender preview of green hills with low-poly trees](../img/walls-cartoony-hills.png) | ![Blender preview of snow-capped peaks with pines](../img/walls-cartoony-mountains.png) |
+
+The slopes extend outward from the invisible barrier. Sinking them leaves the barrier at the city boundary. The city seed sets the skyline and tree placement. Changing **Plants and props** leaves this scenery alone.
+
+On an existing city, choose **Add walls** or **Update walls** to apply your settings. Turning off **Enable walls** keeps any walls already built. Use **Remove walls** to take them away.
 
 ![A small city on its block of ground with a wall around the edge](../img/walls-city.jpg)
 

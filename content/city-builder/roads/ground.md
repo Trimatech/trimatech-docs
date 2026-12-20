@@ -18,7 +18,7 @@ Ground under paving is painted as Ground material instead of Grass, because terr
 
 ## Part ground
 
-A square plate of parts that roads reshape the same way they reshape terrain. Set **Plate size** and **Hill height** in the dock.
+A square plate of parts that roads reshape the same way they reshape terrain. Before drawing the first road, set **Plate size**, **Hill height**, **Ground material** and **Ground color**. Pick a preset, enter RGB values or click the color chip for the picker. The first preset restores the original green. After drawing roads, you can still change the color and material here. Each change updates the road plate in place. Use the City Generator to change a generated city’s own plate.
 
 The plate uses as few parts as it can. Flat ground is one part per 2048 studs, so a flat plate with level roads on it is a single part. Hills are triangles up to 64 studs across, split only where they would miss the graded ground or stand over a road. A road's banks are long strips beside it.
 

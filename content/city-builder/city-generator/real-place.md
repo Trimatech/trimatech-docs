@@ -71,6 +71,12 @@ The generator works in this order.
 
 *The same build from above. Streets, block shapes and building outlines come from the map.*
 
+## Traffic from the map
+
+Where OpenStreetMap provides enough detail, the generator places traffic signals, stop and yield signs on the relevant approaches, crosswalks, speed limits and speed bumps. It also reads supported traffic sign codes. Directions to an airport or city center can appear on overhead signs when the destination is known.
+
+The bundle’s [sign pack](./bundles.md#plants-and-props) chooses local sign faces and speed units. Map coverage varies. Check the junction in **Roads → Edit** and use the [road controls](../roads/editing.md#items-on-the-road) to move a crossing or add missing signs and speed bumps.
+
 ## Freeways
 
 Mapped freeways keep each direction as its own road without sidewalks. Slip roads join their carriageway. Freeways pass other roads in open trenches or on bridge decks, and stacked freeway ways stay at separate heights through interchanges.

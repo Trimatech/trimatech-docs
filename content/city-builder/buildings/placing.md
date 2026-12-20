@@ -36,6 +36,7 @@ Bring the ghost close to a road and it snaps beside it, facing the road. Its bas
 | Civic buildings | Hospital, fire station, police headquarters, school, library, church, cathedral. |
 | Power plants | Coal and solar. |
 | Parks & transport | Park, parking lot, arch bridge. |
+| [Cartoony apartments](../cartoony-apartments.md) | Mint Walk-up, Bluebell Court, Maple Rescue Tower, Corner shop and Skyline tower. |
 | Game stops | Gas station, garage, car wash, paint shop, police station, pharmacy, hardware store, supermarket. |
 
 ![Cathedral, church, hospital, school, library and fire station](../img/buildings-civic.jpg)
@@ -58,6 +59,17 @@ Civic buildings do the same. A larger parking lot gets more stalls, and a larger
 
 **Game stops** start at their smallest working size. Drag a side to widen the frontage or the back to add depth. The plugin places no upper limit on width or depth. Each stop keeps its height. Doors, cars and equipment stay the same size. Once a full section fits, the stop adds it. A wider garage gains lifts, a car wash gains wash lanes, and a supermarket gains aisles and checkouts. A deeper police station gets more patrol parking.
 
+### Resize a game stop
+
+| One wash lane | Three wash lanes |
+| :-: | :-: |
+| ![A car wash with a single entrance, pay kiosk and gantry](../img/wash-one.jpg) | ![The wider car wash has three entrances with their own kiosks and gantries](../img/wash-three.jpg) |
+| 57 × 102 studs | 97 × 126 studs |
+
+Try these sizes on **Buildings → Game stops → Car Wash**. Leave the height at 20 studs. Each new lane gets its own kiosk, gantry and exit.
+
+The plugin places the equipment and marks the doors. See [game stops](../game-integration.md#game-stops) to connect those models to your game.
+
 ## Building Settings
 
 Open **Inspect Buildings** on the toolbar or place a building to open **Building Settings**. Select a building or one of its parts. The pane follows your selection and clears when you deselect. **Find** searches the attribute names shown in Studio. On [cartoony apartments](../cartoony-apartments.md), it also searches labels and tooltips. Search for `windows` on Bluebell Court to see **See-through windows** and **Rescue windows**. Changing a setting regenerates the building. Undo reverses the edit.
@@ -66,7 +78,7 @@ Tiled and polygon buildings keep their [Building Designer controls](./building-d
 
 When you select a group, the pane shows the first building's values. Edits apply to the selected buildings that use the same generator, up to 100 buildings.
 
-At the top of the pane are up to three buttons. Each one shows only when it can do something for the buildings you picked:
+The buttons at the top depend on the selection. Cartoony apartments have [style and exterior controls](../cartoony-apartments.md#apartment-presets). Other actions include the following.
 
 - **Rebuild** builds buildings of a generated city again with that city's settings. Use it on a city building that lost its settings or came from an older version of the plugin.
 - **Flatten** keeps only the outside walls of a Facade tower made of parts.

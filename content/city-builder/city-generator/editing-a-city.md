@@ -10,6 +10,12 @@ A city saves its lot plan and build settings inside its own folder. You can clos
 
 Select anything inside the city, or the city's folder. The City Generator shows a button named **Edit** plus the city's name. Press it and the dock loads the settings the city was built with. A note at the top of the dock names the city your changes go to.
 
+## Change the ground color or material
+
+For a city built on **Part ground**, open **Terrain** and choose **Ground material** or **Ground color**. Presets and material choices apply immediately. The picker applies your color after a short pause. Undo restores the previous look. The city keeps its buildings, roads, water, exposed road cuts and ground pieces you recolored by hand.
+
+If the city has no part plate, choosing **Part ground** sets up the next build. Changing the ground type or hill shape still requires a build.
+
 ## Change one layer
 
 | Button | What it rebuilds |
@@ -39,6 +45,8 @@ A generated city is made of the same things you place by hand.
 ## Hand edits are protected
 
 Once you move, resize, remove or restyle a building by hand, or change the road layout, the plugin stops replacing buildings city-wide. The status line says what blocks it. For a road edit, the way on is to undo the edit or generate a new city.
+
+When the status line offers **Select in Workspace**, click it to highlight the buildings that blocked the change. Inspect their position, size and settings before deciding whether to undo. A deleted building has nothing left to select.
 
 The plugin protects your edits. It does not replan the city around them. So do the city-wide passes first: settle on a bundle and a building mode, then start editing by hand.
 

@@ -49,7 +49,11 @@ A running tool shows its keys on a card in the corner of the viewport. **Show sh
 | Key | Action |
 | --- | --- |
 | **C** | Switch between straight and curved tracks. |
-| **Z** / **X** | Lower or raise the next track. |
+| **Z** / **X** | Lower or raise the next track by 48 studs. |
+| **B** | Cycle bridge types while drawing. |
+| **Shift** | Copy the track under the pointer in Draw or Style. |
+| **Shift-click** a track | Split it at the pointer in Edit. |
+| **Shift-click** a green disc | Remove the item in Edit or Add. |
 | **Esc** | End the chain, then stop the rail builder. |
 
 ## Polygon buildings
