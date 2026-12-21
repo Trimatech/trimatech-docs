@@ -39,7 +39,7 @@ Built-in presets show "(built in)" in the list. **Evacuation** is the default.
 | --- | --- |
 | **Evacuation** | Luggage at doors and dropped along the street, a spilled case, carts near supermarkets, shops and parking, strollers, paper, abandoned and crashed cars, and dumpsters. |
 | **Burned-out street** | Burned and crashed cars, smoking dumpsters and paper. |
-| **Police roadblocks** | Police cars parked across the road near intersections behind a row of police barricades, cones around them, and lines of concrete barriers. |
+| **Police roadblocks** | Police cars parked across the road near intersections behind a row of police barricades, cones around them, lines of concrete barriers, and rows of red and white plastic barriers near junctions. |
 | **Flood defense** | Sandbag walls across doorways and along building fronts, sandbag lines across the road, and spare bags near those lines. |
 | **Relief camp** | Rows of tents in parks, a sandbag ring around them with two openings, and clutter and paper among the tents. |
 | **Litter only** | Loose sheets and paper drifts, with more near intersections and bus stops. |
@@ -78,7 +78,7 @@ Each rule has four tabs: **Place**, **Spacing**, **Pose** and **Game**. A tab sh
 **Pattern** sets how the items stand:
 
 - **Scatter** drops groups of items on the surfaces you pick. **Group size** sets how many items each spot gets, and **Group spread (studs)** how far apart they lie.
-- **Line** sets whole items end to end. **Lies** runs it **Along** a surface, such as a building front or a curb, or **Across** it, curb to curb or across a doorway. **Length (studs)** at 0 takes the site's own length. **Gap (studs)** leaves a stretch open, and **Gap sits** puts it **In the middle** or **Anywhere**. **End piece** is a shorter item that fills what a whole one leaves over.
+- **Line** sets whole items end to end. **Lies** runs it **Along** a surface, such as a building front or a curb, or **Across** it, curb to curb or across a doorway. **Length (studs)** at 0 takes the site's own length. **Gap (studs)** leaves a stretch open, and **Gap sits** puts it **In the middle** or **Anywhere**. **End piece** is a shorter item that fills what a whole one leaves over. **Every other piece** lays a second item in every second place, such as a white barrier between red ones.
 - **Rows in parks** fills each park with rows. **Filled (%)** is the chance each spot is taken, **Aisle (studs)** the space between rows, and **Most in a park** a limit per park.
 - **Ring** walls in each group another rule placed, such as a group of tents. **Around** picks that rule, which must come earlier in the list. **Out from them (studs)** sets the margin, and **Openings** and **Opening width (studs)** set the gaps.
 - **Roadblock** parks vehicles across a road, nose to nose. **Turned up to (degrees)** sets their angle, and a narrow road turns them less. **Barrier row** adds a row of barriers in front, placed by **Barriers ahead (studs)** and **Between barriers (studs)**.
@@ -151,7 +151,7 @@ Open **Models**, then **Built in**, to see every item with its size and whether 
 | Dumpsters | Dumpster; Dumpster, smoking | Anchored |
 | Wrecks | Abandoned car; Crashed car; Car, engine smoking; Burned-out car; Burned-out car, smoking | Anchored |
 | Police | Police car; Police barricade; Traffic cone | Car anchored, barricade and cone loose |
-| Barrier | Concrete barrier | Anchored |
+| Barrier | Concrete barrier; Plastic barrier, red; Plastic barrier, white | Concrete anchored; the built-in rules leave the plastic ones loose and as heavy as water |
 | Ramps | Steel kicker ramp; Plank ramp; Concrete kicker; Dirt mound; Broken road slab; Container jump | Anchored |
 
 Each wreck is one of the Realistic bundle's cars, picked at random. Everyday cars come up three times as often as sports cars.
@@ -160,7 +160,7 @@ The police barricade is the barrier row a new **Roadblock** rule starts with. It
 
 ### Ramps
 
-The six ramps are jumps that cars can drive over. A car drives on invisible plates laid along each ramp's driving surface, and the visible mesh doesn't collide. The **Container jump** is a shipping container with a ramp up to its roof. A car drives along the roof and leaves it 11 studs up.
+The six ramps are jumps that cars can drive over from either end. A car drives on invisible plates laid along each ramp's driving surface, and the visible mesh doesn't collide. The **Container jump** is a shipping container with a ramp up to its roof. It has a ramp at each end, so a car drives up one, along the roof and down the other.
 
 **Stunt jumps** places them on road lanes, facing along the road and anchored. It keeps them 45 studs from intersections, 10 from crosswalks, 3 from driveways and 4 from other props, at least 250 studs apart, and at most 40 a run. **All models** ends with the same rule.
 
