@@ -16,11 +16,15 @@ The **Roads** tile of the City Builder dock holds every road tool. **Action** pi
 | **Details** | Puts crosswalks, bus stops, signs and driveways on a road. |
 | **Remove** | Deletes the segment you click. |
 
-<img src={require("../img/dock-draw.png").default} alt="The Draw settings card with the Road, Guardrail, Corners, Height, Level and Bridge rows" width="380" />
+The tool you picked last stays outlined while the road builder is stopped, and the start button at the top starts it. While it runs, its tile is filled and shows a green dot.
+
+<img src={require("../img/dock-draw.png").default} alt="The Draw settings cards with the Road, Guardrail, Corners, Height and Level rows" width="380" />
 
 *The card for **Draw**. Every row has an explainer behind its question mark.*
 
 ![Roads on terrain: an overpass on piers, a tunnel through a hill, a roundabout and a bridge over a river](../img/roads-network.jpg)
+
+Draw has three cards. **Draw settings** holds the road itself: its type, lanes, guardrail and street furniture. **Curves and corners** holds **Straight roads**, **Corners** and **Show lane paths**. **Height and bridges** holds **Height** and **Level**, and under them a folded **Bridges and tunnels** group with the bridge and tunnel settings.
 
 ## Draw a road
 

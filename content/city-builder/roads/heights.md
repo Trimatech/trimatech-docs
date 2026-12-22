@@ -4,7 +4,7 @@ sidebar_position: 2
 description: Grade a road to the ground, climb at an even slope, hold a height, and let the plugin build decks and tunnels.
 ---
 
-A road's height comes from the **Height** setting of the Draw tool. The plugin turns a road into a bridge or a tunnel on its own when it runs far enough above or below the ground.
+A road's height comes from the **Height** setting in the Draw tool's **Height and bridges** card. The plugin turns a road into a bridge or a tunnel on its own when it runs far enough above or below the ground.
 
 ## Height modes
 
@@ -26,7 +26,7 @@ A road far enough above the ground stands on a deck with piers. You do not pick 
 
 ![A two-lane road crossing a river on a short bridge deck](../img/roads-water-bridge.jpg)
 
-**Bridge** in the Draw options picks the bridge type for the road, and **Bridge color** its paint. **Guardrail** sets the railing a deck gets.
+Open **Bridges and tunnels** in the **Height and bridges** card. **Bridge** picks the bridge type for the road, and **Bridge color** its paint. **Guardrail**, in the Draw settings card, sets the railing a deck gets.
 
 **Auto, by span** is the default. A road raised over land stays a deck on piers, however long it runs: over flat ground, across a dry valley or over another road. Arches, cable-stayed and suspension bridges only go up where the road crosses water. There Auto measures the span as the water plus 24 studs of each bank and picks by its length: a beam under 100 studs, an arch to 260, cable-stayed to 700, suspension past that. On a long raised road that crosses a stream, only the stream gets the bridge, and the rest of the road stays on piers. Pick a type yourself and the road builds it over land too. The [Edit](./editing.md) tool's violet bridge disc changes the type of a road you already drew.
 
@@ -54,7 +54,7 @@ To switch a bridge you already built, click the disc over its deck with the Edit
 
 A mesh made in Studio has to be uploaded before you save the place, the same as a mesh road. While some wait, an **Upload** button shows under the **Mesh bridge** box. See [mesh roads](./drawing.md#mesh-roads). If Roblox refuses a mesh, the bridge is built from parts and counted under **Road settings** as needing a rebuild, which tries the meshes again.
 
-With **Bridge water** on, a road drawn across water climbs to a bridge deck and comes back down by itself. With it off, the road is refused until you raise it with Level.
+With **Bridge over water** on, a road drawn across water climbs to a bridge deck and comes back down by itself. With it off, the road is refused until you raise it with Level.
 
 ## Tunnels
 

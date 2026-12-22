@@ -10,7 +10,7 @@ Two tools change a building after it is placed. The Building Designer changes th
 
 Press **Building Designer** on the toolbar and select a placed building. The pencil on a catalog tile does both steps at once.
 
-<img src={require("../img/dock-designer-model.png").default} alt="The Building Designer with a corner store block loaded as the active building" width="380" />
+<img src={require("../img/dock-designer-model.png").default} alt="The Building Designer with a building loaded as the active building" width="380" />
 
 ### Building settings
 

@@ -8,7 +8,7 @@ Set **Source** to **Generated** and the City Generator makes its own street layo
 
 The whole layout is one step, **Lay out city**. The map in the dock redraws on every change.
 
-<img src={require("../img/dock-generated-layout.png").default} alt="The City Generator dock with Source set to Generated, showing the layout map and the Blocks and Zoning groups" width="360" />
+<img src={require("../img/dock-generated-layout.png").default} alt="The City Generator dock with Source set to Generated, showing the layout map and the Land and Blocks groups" width="360" />
 
 ## Generate Main Street
 
@@ -28,7 +28,7 @@ The open field leaves room for your own playable building and equipment. Add gam
 
 ![A four-block Cartoony city with apartments, shops and a library around the central crossing](../img/cartoony-grid.jpg)
 
-1. Choose **Grid**, **Whole city** and **2** blocks in each direction. Set the block width to **180** and depth to **150**, **Avenue every** to **3**, **Parks %** to **0** and the seed to **41**. Leave the river and other extras off.
+1. Choose **Grid**, **Whole city** and **2** blocks in each direction. Set the block width to **180** and depth to **150**, **Avenue every** to **3**, **Parks (%)** to **0** and the seed to **41**. Leave the river and other extras off.
 2. In [build settings](./build-settings.md), choose **Part ground**, **Flat** land and **Parts** for roads. Set **Build as** to **Bundle** and choose **Cartoony**. Set **Max count** to **100** and **Max stories** to **8**. Turn off **Polygon buildings**, **Door paths** and **Game stops**.
 3. Build the city. In the example above, all 42 lots filled. Lowering **Max count** to **32** left ten empty lots. If you see gaps, check the build report before changing the layout.
 
@@ -43,8 +43,8 @@ The open field leaves room for your own playable building and equipment. Add gam
 
 - **Blocks across** and **Blocks deep** set the size of the city. One block is a valid layout.
 - **Block width** and **Block depth** set each block's street frontage in studs.
-- **Avenue every** sets how often a street is a four-lane avenue, counted from the middle. 0 builds two-lane streets only.
-- **Parks %** sets the share of blocks left as parks.
+- **Avenue every**, in the **Avenues** group, sets how often a street is a four-lane avenue, counted from the middle. 0 builds two-lane streets only.
+- **Parks (%)**, in the **Zoning** group, sets the share of blocks left as parks.
 
 ## Extras
 
@@ -56,6 +56,8 @@ The open field leaves room for your own playable building and equipment. Add gam
 | **Ring road** | The streets around the edge of the city are four-lane avenues, so traffic can go around it. |
 | **Old town** | The side streets around the middle blocks are walkways closed to traffic, and those blocks hold mid-rise shops and apartments instead of towers. |
 | **Roundabouts where avenues cross** | Each crossing of two avenues becomes a two-lane roundabout. The four blocks around it lose their corner lots. |
+
+**River** and **Sea** are in the **Land** group. **Ring road** and **Roundabouts where avenues cross** are in **Avenues**. **Old town** and **Ponds in parks** are in **Zoning**.
 
 Rivers and seas are dug as water on Terrain ground. Part ground lays them as flat water parts on the plate, with nothing dug. On the surface leaves a river as a green strip and the shore dry.
 
@@ -88,7 +90,7 @@ With **Land** set to **Hills**, **Land shape** picks the hills.
 
 ## Seed
 
-**Seed** fixes every random choice. **Shuffle** rolls a new one. Write the seed down to get the same city again in another place.
+Both are in the **Variation** card. **Seed** fixes every random choice. **Shuffle** rolls a new one. Write the seed down to get the same city again in another place.
 
 ## How lots are cut
 

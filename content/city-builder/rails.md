@@ -48,6 +48,9 @@ In **Draw**, the **Track** panel sets how the next track looks. Choose **Style**
 - **Bed**: ballast, a concrete slab or grass.
 - **Sleepers**: wood or concrete.
 - **Overhead wires**: masts and a wire over each line.
+
+Open **Bridges and tunnels** at the bottom of the panel for the rest:
+
 - **Bridge**: what holds the track up where it stands high. It has the same types as roads. Press **B** while drawing for the next type.
 - **Tunnel** and **Tunnel lights**: the shape and lights of any tunnel the track digs.
 

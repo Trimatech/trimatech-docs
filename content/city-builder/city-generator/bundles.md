@@ -85,7 +85,7 @@ These choices apply to drawn tracks and generated railways. To put a train on a 
 | Option | Result |
 | --- | --- |
 | **Grade** | The terrain under each lot is levelled and banked. |
-| **Plinth** | A solid base under each building. **Plinth depth** is how far it reaches below the lowest ground beside it. **Plinth looks like the selected part** copies a part's look. |
+| **Plinth** | A solid base under each building. **Plinth depth (studs)** is how far it reaches below the lowest ground beside it. **Plinth looks like the selected part** copies a part's look. |
 | **Straight on the ground** | Each building sinks into its uphill side. |
 
 On **Grade**, a polygon building stands on a plinth of its own: its **Plinth depth (studs)** setting, in Concrete of the building's own slab color. Change it or set it to 0 for one building in the **Building Settings** pane. Square buildings and kit models still stand on plinths in the bundle's look.

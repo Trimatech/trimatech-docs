@@ -24,7 +24,7 @@ Any two roads that meet make a junction on their own. The **Junctions** tool is 
 2. Pick a junction from the list and change its settings.
 3. Click to place it.
 
-<img src={require("../img/dock-junctions.png").default} alt="The Junctions settings card for a single-lane roundabout, with rows for the roads meeting, the road types, the diameter and the ring lanes" width="380" />
+<img src={require("../img/dock-junctions.png").default} alt="The Junction settings card for a single-lane roundabout, with rows for the roads meeting, the road types, the diameter and the ring lanes" width="380" />
 
 *The settings of a single-lane roundabout. Each junction in the list has its own rows.*
 
@@ -50,7 +50,7 @@ An interchange's highway and ramps have no sidewalks. **Guardrails**, on by defa
 
 ## Change how a junction is controlled
 
-Pick **Junctions**, set **Click to** to **Control**, pick a **Type / control** and click a junction.
+Pick **Junctions**, set **Click to** to **Control**, pick a **Type and control** and click a junction.
 
 | Option | Result |
 | --- | --- |
@@ -79,7 +79,7 @@ Every junction works out where each lane goes and marks its roads to match. Noth
 
 Junctions only side streets meet stay unmarked, and a road that runs straight past a narrower side street keeps its own lines.
 
-To see and change the plan, keep **Show lane paths** on under Draw settings, or **Lane paths** under **Visual indicators** in Edit settings. Near a junction, each way through it shows as a colored wire most of a lane wide, one color for each road it comes from. The wires stay up while the pointer is anywhere over the junction, and while you drag one, the rest stay in view:
+To see and change the plan, keep **Show lane paths** on in Draw's **Curves and corners** card, or **Lane paths** under **Visual indicators** in Edit settings. Near a junction, each way through it shows as a colored wire most of a lane wide, one color for each road it comes from. The wires stay up while the pointer is anywhere over the junction, and while you drag one, the rest stay in view:
 
 - A **plus** disc sits where each lane enters the junction. Drag it onto a lane of another road to send the lane there as well.
 - A **link** disc sits at the end of each wire, in the lane it lands in. Drag it onto another lane to send the way there instead. To take that way out, Shift+click the disc, or drop it away from every lane. A lane left with no way ends before the junction.

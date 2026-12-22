@@ -6,7 +6,7 @@ description: Pick a building from the shelves, place it, resize it, and join bui
 
 The **Buildings** tile holds the catalog. Buildings are grouped on shelves by what they are for, and the search box at the top finds one by name.
 
-<img src={require("../img/dock-buildings.png").default} alt="The Buildings tile with the search box and the Skyscrapers and Modular sets shelves" width="380" />
+<img src={require("../img/dock-buildings.png").default} alt="The Buildings tile with the search box and the Skyscrapers shelf" width="380" />
 
 ![Eleven catalog buildings in a row, from glass towers through apartment blocks to houses](../img/buildings-lineup.jpg)
 
@@ -72,7 +72,7 @@ The plugin places the equipment and marks the doors. See [game stops](../game-in
 
 ## Building Settings
 
-Open **Inspect Buildings** on the toolbar or place a building to open **Building Settings**. Select a building or one of its parts. The pane follows your selection and clears when you deselect. **Find** searches the attribute names shown in Studio. On [cartoony apartments](../cartoony-apartments.md), it also searches labels and tooltips. Search for `windows` on Bluebell Court to see **See-through windows** and **Rescue windows**. Changing a setting regenerates the building. Undo reverses the edit.
+Open **Inspect Buildings** on the toolbar or place a building to open **Building Settings**. Select a building or one of its parts. The pane follows your selection and clears when you deselect. The search box searches the attribute names shown in Studio. On [cartoony apartments](../cartoony-apartments.md), it also searches labels and tooltips. Search for `windows` on Bluebell Court to see **See-through windows** and **Rescue windows**. Changing a setting regenerates the building. Undo reverses the edit.
 
 Tiled and polygon buildings keep their [Building Designer controls](./building-designer.md#inspect). Expand **Attributes** to see the underlying values. Other buildings show their generator settings directly. Identifiers such as `CatalogId` are read-only.
 

@@ -26,7 +26,7 @@ The City Generator builds a city in three steps: pick a place, pick an area, bui
 
 Find the place one of three ways.
 
-- Type a name and press **Find**.
+- Type a name and press **Find place**.
 - Type a latitude and longitude.
 - Find the spot on openstreetmap.org, center it there, and paste the page's URL. This is the quickest way to land on an exact block.
 
@@ -40,7 +40,7 @@ Drag the rectangle over the part to build and resize it by its edges. Drag the m
 
 | Setting | What it does |
 | --- | --- |
-| **Aspect** | Holds the rectangle's width to depth while you drag. **Free** lets each side move alone. |
+| **Shape** | Holds the rectangle's width to depth while you drag. **Free** lets each side move alone. |
 | **Size** | The rectangle's long side. |
 | **Rotation** | Turns the rectangle on the map. The city is built with the rectangle square to the world, so streets along its sides come out along X and Z. |
 | **Align to streets** | Finds the main street direction inside the rectangle and turns it to match. |
@@ -48,7 +48,7 @@ Drag the rectangle over the part to build and resize it by its edges. Drag the m
 
 Under **Position**, **Build at** is where the middle of the rectangle goes in the world, and **Set from camera** takes the ground under the middle of the view. **Show map on the ground** lays the map flat where the city will be built, at build size.
 
-Press **Load detail**. The plugin fetches every street, building outline, land use and mapped tree inside the rectangle, and the map redraws with buildings colored by zone.
+Under **Map detail**, press **Load detail**. The plugin fetches every street, building outline, land use and mapped tree inside the rectangle, and the map redraws with buildings colored by zone.
 
 Start small, and read the estimate in Step 3 before you build. A city holds at most 4,000 road segments. Over that, the plugin keeps the main roads and the streets that branch off them.
 

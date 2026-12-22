@@ -151,4 +151,4 @@ Ground and footpaths take longer on large areas.
 - **Regenerate** replaces the selected stages of the city you are editing, as one undo step.
 - **Generate new** builds a second city and leaves the first one standing.
 
-The **Debug** group picks the stages: ground, roads, buildings, and plants and props. With a stage unticked, Regenerate keeps what the city already has for it. **Road warnings** adds red markers where a road is missing or disconnected.
+The **Stages to build** group picks the stages: ground, roads, buildings, and plants and props. With a stage unticked, Regenerate keeps what the city already has for it. **Road warnings** adds red markers where a road is missing or disconnected.
