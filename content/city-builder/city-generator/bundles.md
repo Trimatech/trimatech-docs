@@ -68,6 +68,12 @@ Some of Realistic's trees are kept to parks and woods: the big beech and the red
 
 Street lights, bus stops, traffic signals and road signs stand on the roads, so they are in the Road tab. The Roads tool takes its items from the same bundle.
 
+**Style** in the Road tab sets how the bundle's roads look. Under **Road parts**, choose an installed MaterialVariant or pick **Like the selected part** to copy a part’s finish onto the road, sidewalks, curbs or islands. See [custom materials](../roads/drawing.md#use-a-custom-material).
+
+**Put in Workspace** includes referenced MaterialVariants in the bundle’s **Materials** folder. Select the bundle and choose **Select shared materials** to inspect them. Import adds missing definitions to MaterialService. If an existing variant has the same name and base but different maps or tiling, the local version stays in use and the import lists the conflict.
+
+The destination place needs access to the image assets. A **Missing** label means the definition could not be found. Pick it in the list to add it back with the same name and base, or pick another material. The [material guide](../roads/drawing.md#use-a-custom-material) covers creating and saving a new finish.
+
 When a Road tab slot holds more than one item, each spot on a road keeps the item it picked. Add an item to the slot and only the spots the new item takes change. Remove one and only that item's spots change. Roads made with an older version of the plugin keep their old way of picking, so their items stay where they are.
 
 **Sign pack** in the Road tab picks the faces of the plugin's road signs. **Automatic** uses the country of the place a city is built from, and European signs elsewhere. The Realistic bundle is Automatic. Cartoony and Low Detail use the **Simple** set. On a road style whose **Markings** is **Regional**, as Realistic's is, the sign pack also picks the road paint: the US pack paints double yellow center lines, the Europe pack white dashed ones. A generated city also puts a speed limit sign at the start of each long road where it meets a road of another type, showing that road's speed. A bundle with an empty speed limit slot gets none.
@@ -85,7 +91,7 @@ These choices apply to drawn tracks and generated railways. To put a train on a 
 | Option | Result |
 | --- | --- |
 | **Grade** | The terrain under each lot is levelled and banked. |
-| **Plinth** | A solid base under each building. **Plinth depth (studs)** is how far it reaches below the lowest ground beside it. **Plinth looks like the selected part** copies a part's look. |
+| **Plinth** | A solid base under each building. **Plinth depth (studs)** is how far it reaches below the lowest ground beside it. **Plinth look** offers gray concrete, cream, installed variants and **Like the selected part** to copy a part's look. |
 | **Straight on the ground** | Each building sinks into its uphill side. |
 
 On **Grade**, a polygon building stands on a plinth of its own: its **Plinth depth (studs)** setting, in Concrete of the building's own slab color. Change it or set it to 0 for one building in the **Building Settings** pane. Square buildings and kit models still stand on plinths in the bundle's look.

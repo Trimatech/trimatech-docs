@@ -26,7 +26,7 @@ A road far enough above the ground stands on a deck with piers. You do not pick 
 
 ![A two-lane road crossing a river on a short bridge deck](../img/roads-water-bridge.jpg)
 
-Open **Bridges and tunnels** in the **Height and bridges** card. **Bridge** picks the bridge type for the road, and **Bridge color** its paint. **Guardrail**, in the Draw settings card, sets the railing a deck gets.
+Open **Bridges and tunnels** in the **Height and bridges** card. **Bridge** picks the bridge type for the road, and **Bridge color** its paint. Choose an installed MaterialVariant directly, or select a part in Studio and pick **Like the selected part** to copy its tint, material, variant, transparency, reflectance and shadow setting. The bridge’s Edit card offers both options and your saved presets. The sliders button beside **Bridge color** [edits the look](drawing.md#use-a-custom-material) and saves a finish. **Guardrail**, in the Draw settings card, sets the railing a deck gets.
 
 **Auto, by span** is the default. A road raised over land stays a deck on piers, however long it runs: over flat ground, across a dry valley or over another road. Arches, cable-stayed and suspension bridges only go up where the road crosses water. There Auto measures the span as the water plus 24 studs of each bank and picks by its length: a beam under 100 studs, an arch to 260, cable-stayed to 700, suspension past that. On a long raised road that crosses a stream, only the stream gets the bridge, and the rest of the road stays on piers. Pick a type yourself and the road builds it over land too. The [Edit](./editing.md) tool's violet bridge disc changes the type of a road you already drew.
 

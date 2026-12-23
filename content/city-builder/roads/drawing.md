@@ -72,6 +72,27 @@ Pick **Upgrade**, then pick the new type under **Road**. Point at a segment to p
 
 Under **Road settings**, **Style** picks Realistic, Cartoony or Low detail. The style sets the materials and decides whether crosswalks, signals and island trees are drawn. The rows below it set the colors and materials of each part: road, sidewalks, curbs, islands and markings.
 
+### Use a custom material
+
+Open **Road settings → Road parts** and choose **Road**, **Sidewalks**, **Curbs** or **Islands**. The button with sliders beside each material list opens a small editor with three tabs: **Look**, **New material** and **Help**. You can also search the list by material name or base.
+
+To try a wet asphalt finish, press the sliders button beside **Road** and open **New material**.
+
+1. Choose **Asphalt** as the base and give the material a name. Select a textured part, MaterialVariant or SurfaceAppearance and click **Take from selection**. You can also paste Roblox image IDs. The **Help** tab links to the [Asset Manager](https://create.roblox.com/docs/projects/assets/manager) and [PBR map reference](https://create.roblox.com/docs/art/modeling/surface-appearance).
+2. Add a seamless color map. A normal map gives the asphalt relief. Darker areas of the roughness map look wetter. Leave metalness empty for asphalt. Leave **Keep current tint** off to preserve the artwork’s colors.
+3. Set **Studs per tile**. For mesh roads, enable **Follow road bends (Mesh)**. Adjust **Mesh tile (studs)** and **Rotation (°)** independently of the original material. A junction can have seams where roads meet. Parts and fallback wedges use the variant’s own world mapping.
+4. Choose **Create & use**. If the roads use Parts, **Switch roads to Mesh** appears under **Road parts** when alignment is active. **Apply to all roads** updates existing roads. Upload generated meshes before saving.
+
+The **Look** tab changes tint, transparency, reflectance and shadow casting. **Find in Explorer** selects the installed material. To resize a variant independently, use **New material → Copy current**, give the copy a new name and adjust its tile size. Rebuild mapped roads after changing their source images.
+
+**Save as preset** on the **Look** tab saves the draft in your plugin settings. Pick a **Saved** entry from any material list. If the place lacks the variant, **Restore** opens a filled-in form. Confirm with **Create & use**. The destination needs access to the images. [Sharing a bundle](../city-generator/bundles.md) can carry the definitions with it.
+
+**Like the selected part** copies a snapshot of the part’s appearance. The sample can be deleted. Keep the MaterialVariant in MaterialService. For child decals or textures, use **New material → Take from selection**. A custom island look also controls verges and hides **Island fill**.
+
+**Bridge color** supports the same finishes without road alignment. **Part ground**, **Plinth look** and the **Building Designer** use color, material and variant only. Picking a variant directly in Part ground or the Designer keeps the existing tint.
+
+### Markings
+
 **Markings** on Realistic is **Regional**: the roads are painted the way the bundle's sign pack country paints them. That sets the center line's color and pattern on two-lane and wider roads, which edge lines are yellow, how long the lane dashes are, and the crosswalk pattern. With the sign pack on **Automatic**, a generated city follows its map's country, so Oslo gets yellow center lines and Stockholm white ones. Roads you draw yourself get **Classic** until the bundle names a sign pack. Pick another marking style to paint the same everywhere.
 
 A style change is not built until you apply it. **Apply to all roads** builds every road again with the new settings at once.

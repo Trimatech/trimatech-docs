@@ -28,7 +28,7 @@ Press **Building Designer** on the toolbar and select a placed building. The pen
 
 ### Materials and colors
 
-The designer lists the surfaces the building is made of, biggest first. Give each one a material and a color. You can pick Roblox's own materials or any MaterialVariant installed in the place. The choices survive re-bakes and travel with a style. **Reset all materials and colors** goes back to the set's look.
+The designer lists the surfaces the building is made of, biggest first. Give each one a material and a color. You can pick Roblox's own materials or any MaterialVariant installed in the place. Pick a variant to keep the surface tint, or use **Like the selected part** to copy the material, variant and tint together. For a new finish, press the sliders button beside the list and open [New material](../roads/drawing.md#use-a-custom-material). **Look → Find in Explorer** selects the installed variant. A **Missing** label offers a way to restore it or choose a replacement. The choices survive re-bakes and travel with a style. **Reset all materials and colors** goes back to the set's look.
 
 <img src={require("../img/dock-designer-materials.png").default} alt="The Materials and colors section listing four surfaces, each with a Material and a Color row" width="380" />
 
