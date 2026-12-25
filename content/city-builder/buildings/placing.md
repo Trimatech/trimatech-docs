@@ -45,6 +45,12 @@ Bring the ghost close to a road and it snaps beside it, facing the road. Its bas
 
 What a building is for decides what hangs on its front. A residential building gets window air conditioners, planters, a fire escape and balconies. A commercial one gets a lettered sign over its shopfront. An industrial one gets mostly blank walls, ducts up its sides and more units on the roof.
 
+### Freight yard
+
+In **Industrial**, place a **Flat Wagon** along the track with the bottom of its box level with the tops of the rails. Put the next wagon against it, box to box, and the two look coupled and stay clear of each other in bends. Set **Load** in Properties to **None**, **One long container** or **Two short containers**. **WagonColor** paints the side beams and **ContainerColor** the containers.
+
+Place a **Gantry Crane** across the tracks. **TrolleyPosition** moves the trolley from left (−1) to right (1), and 0 is over the center track. Set **Holding** to **Container** or **None**. **HookHeight** runs from 0, on the ground, to 1, just below the girders. Resizing the wagon or the crane scales all its pieces together.
+
 ## Resize
 
 Select a building and use Studio's Scale tool.
