@@ -93,14 +93,27 @@ Press **Esc** or click outside a menu to close it and discard any pending change
 ![Three Northline cars stopped at Market Street with yellow doors open along the platform](./img/train-market-street.jpg)
 
 1. In **Rails → Edit**, click **+** and choose **Train**, or choose **Rails → Add → Train** and click the track. On double track, pick the side you want the train to follow.
-2. Drag the green disc to move the train. Click the disc to set **Wagons** (0–8 extra cars), **Speed (studs/s)** from 1 to 120 or **Reverse direction**, then click **Apply**.
+2. Drag the green disc to move the train. Click the disc to set **Wagons** (0–8 extra cars), **Speed (studs/s)** from 1 to 120, **Wagon type** or **Reverse direction**, then click **Apply**.
 3. Press **Play**. Allow script insertion if Studio asks.
 
 New trains get one of eight color schemes. The swatch beside **Shuffle colors** shows the main paint. Click it to change the cab, body stripe, accent line and doors together across all cars. Click **Apply** to keep the result. Editing the track or changing the wagon count keeps the same colors.
 
-The default train has three cars and needs 156 studs of connected track. A single car needs 64 studs. Each extra wagon needs another 46. If the line is too short, the train uses the wagons that fit and adds the rest when you extend the track.
+The default train has three cars and needs 156 studs of connected track. A single car needs 64 studs. Each extra passenger car needs another 46. If the line is too short, the train uses the wagons that fit and adds the rest when you extend the track.
 
 Each car follows the bends and slopes on its own wheels. The rubber folds between cars open on the outside of a bend and close on the inside. The train takes the straightest route through switches. It circles loops and reverses at the ends of an open line. It waits three seconds at a buffer without a station. It runs on its own scripts, even with the plugin closed.
+
+### Pull freight wagons
+
+**Wagon type** decides what the train pulls. Each click on it moves to the next choice, and the track shows the outline.
+
+- **Passenger car** is the default.
+- **Flat wagon** is an empty wagon.
+- **Long container** loads one container on every wagon.
+- **Two short containers** loads two on every wagon.
+
+A freight train has one Northline car as its engine, with a cab at both ends. The engine leads when the train sets off. At the end of an open line it reverses and pushes the wagons back. The wagons take the main paint of the color scheme and every container gets a different color.
+
+Each freight wagon needs 48 studs of track, 2 more than a passenger car. This keeps the square ends clear of each other on bends down to a radius of 64 studs. At platforms the engine stops alongside so people can board it. The wagons have no seats.
 
 For older trains, click **Rebuild tracks** once to refresh the cars and their scripts.
 
