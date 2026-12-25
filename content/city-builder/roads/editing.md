@@ -93,6 +93,10 @@ Street furniture you add from a sidewalk's plus is part of the road. **Street fu
 
 For a fire hydrant, choose **Fire hydrant (cartoony)** or **Fire hydrant (detailed)** to keep that style even if you switch bundles. **Fire hydrant (bundle)** follows the bundle’s [Fire hydrants slot](../city-generator/bundles.md) and appears when the slot has a model to place.
 
+**Billboard** stands a roadside billboard behind the sidewalk, whatever the bundle. It is about 43 studs wide and 33 tall. Click its disc and pick **Change picture…** to paste a Roblox image ID. The poster is twice as wide as it is tall, so 1024 × 512 pixels fits. **Original picture** brings the first poster back. **Faces: along the road** turns it to the traffic, and it then stands at least 22 studs from the road so its frame stays off the asphalt.
+
+In the place, the picture is the `Picture` decal on the billboard's `Poster` part, so a game script can change it too. The next road rebuild puts back the picture set on the disc.
+
 The furniture a generated city stands beside its roads is loose models in the place. Each piece beside the road you point at gets a prop disc:
 
 - Drag the disc to move the piece. It sits down on the ground where you let go and turns with the road, so a bench keeps facing the street, even if you drag it to the other side.

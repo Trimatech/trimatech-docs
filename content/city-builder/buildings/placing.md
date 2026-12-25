@@ -35,7 +35,7 @@ Bring the ghost close to a road and it snaps beside it, facing the road. Its bas
 | Modular sets | Buildings assembled from mesh pieces, including the polygon building and plants. |
 | Civic buildings | Hospital, fire station, police headquarters, school, library, church, cathedral. |
 | Power plants | Coal and solar. |
-| Parks & transport | Park, parking lot, arch bridge. |
+| Parks & transport | Park, parking lot, parking garage, building site, arch bridge, lift bridge. |
 | [Cartoony apartments](../cartoony-apartments.md) | Mint Walk-up, Bluebell Court, Maple Rescue Tower, Corner shop and Skyline tower. |
 | Game stops | Gas station, garage, car wash, paint shop, police station, pharmacy, hardware store, supermarket. |
 
@@ -85,6 +85,38 @@ The buttons at the top depend on the selection. Cartoony apartments have [style 
 - **Mesh** turns Facade buildings into about two meshes each. A mesh building can't be resized and its settings stop applying. **Rebuild** turns a city's buildings back into parts. For a building you placed, use Undo.
 
 A mesh made in Studio is lost if you save the place before uploading it. Press the **Upload** button in the pane before you save, or turn on **Auto-upload building meshes** in the City Generator so new building meshes upload by themselves.
+
+## Lift bridge
+
+The **Lift Bridge** opens in the middle for boats. It is 188 studs long, and its road is 26 studs wide between raised sidewalks. The bottom of the model is the foot of its piers, and the road is 26.6 studs above that. Stand it on a river bed, or lower it with the Move tool until the roads line up. Resizing scales the whole bridge.
+
+To open it, select it and set `OpenAngle` in **Building Settings**, from 0 (shut) to 70.
+
+A game script can raise it too. `SideA` and `SideB` each hold a `Leaf` and four aprons, `Apron1` to `Apron4`. Each of those pivots on its own hinge.
+
+## Parking garage
+
+A car can drive up the **Parking Garage** to its roof. The ramps are along one side and all climb from front to back. On each floor you turn at the back, drive past the stalls to the front, and turn again to reach the next ramp.
+
+These are in **Building Settings**:
+
+- `Floors` is the number of decks above the ground, with the roof as the last one. A story is never lower than 10 studs, so a low garage gets fewer decks.
+- `Occupancy` is the share of stalls with a parked car, from 0 to 1.
+- `RoofGaps` leaves an opening in the wall around the roof. Type `Front`, `Back` or `Right`, or several with commas between them.
+- `Style` changes the colors.
+
+Every stall has a [marker a game script can find](../game-integration.md), like the stalls of a parking lot.
+
+## Building site
+
+The **Building Site** is a house going up: steel columns, beams and floors behind a fence, with scaffolding along the front. These are in **Building Settings**:
+
+- `Floors` is how many floors the finished house has.
+- `Built` is how far the work has come, from 0 to 1. The steel is ahead of the floors, and the floors are ahead of the walls.
+- `Style` is the color of the finished walls.
+- `Scaffold`, `Crane` and `Fence` can each be turned off. The crane needs a plot at least 70 studs wide and 50 high.
+
+Columns, beams and floor slabs are parts named `Column`, `Beam` and `Slab`, so a game script can find them and knock them down.
 
 ## Join buildings
 
