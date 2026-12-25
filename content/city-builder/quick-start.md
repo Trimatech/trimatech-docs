@@ -37,7 +37,7 @@ A card in the corner of the viewport lists the keys the running tool answers to.
 ## 3. Generate a city
 
 1. Press **City Generator** on the toolbar.
-2. Set **Source** to **Generated**. This layout is made from a seed and needs no download.
+2. Check that **Source** is set to **Generated**. This layout is made from a seed and needs no download.
 3. Leave the defaults, or press **Shuffle** for another seed. The map in the dock redraws on every change.
 4. Press **Generate city**. The dock shows progress and an estimate of the time left.
 

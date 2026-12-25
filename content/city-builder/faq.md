@@ -48,7 +48,7 @@ Those meshes are not uploaded yet. A mesh made in Studio lives only in the Studi
 
 ### Buildings stopped changing when I resize them
 
-With **Generator code** set to **In the plugin**, buildings re-bake only while the plugin is installed and enabled. Pick a copy in ServerStorage or ReplicatedStorage if they have to re-bake without it.
+With **Generator code** set to **In the plugin**, buildings rebuild only while the plugin is installed and enabled. Pick a copy in ServerStorage or ReplicatedStorage if they have to rebuild without it.
 
 ### An old building is missing a new feature
 
@@ -67,3 +67,13 @@ No. With the default settings a place holds geometry, tags and attributes. Driva
 ### Can I use the cities in a published game?
 
 Yes. Some models and textures come from Roblox's free Creator Store packs: Modular Building Kit - Modern City, Forest Pack, Landscaping Pack - Duvall Drive, City Props Pack, City Road Pack and Realistic Material Variants - Duvall Drive. Roblox owns those. Every asset the plugin ships is open for use in any experience.
+
+### Do I have to credit OpenStreetMap?
+
+Yes, when the city comes from a real place. Its streets and building outlines are OpenStreetMap data, which is free to use under the [Open Database License](https://www.openstreetmap.org/copyright) as long as you name the source. Put this line in your game's description or its credits:
+
+```
+© OpenStreetMap contributors
+```
+
+The plugin reminds you in the build report, and a city built from a map keeps the line in its `MapCredit` attribute. A city from the **Generated** source uses no map data and needs no credit. Cities with real hills also use open elevation data. The build report lists those sources, and it is good practice to credit them the same way.

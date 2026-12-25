@@ -22,6 +22,8 @@ The City Generator builds a city in three steps: pick a place, pick an area, bui
 
 *Liberty Park, a district of houses and low blocks around a park.*
 
+Cities built this way use OpenStreetMap data. If you publish one, put "© OpenStreetMap contributors" in your game's description. The [FAQ](../faq.md#do-i-have-to-credit-openstreetmap) says more.
+
 ## Step 1: Select place
 
 Find the place one of three ways.

@@ -28,7 +28,7 @@ Press **Building Designer** on the toolbar and select a placed building. The pen
 
 ### Materials and colors
 
-The designer lists the surfaces the building is made of, biggest first. Give each one a material and a color. You can pick Roblox's own materials or any MaterialVariant installed in the place. Pick a variant to keep the surface tint, or use **Like the selected part** to copy the material, variant and tint together. For a new finish, press the sliders button beside the list and open [New material](../roads/drawing.md#use-a-custom-material). **Look → Find in Explorer** selects the installed variant. A **Missing** label offers a way to restore it or choose a replacement. The choices survive re-bakes and travel with a style. **Reset all materials and colors** goes back to the set's look.
+The designer lists the surfaces the building is made of, biggest first. Give each one a material and a color. You can pick Roblox's own materials or any MaterialVariant installed in the place. Pick a variant to keep the surface tint, or use **Like the selected part** to copy the material, variant and tint together. For a new finish, press the sliders button beside the list and open [New material](../roads/drawing.md#use-a-custom-material). **Look → Find in Explorer** selects the installed variant. A **Missing** label offers a way to restore it or choose a replacement. The choices survive rebuilds and travel with a style. **Reset all materials and colors** goes back to the set's look.
 
 <img src={require("../img/dock-designer-materials.png").default} alt="The Materials and colors section listing four surfaces, each with a Material and a Color row" width="380" />
 
@@ -46,7 +46,7 @@ A style shows up in three places: on its entry's shelf in the City Builder dock,
 
 1. Load a building and press **Create my piece set**. The plugin copies the building's pieces into the place.
 2. Select a model or part in Studio and load it into a slot under **Model slots**.
-3. Every building on that set re-bakes when its pieces change.
+3. Every building on that set rebuilds when its pieces change.
 
 **Duplicate with a new seed** places a copy with a fresh seed, which is the fast way to grow a row of similar houses.
 
@@ -74,8 +74,8 @@ Buildings placed before cell editing existed need a refresh first. Load the buil
 
 | Option | What it means |
 | --- | --- |
-| **In the plugin** | The default. No code is stored in the place. Without the plugin, buildings keep their geometry but stop re-baking. |
-| **Copy in ServerStorage**, **Copy in ReplicatedStorage** | One shared `CityBuilderGenerators` folder. Buildings re-bake without the plugin and in a running game. |
+| **In the plugin** | The default. No code is stored in the place. Without the plugin, buildings keep their geometry but stop rebuilding. |
+| **Copy in ServerStorage**, **Copy in ReplicatedStorage** | One shared `CityBuilderGenerators` folder. Buildings rebuild without the plugin and in a running game. |
 
 **Move existing buildings** moves every building in the place onto the option you picked.
 

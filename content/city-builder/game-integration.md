@@ -128,7 +128,7 @@ The props go in a `Dressing` folder under the city, or under `CityBuilderOutput`
 
 ## Buildings at runtime
 
-By default the code that bakes buildings stays in the plugin, so a published game holds only geometry. If your game resizes or re-bakes buildings while it runs, set **Generator code** to a copy in ServerStorage or ReplicatedStorage. See [generator code](./buildings/building-designer.md#generator-code).
+By default the code that bakes buildings stays in the plugin, so a published game holds only geometry. If your game resizes or rebuilds buildings while it runs, set **Generator code** to a copy in ServerStorage or ReplicatedStorage. See [generator code](./buildings/building-designer.md#generator-code).
 
 ## Breakable buildings
 

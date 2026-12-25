@@ -33,7 +33,7 @@ Select a placed polygon building. Discs appear on its corners and on the middle 
 - Drag a side's middle disc to add a corner there.
 - Select a corner disc and press **Delete** to remove that corner.
 
-When the handle settles the building re-bakes as one undo step. An outline that crosses itself is refused. Studio's Scale tool stretches the whole outline.
+When the handle settles the building rebuilds as one undo step. An outline that crosses itself is refused. Studio's Scale tool stretches the whole outline.
 
 To change a placed building's gutters, dish, arcade or pillars, select it and use the **Building Settings** pane. The building inspector has the same switches: hover any wall of the building, open its card and pick **Pillars, arcade and gutters**.
 
@@ -62,9 +62,9 @@ A building can stand on pillars in four ways:
 
 ### Pillars to the ground
 
-Move a building up with Studio's Move tool, or set it on top of a smaller building, and turn on **Pillars to the ground**. Pillars go all round its base, at the corners and no more than two wall widths apart. Each one reaches down to whatever is under it: the ground, a road or another building's roof. A building re-bakes when you move it, so its pillars follow it. No pillar is drawn where the base already sits on something, or where a pillar would straddle the edge of the building below. The inspector card says how high the building stands above what is under it.
+Move a building up with Studio's Move tool, or set it on top of a smaller building, and turn on **Pillars to the ground**. Pillars go all round its base, at the corners and no more than two wall widths apart. Each one reaches down to whatever is under it: the ground, a road or another building's roof. A building rebuilds when you move it, so its pillars follow it. No pillar is drawn where the base already sits on something, or where a pillar would straddle the edge of the building below. The inspector card says how high the building stands above what is under it.
 
-The pillars look down when the building bakes. If you move the building underneath, move the lifted one a little so it re-bakes and its pillars find the new roof.
+The pillars look down when the building bakes. If you move the building underneath, move the lifted one a little so it rebuilds and its pillars find the new roof.
 
 With **Pillars to the ground** on, the floors hang from the top of the model's box rather than stand on its bottom. Drag the bottom face down with the Scale tool and the floors and roof stay where they are; the space under them is open, and the pillars run through it to the ground, or to the bottom of the box if nothing is under it. Set **Stories** so the extra height never becomes another floor. Extensions set it for you. Tiled buildings have **Pillars to the ground** and **Stories** too, in the Building Designer's **Grid and slabs** group.
 
@@ -118,13 +118,13 @@ A breakable building has no walkable interior, even with **Walkable interior** o
 
 ## Holes
 
-A **Hole** model subtracts its box from the buildings it touches. Place one on a building, or move one into it, and the building re-bakes with the opening.
+A **Hole** model subtracts its box from the buildings it touches. Place one on a building, or move one into it, and the building rebuilds with the opening.
 
 | Before | With a Hole model |
 | :-: | :-: |
 | ![A five-story brick building](../img/hole-before.jpg) | ![The same building with a two-story passage cut through it](../img/hole-after.jpg) |
 
-*The red box is the Hole model. The building re-bakes around it and lines the passage with walls.*
+*The red box is the Hole model. The building rebuilds around it and lines the passage with walls.*
 
 What the building does depends on where the box stands.
 
