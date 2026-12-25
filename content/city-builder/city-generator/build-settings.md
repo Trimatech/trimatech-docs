@@ -57,7 +57,7 @@ In every mode the [bundle](./bundles.md) still picks building types, plants, str
 | **Rooftop units** | On, flat roofs get AC units, vents and stair huts. Turn it off for a game where nobody sees the roofs. |
 | **Polygon buildings** | On, buildings stand on the map's real outlines where they clear roads and neighbors. Off, outlines round to rectangles. |
 | **Max count** | Lots past this many, counted out from the middle, stay empty. |
-| **Max stories** | Caps building height. Kit models keep their own height. |
+| **Max stories** | Caps building height. Ready-made models keep their own height. |
 | **Game stops** | On, ten stop buildings stand near the middle of the city: two gas stations, two garages, a car wash, a paint shop, a police station, a pharmacy, a hardware store and a supermarket. See [using a city in your game](../game-integration.md#game-stops). |
 
 ![A gas station stop with its canopy, pumps and price sign on a street corner](../img/stop-gas-station.jpg)

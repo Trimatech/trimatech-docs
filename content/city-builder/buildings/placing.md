@@ -78,7 +78,7 @@ The plugin places the equipment and marks the doors. See [game stops](../game-in
 
 ## Building Settings
 
-Open **Inspect Buildings** on the toolbar or place a building to open **Building Settings**. Select a building or one of its parts. The pane follows your selection and clears when you deselect. The search box searches the attribute names shown in Studio. On [cartoony apartments](../cartoony-apartments.md), it also searches labels and tooltips. Search for `windows` on Bluebell Court to see **See-through windows** and **Rescue windows**. Changing a setting regenerates the building. Undo reverses the edit.
+To open **Building Settings**, select a building and press **Edit this building** in the City Builder dock. Placing a building or pressing **Inspect Buildings** on the toolbar opens it too. Select a building or one of its parts. The pane follows your selection and clears when you deselect. The search box searches the attribute names shown in Studio. On [cartoony apartments](../cartoony-apartments.md), it also searches labels and tooltips. Search for `windows` on Bluebell Court to see **See-through windows** and **Rescue windows**. Changing a setting regenerates the building. Undo reverses the edit.
 
 Tiled and polygon buildings keep their [Building Designer controls](./building-designer.md#inspect). Expand **Attributes** to see the underlying values. Other buildings show their generator settings directly. Identifiers such as `CatalogId` are read-only.
 
