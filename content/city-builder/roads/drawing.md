@@ -109,7 +109,7 @@ A style change is not built until you apply it. **Apply to all roads** builds ev
 | USA / Canada / UK | 13 | 12 ft, 3.65 m |
 | Wide | 13.5 | 3.75 m, as on the German Autobahn |
 
-**Custom** takes any width from 9 to 60 studs in half-stud steps, far past a real lane, for games whose cars are built at a bigger scale. Places made before this setting existed are at 13 studs.
+**Custom** takes any width from 3 to 240 studs in half-stud steps, for games built at a smaller or bigger scale. No road is narrower than 4 studs or wider than 480, so a road with many lanes stops at 480 and its lanes share the width. Turn arrows are left off lanes too narrow for them. Places made before this setting existed are at 13 studs.
 
 Draw, Upgrade, Junctions and the City Generator lay every road at its lane count times this width, so a 2-lane road in Europe is 25 studs wide. Walkways, race tracks and pit lanes keep their own widths. Island and sidewalk widths don't change either.
 

@@ -22,7 +22,7 @@ Point at a road and dots appear on it. Each dot sets one thing when you drag it.
 
 | Dot | Color | Sets |
 | --- | --- | --- |
-| Car | Blue | The width of the carriageway, up to 480 studs whatever its lanes. Its lanes share the width. |
+| Car | Blue | The width of the carriageway, from 3 studs a lane up to 480 studs in all. Its lanes share the width. |
 | Footprints | Sand | The width of the sidewalk. |
 | Leaf | Green | The width of the island. Hold **Shift** to set it along the whole road. |
 | Compass | White | The curb radius of a corner. |
