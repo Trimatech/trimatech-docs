@@ -4,7 +4,7 @@ sidebar_position: 9
 description: The tags and attributes the plugin leaves on lights, parking spaces, props, walls, game stops and race tracks.
 ---
 
-The plugin adds no scripts to your place. It marks what it builds with CollectionService tags and attributes, and your game reads them.
+Roads, buildings and generated cities add no scripts to your place. Trains, drivable cars and camera shots do, see [the FAQ](./faq.md#does-the-plugin-add-scripts-to-my-game). The plugin marks what it builds with CollectionService tags and attributes, and your game reads them.
 
 ## Lights
 

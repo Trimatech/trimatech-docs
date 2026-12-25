@@ -62,7 +62,12 @@ That is deliberate. Lights are placed switched off and tagged `CityLight`. The c
 
 ### Does the plugin add scripts to my game?
 
-No. With the default settings a place holds geometry, tags and attributes. Drivable cars from **Spawn Car** are the exception, since a car needs its own scripts to drive.
+Not for roads, buildings or generated cities. With the default settings those are geometry, tags and attributes. Four things do add scripts, and only when you add them yourself:
+
+- A [train](./rails.md) carries the script that drives it.
+- A car from **Spawn Car** carries the scripts it needs to drive.
+- [Camera shots](./cinematic.md) that play in your game need a player script.
+- **Generator code** set to a copy in ServerStorage or ReplicatedStorage stores the code that rebuilds buildings.
 
 ### Can I use the cities in a published game?
 
