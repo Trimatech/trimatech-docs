@@ -124,6 +124,16 @@ The **Building Site** is a house going up: steel columns, beams and floors behin
 
 Columns, beams and floor slabs are parts named `Column`, `Beam` and `Slab`, so a game script can find them and knock them down.
 
+## Smokestack
+
+The **Smokestack** is the brick chimney of an old factory: eight sides that taper, a plinth with an iron door, and a flared top. Make it taller or wider like any other building. These are in **Building Settings**:
+
+- `BrickColor` is the color of the brick. The top quarter is darker, as if from soot.
+- `TrimColor` is the color of the ledge above the plinth and of the band around the top.
+- `Taper` is how wide the shaft is at the top, as a share of its foot, from 0.35 to 1. A 1 makes it straight.
+- `Straps` is the number of iron straps around the shaft, from 0 to 24.
+- `Ladder` and `Emissions` turn off the ladder and the smoke.
+
 ## Join buildings
 
 Buildings of the tiled kind join when they overlap or touch. Stack one on a roof, or push a smaller extension against a side, and the covered walls are trimmed. Set a building's `JoinBuildings` attribute to false to keep it separate.
