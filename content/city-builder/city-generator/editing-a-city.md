@@ -37,18 +37,24 @@ A button appears once a setting in its group differs from what the city was buil
 A generated city is made of the same things you place by hand.
 
 - Its streets are ordinary roads. The Roads tool's **Edit**, **Upgrade**, **Roadside** and **Details** all work on them.
-- A road you draw, lay with **Junctions** or widen takes the city's trees, bushes and stumps off its asphalt and sidewalks, and its street furniture off the asphalt. Street furniture already on a sidewalk stays. Undo brings them back with the road. Removing the road later does not plant them again.
-- Buildings and their lots stay where they are. Draw around them: a road drawn through a lot runs through its building.
+- A road you draw, lay with **Junctions** or widen takes the city's trees, bushes and stumps off its asphalt and sidewalks, and its street furniture off the asphalt. Transformer kiosks and rows of waste containers go from its sidewalks too. Other street furniture on a sidewalk stays. Undo brings them back with the road. Removing the road later does not plant them again.
+- A road you draw through a building takes the building, its yard and its door path away. The status line says how many went, and one undo brings the road and the buildings back to how they were. The empty ground beside the new road gets no new buildings by itself.
 - Its buildings are ordinary buildings. Move, resize or restyle them, or open one in the Building Designer.
 - A **Hole** model cuts a city building the same way it cuts any other.
 
 ## Hand edits are protected
 
-Once you move, resize, remove or restyle a building by hand, or change the road layout, the plugin stops replacing buildings city-wide. The status line says what blocks it. For a road edit, the way on is to undo the edit or generate a new city.
+**Change buildings** works around what you did by hand:
 
-When the status line offers **Select in Workspace**, click it to highlight the buildings that blocked the change. Inspect their position, size and settings before deciding whether to undo. A deleted building has nothing left to select.
+- A building you moved, resized or restyled stays as it is.
+- A lot you emptied stays empty.
+- A lot under or right against a new road is left alone. So is a lot whose street you removed.
 
-The plugin protects your edits. It does not replan the city around them. So do the city-wide passes first: settle on a bundle and a building mode, then start editing by hand.
+Every other building changes. The status line counts what was left and says why. To give a building you edited the new look too, undo your edit first.
+
+**Add details** needs the roads and buildings the city was built with. If you changed them, the status line says what blocks it. When it offers **Select in Workspace**, click it to highlight those buildings. A deleted building has nothing left to select.
+
+The plugin does not plan the city again around your edits. So do the city-wide passes first: settle on a bundle and a building mode, then start editing by hand.
 
 ## Checking a city
 

@@ -38,6 +38,8 @@ Draw has three cards. **Draw settings** holds the road itself: its type, lanes, 
 
 **C** switches between straight and curved roads. While **Straight roads** is on, holding the button lays that one road curved, and the other way round.
 
+In a big city a plain strip follows the mouse while it moves. Hold the mouse still for a moment and the full preview shows, with its junctions, bridges and slope. Clicking works at any time.
+
 ## Join roads
 
 Roads snap to the ends and sides of other roads. Start or end a road on another one and the plugin builds a junction there, with crosswalks, stop lines and lane arrows. The road types decide whether the junction gets traffic signals. You can change that afterwards with **Junctions**, in its **Control** mode.
@@ -70,7 +72,7 @@ Pick **Upgrade**, then pick the new type under **Road**. Point at a segment to p
 
 ## Road style
 
-Under **Road settings**, **Style** picks Realistic, Cartoony or Low detail. The style sets the materials and decides whether crosswalks, signals and island trees are drawn. The rows below it set the colors and materials of each part: road, sidewalks, curbs, islands and markings.
+Open **Road settings**. It folds away once the place has roads. **Style** picks Realistic, Cartoony or Low detail. The style sets the materials and decides whether crosswalks, signals and island trees are drawn. The rows below it set the colors and materials of each part: road, sidewalks, curbs, islands and markings.
 
 ### Use a custom material
 
@@ -95,6 +97,17 @@ The **Look** tab changes tint, transparency, reflectance and shadow casting. **F
 
 **Markings** on Realistic is **Regional**: the roads are painted the way the bundle's sign pack country paints them. That sets the center line's color and pattern on two-lane and wider roads, which edge lines are yellow, how long the lane dashes are, and the crosswalk pattern. With the sign pack on **Automatic**, a generated city follows its map's country, so Oslo gets yellow center lines and Stockholm white ones. Roads you draw yourself get **Classic** until the bundle names a sign pack. Pick another marking style to paint the same everywhere.
 
+| Marking style | What it paints |
+| --- | --- |
+| **Classic** | A yellow double center line, lane dashes, edge lines and striped crosswalks. |
+| **Classic without edge lines** | Classic without the line along each curb. |
+| **European** | A white dashed center line. |
+| **American** | Classic's lines, with crosswalks drawn as two plain lines. |
+| **Single yellow line** | Classic with one solid yellow center line. |
+| **Single line, ladder zebras** | A solid white center line, no edge lines, and a bar on each side of the crosswalk stripes. |
+| **Center line only** | A white dashed center line and nothing else but crosswalks. |
+| **Unmarked** | Nothing. The asphalt stays bare. |
+
 A style change is not built until you apply it. **Apply to all roads** builds every road again with the new settings at once.
 
 ## Lane width
@@ -103,11 +116,11 @@ A style change is not built until you apply it. **Apply to all roads** builds ev
 
 | Preset | Studs | Lane |
 | --- | --- | --- |
-| Old town | 10.5 | about 3.0 m |
-| Japan | 11.5 | about 3.25 m |
-| Europe | 12.5 | 3.5 m |
-| USA / Canada / UK | 13 | 12 ft, 3.65 m |
-| Wide | 13.5 | 3.75 m, as on the German Autobahn |
+| Old town | 10.5 | about 3.0 m, old towns and narrow city streets |
+| Japan | 11.5 | about 3.25 m, city streets in Japan, Korea and Taiwan |
+| Europe | 12.5 | 3.5 m, most of Europe, Australia and China |
+| USA / UK | 13 | 12 ft or 3.65 m, the USA, Canada and the UK |
+| Wide | 13.5 | 3.75 m, the German Autobahn and other highways |
 
 **Custom** takes any width from 3 to 240 studs in half-stud steps, for games built at a smaller or bigger scale. No road is narrower than 4 studs or wider than 480, so a road with many lanes stops at 480 and its lanes share the width. Turn arrows are left off lanes too narrow for them. Places made before this setting existed are at 13 studs.
 

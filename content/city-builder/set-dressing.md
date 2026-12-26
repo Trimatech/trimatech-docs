@@ -4,7 +4,7 @@ sidebar_position: 8.3
 description: Scatter small props over a city by rules, with a live preview and one undo step per run.
 ---
 
-Press **Prop Scatter** on the toolbar. The dock fills a city with small props so its streets look lived in. Luggage, shopping carts, paper, sandbags, wrecked cars, roadblocks and stunt ramps all come built in, and you can add your own models.
+Press **Prop Scatter** on the toolbar. The dock fills a city with small props so its streets look lived in. Shopping carts, dumpsters, luggage, paper, sandbags, wrecked cars, roadblocks and stunt ramps all come built in, and you can add your own models.
 
 A preset decides what goes where. It holds a list of rules, one per kind of prop or group of props.
 
@@ -33,18 +33,19 @@ The trash button next to **Scatter** clears the city's props. That is one undo s
 
 ## Built-in presets
 
-Built-in presets show "(built in)" in the list. **Evacuation** is the default.
+**Everyday street** is the default. The list shows the everyday presets first, then the disaster ones, then your own.
 
 | Preset | What it places |
 | --- | --- |
+| **Everyday street** | Dumpsters beside shops and industry, a few carts near supermarkets and shops, small groups of traffic cones at the curb, and a little paper. |
+| **Litter only** | Loose sheets and paper drifts, with more near intersections and bus stops. |
+| **Stunt jumps** | The six ramps on road lanes. Adds to the city's scatter instead of replacing it. |
 | **Evacuation** | Luggage at doors and dropped along the street, a spilled case, carts near supermarkets, shops and parking, strollers, paper, abandoned and crashed cars, and dumpsters. |
-| **Burned-out street** | Burned and crashed cars, smoking dumpsters and paper. |
 | **Police roadblocks** | Police cars parked across the road near intersections behind a row of police barricades, cones around them, lines of concrete barriers, and rows of red and white plastic barriers near junctions. |
 | **Flood defense** | Sandbag walls across doorways and along building fronts, sandbag lines across the road, and spare bags near those lines. |
 | **Relief camp** | Rows of tents in parks, a sandbag ring around them with two openings, and clutter and paper among the tents. |
-| **Litter only** | Loose sheets and paper drifts, with more near intersections and bus stops. |
+| **Burned-out street** | Burned and crashed cars, smoking dumpsters and paper. |
 | **All models** | Every built-in model, one rule per family, each where it would stand. |
-| **Stunt jumps** | The six ramps on road lanes. Adds to the city's scatter instead of replacing it. |
 
 ## Preview
 

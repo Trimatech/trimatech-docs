@@ -4,7 +4,7 @@ sidebar_position: 3
 description: Choose whether roads carve terrain, reshape a plate of parts, or lie on a baseplate.
 ---
 
-Roads need ground to lie on. The **Terrain** section of the Roads tool picks one of three kinds for the place's road network under **Ground**, before the first road. After that it shows the kind the roads were started on, so every tool that draws, edits or removes roads works on the same ground.
+Roads need ground to lie on. The **Terrain** section of the Roads tool picks one of three kinds for the place's road network under **Ground**, before the first road. After that the section folds away and shows the kind the roads were started on, so every tool that draws, edits or removes roads works on the same ground.
 
 ## Terrain
 
@@ -37,6 +37,8 @@ Use it when your game does not use Terrain, or when you want the low-poly look.
 ## On the surface
 
 Roads lie on whatever is under them, such as a baseplate, and nothing is reshaped. This is the fastest kind and the right one for a flat map.
+
+Where a road climbs off the floor, such as the ramp to a bridge, concrete walls hold it up until its deck starts. Terrain and Part ground bank earth up to the road instead. Roads built before this version get their walls the next time you edit them.
 
 ![A small road network lying flat on a green plate](../img/roads-drawn.jpg)
 

@@ -1,10 +1,35 @@
 ---
 title: Using a city in your game
 sidebar_position: 9
-description: The tags and attributes the plugin leaves on lights, parking spaces, props, walls, game stops and race tracks.
+description: Make a lighter copy of a city to publish, and read the tags and attributes on lights, parking spaces, props, walls, game stops and race tracks.
 ---
 
 Roads, buildings and generated cities add no scripts to your place. Trains, drivable cars and camera shots do, see [the FAQ](./faq.md#does-the-plugin-add-scripts-to-my-game). The plugin marks what it builds with CollectionService tags and attributes, and your game reads them.
+
+## Prepare for game
+
+The City Generator dock has a **Prepare for game** section near the bottom. Use it before you publish.
+
+1. Upload any road or building meshes that are still waiting. The button refuses until you do.
+2. Press **Prepare for game**. A lighter copy takes the place of everything the plugin built.
+3. Playtest and publish.
+4. To change the city later, press **Go back to editing**.
+
+Your editable city waits in `ServerStorage.CityBuilderEditable` with its tags switched off, so `GetTagged` finds only the copy. It is still saved in the place file, and the server loads it. To leave it out, publish from a second copy of the place file and delete that folder there. That copy can no longer be edited with the plugin.
+
+What the copy leaves out or changes:
+
+- The `Data` folders, which hold the road network and the city plan.
+- The plugin's own attributes and tags. Everything named on this page stays, and so do attributes and tags you added.
+- Building settings. Buildings become plain Models. A building stays as it was if its generator code is copied into the place.
+- Shadows on road tops.
+- The red `RoadWarnings` markers.
+- Buildings stream as whole Models (`ModelStreamingMode` is `Atomic`). With the default mode, Roblox sends every building's Model and folders to each player who joins, however far away it is.
+- Raycasts hit a building's invisible collision blocks. In the editable city they hit the detailed parts instead. Tagged parts and breakable buildings still take raycasts.
+
+The dock lists instances, parts, shadow casters, attributes and saved data before and after. Terrain is shared by both and does not change.
+
+Changes you make to the copy itself are lost when you go back. Things you build beside it are kept.
 
 ## Lights
 
@@ -130,6 +155,8 @@ The props go in a `Dressing` folder under the city, or under `CityBuilderOutput`
 
 By default the code that bakes buildings stays in the plugin, so a published game holds only geometry. If your game resizes or rebuilds buildings while it runs, set **Generator code** to a copy in ServerStorage or ReplicatedStorage. See [generator code](./buildings/building-designer.md#generator-code).
 
+In a running game Roblox keeps at most 1 KB of attributes on each building and drops the rest as the place loads, with a "Removed invalid attribute" warning for each. A building with many hand edits, or a polygon building with many corners, can lose settings this way. Its parts stay as they were, but if your game then resizes it, it is rebuilt without the lost settings. Test each building your game changes in a playtest first.
+
 ## Breakable buildings
 
 A polygon building with **Breakable** on is baked for a game that knocks it down. The **Breakable** bundle turns it on for the city's buildings. Only polygon buildings come apart this way, so kit models and square buildings in that bundle stay whole.
@@ -168,6 +195,7 @@ Floor slabs and roofs end inside the walls, at least 0.15 studs behind their out
 | Location | Holds |
 | --- | --- |
 | `CityBuilderOutput` | The road network, the rail network and generated cities. |
+| `ServerStorage.CityBuilderEditable` | The editable city while the place shows the [game copy](#prepare-for-game). |
 | `ServerStorage.ProceduralSources` | The piece sets buildings are made from. |
 | `ServerStorage.CityBuilderStyles` | Your building styles. |
 | `ServerStorage.CityBuilderBundles` | Your bundles. |

@@ -10,9 +10,39 @@ The whole layout is one step, **Lay out city**. The map in the dock redraws on e
 
 <img src={require("../img/dock-generated-layout.png").default} alt="The City Generator dock with Source set to Generated, showing the layout map and the Land and Blocks groups" width="360" />
 
+## Start from a preset
+
+**Presets**, above the map, has six cities to start from. Click one and the map shows its streets. Nothing is built until you press **Generate city**, and a city that already stands is left alone.
+
+| Preset | What you get |
+| --- | --- |
+| **Small town** | Bent streets and buildings of up to four stories on low hills, with a walkable old town. |
+| **Downtown** | A tight grid of towers with a wide avenue every second street. |
+| **Suburb** | Houses with yards on bent streets, with parks and ponds. |
+| **Industrial coast** | Big factory blocks by the sea, inside a ring road. |
+| **Island city** | Towers on a hill, houses by the shore and sea all round. The largest of the six, and the slowest to build. |
+| **Main street** | The cartoony shopping street described below. |
+
+A preset sets the whole layout, the land and **Max stories**. Your bundle, building style, ground and road settings stay as they are, with two exceptions:
+
+- A preset with a sea needs ground that can show water, so **On the surface** changes to **Part ground**.
+- **Main street** brings its own bundle, ground and roads. Pick another preset or street style and your own settings come back, except any you changed in the meantime.
+
+**Go back to my settings** puts the dock back to how it was before you picked a preset.
+
+### Save and share your own
+
+Open **My presets** under the cards. Type a name and press **Save my settings** to keep the layout, the land and **Max stories** as they are now.
+
+- The check mark uses a preset.
+- The copy button shows the preset as text. Click the text, copy it and send it to a friend.
+- The trash button deletes a preset. **Bring it back** undoes that.
+
+To add a friend's preset, paste its text into **Preset text** and press **Add from text**. Text that is not a preset changes nothing.
+
 ## Generate Main Street
 
-1. Choose **Generated → Lay out city → Streets → Main Street**. This selects the **Cartoony** bundle, flat part ground, part roads and catalog buildings.
+1. Choose **Generated → Lay out city → Streets → Main Street**. This selects the **Cartoony** bundle, flat part ground, part roads and catalog buildings. Choosing another street style brings your own settings back.
 2. Set **Open field width** from 120 to 440 studs. The default field is 320 by 120 studs. Relative to the build origin it runs from X −70 to 250 and Z 0 to 120. The street runs along X at Z −44.
 3. Use **Shuffle** for different building sizes, colors, heights, shop signs and roof spires. Keep **Max count** at 82 or higher for the full street and skyline. A lower **Max stories** still limits tower heights.
 4. Set **Park swings** and **Ponds in parks**, then enable **Plants and props** to place one editable **Low Poly Park**.
@@ -55,9 +85,12 @@ The open field leaves room for your own playable building and equipment. Add gam
 | **Ponds in parks** | Most parks big enough get a pond in the middle. |
 | **Ring road** | The streets around the edge of the city are four-lane avenues, so traffic can go around it. |
 | **Old town** | The side streets around the middle blocks are walkways closed to traffic, and those blocks hold mid-rise shops and apartments instead of towers. |
+| **Uneven blocks** | On for a new city. Lots get mixed widths and depths, some buildings stand back from the sidewalk, and shops line the avenues. In an **Organic** layout the side streets bend too. Turn it off for blocks that all match. |
 | **Roundabouts where avenues cross** | Each crossing of two avenues becomes a two-lane roundabout. The four blocks around it lose their corner lots. |
 
-**River** and **Sea** are in the **Land** group. **Ring road** and **Roundabouts where avenues cross** are in **Avenues**. **Old town** and **Ponds in parks** are in **Zoning**.
+Signs over the avenues point to the city center and show how far it is by road. **Suburb** and **Industrial** layouts have their center outside, to the north. An avenue with no way to the center straight ahead gets no overhead sign.
+
+**River** and **Sea** are in the **Land** group. **Ring road** and **Roundabouts where avenues cross** are in **Avenues**. **Old town** and **Ponds in parks** are in **Zoning**. **Uneven blocks** is in **Variation**, under the seed.
 
 Rivers and seas are dug as water on Terrain ground. Part ground lays them as flat water parts on the plate, with nothing dug. On the surface leaves a river as a green strip and the shore dry.
 

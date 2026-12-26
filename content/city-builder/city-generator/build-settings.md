@@ -20,7 +20,7 @@ The time beside **Roads** includes shaping the ground under the streets. Untick 
 
 | Setting | Options |
 | --- | --- |
-| **Ground** | The same three kinds as the road tools' [ground](../roads/ground.md). **Terrain (carve and fill)** paints voxel terrain over the whole area, with water where the map or the layout has it. **Part ground** lays one plate under a flat city, or blocks and wedges under hills, with water as flat blue parts where the map or the layout has it. It builds faster and moves with the city. **On the surface (baseplate)** lays no ground at all: the city stands flat at its build height and whatever is already there shows between the lots. It is the fastest build. |
+| **Ground** | The same three kinds as the road tools' [ground](../roads/ground.md). **Terrain** paints voxel terrain over the whole area, with water where the map or the layout has it. **Part ground** lays one plate under a flat city, or blocks and wedges under hills, with water as flat blue parts where the map or the layout has it. It builds faster and moves with the city. **On the surface (baseplate)** lays no ground at all: the city stands flat at its build height and whatever is already there shows between the lots. It is the fastest build. |
 | **Ground material** | Appears for **Part ground**. **Bundle** follows **Bundles → Plants → Ground**. Choose a material here to override it for this city. |
 | **Ground color** and **Presets** | Click a preset, enter RGB values or click the color chip to open the picker. The first preset restores the original green. Color tints the material you chose. When editing a city on Part ground, the color and material update in place. Undo restores the previous appearance. |
 | **Land** | **Flat**, **Hills** from noise, or **Real**, which reads the place's real elevation. Real needs Terrain ground and a real place. On the surface is always flat. |
@@ -149,6 +149,6 @@ Ground and footpaths take longer on large areas.
 **Generate city** builds the city. Once a city exists the button splits in two.
 
 - **Regenerate** replaces the selected stages of the city you are editing, as one undo step.
-- **Generate new** builds a second city and leaves the first one standing.
+- **Generate new** builds a second city and leaves the first one standing. Move **Position** first, or the new city lands on top of the old one.
 
 The **Stages to build** group picks the stages: ground, roads, buildings, and plants and props. With a stage unticked, Regenerate keeps what the city already has for it. **Road warnings** adds red markers where a road is missing or disconnected.

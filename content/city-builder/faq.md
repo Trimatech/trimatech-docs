@@ -20,9 +20,9 @@ Build time grows with the number of buildings. The estimate above the build butt
 
 A city holds at most 4,000 road segments, and tiny networks cut off from the rest are dropped. Where two mapped roads cannot both stand, one of them goes. The city folder's `DroppedRoads` attribute counts them.
 
-### Change buildings is blocked
+### Change buildings left some buildings as they were
 
-You edited a building or the road layout by hand, and the plugin will not overwrite that. The status line says what blocks it. See [editing a finished city](./city-generator/editing-a-city.md#hand-edits-are-protected).
+You edited those buildings by hand, or drew a road through or right beside them, and the plugin does not overwrite that. The status line counts them and says why. See [editing a finished city](./city-generator/editing-a-city.md#hand-edits-are-protected).
 
 ## Roads
 
@@ -59,6 +59,10 @@ Load it in the Building Designer and press **Update building generator**.
 ### The street lights are off
 
 That is deliberate. Lights are placed switched off and tagged `CityLight`. The code to turn them on is in [using a city in your game](./game-integration.md#lights).
+
+### Output says "Removed invalid attribute" in a playtest
+
+Roblox lets each building keep 1 KB of settings while the game runs, and some buildings have more. The building still looks right, because its parts are saved with the place, and your place in Studio keeps every setting. It only matters if your game changes buildings while it runs. See [buildings at runtime](./game-integration.md#buildings-at-runtime).
 
 ### Does the plugin add scripts to my game?
 
