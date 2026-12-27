@@ -60,6 +60,10 @@ With **Bridge over water** on, a road drawn across water climbs to a bridge deck
 
 A road far enough below the ground bores a tunnel. On terrain the plugin cuts the bore, lines the walls and builds a portal that fits the hillside at each end. The quickest way to make one is to draw with **Hold** straight into a hill.
 
+Open **Height and bridges → Bridges and tunnels**. Choose **Box**, **Arched** or **Round** under **Tunnel**, then pick the lighting. **Extra width per side** adds up to 12 studs on each side. Set it to 4 to make the opening 8 studs wider while keeping the lanes and sidewalks the same size. **Extra height** raises the roof by up to 24 studs. The portal moves deeper into the hill if the roof needs more cover. If the hill is too low, the road stays in a cutting.
+
+For an existing road, choose **Upgrade → Tunnels only**. Set the shape, lighting, width and height, then click a road or drag across several segments. They keep their road types and bridge settings. Set both numbers to zero to restore the usual dimensions.
+
 ![A four-lane road entering a tunnel through a grass hill](../img/roads-tunnel.jpg)
 
 ## Roads over roads

@@ -8,6 +8,8 @@ Pick **Edit** under **Action**. Roads drawn by hand and roads of a generated cit
 
 <img src={require("../img/dock-edit.png").default} alt="The Edit settings card with the Height, Hug ground, Level and Bridge over water rows" width="380" />
 
+Use **Upgrade → Tunnels only** to [resize a tunnel or change its lighting](./heights.md#tunnels) along one or more road segments.
+
 ## Move and bend
 
 - Drag a junction to move it. Every road that meets there follows.

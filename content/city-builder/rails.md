@@ -44,6 +44,23 @@ Ends snap to the ends of existing tracks. Start or end a track on the middle of 
 
 In **Draw**, the **Track** panel sets how the next track looks. Choose **Style** to apply those settings to each track you click. Press **Shift** over a track to copy its settings. In **Edit**, open the **paint bucket** to change individual settings on one track.
 
+**Track preset** changes the bed, heights, sleeper spacing and detail. Try **Low profile** if the rails look too tall next to a car, or **Lightweight** to use fewer parts on long routes. A preset keeps your single or double layout, sleeper material, wires, bridge and tunnel settings.
+
+| Preset | Bed above ground | Rail above bed | Sleepers |
+| --- | ---: | ---: | --- |
+| Realistic | 0.9 studs | 2.1 studs | Detailed, every 10 studs |
+| Low profile | 0.4 studs | 1.4 studs | Simple, every 10 studs |
+| Lightweight | 0.5 studs | 1.5 studs | Simple, every 16 studs |
+| Embedded tram | 0.2 studs | 0.15 studs | Hidden in a concrete slab |
+
+Open **Track profile** to set **Bed height**, **Rail height** and **Sleeper spacing** individually. The height of the rail above flat ground is the two heights added together. For example, the tram rail stands 0.35 studs above the ground. Connected ends keep their running height. Trains keep the same size and gauge.
+
+**Detail** controls the pieces along an ordinary stretch of track. **Simple sleepers** leaves out the fasteners. **Rails only** seats the rails directly on the bed. Lower **Rail height** to sink them farther into it. Switching back to physical sleepers restores the previous height unless you adjusted it. For **Sleeper image**, enter a Roblox image ID your place can use. Use a tile with one sleeper across its width. The image repeats once per sleeper spacing and once across each line. Switches keep their own working geometry.
+
+With a **Sleeper image**, the bed starts 0.2 studs above ground and the rails rise 0.35 studs above the image. Adjust **Rail height** up to 1.2 studs to keep the rail feet on the bed. Clearing the image brings back simple sleepers and your previous heights.
+
+While drawing, the cursor shows an approximate part count for the track itself. Bridges, tunnels, fences, stations and other fixtures can add more.
+
 - **Tracks**: one line, or two lines side by side on one wide bed.
 - **Bed**: ballast, a concrete slab or grass.
 - **Sleepers**: wood or concrete.
@@ -52,7 +69,10 @@ In **Draw**, the **Track** panel sets how the next track looks. Choose **Style**
 Open **Bridges and tunnels** at the bottom of the panel for the rest:
 
 - **Bridge**: what holds the track up where it stands high. It has the same types as roads. Press **B** while drawing for the next type.
-- **Tunnel** and **Tunnel lights**: the shape and lights of any tunnel the track digs.
+- **Tunnel** and **Tunnel lights** set the shape and lighting.
+- **Extra width per side** moves each wall out by 0 to 12 studs. **Extra height** raises the roof by 0 to 24 studs. Leave both at zero for the original size. A taller tunnel needs more ground above the track.
+
+To change an existing tunnel, set its dimensions, shape and lights in **Draw**. In **Edit**, open the track’s paint bucket and choose **Apply tunnel settings**. The track keeps its layout, bed, wires and bridge. You can also pick a **Track preset** directly in the paint bucket.
 
 To reuse a track’s look, choose **Copy to Draw** in its paint bucket or press **Shift** over it while drawing. To apply the full look to another track, open that track’s paint bucket and choose **Use Draw settings**.
 
@@ -66,7 +86,7 @@ Before you click, the preview shows the tunnel's walls and portals and the bridg
 
 Only Terrain is dug or built up. Ground made of parts is not. The rail network remembers what the ground looked like before a track first dug into it. When you remove or move a track, that ground comes back.
 
-Tunnels are as tall as road tunnels. Inside one, the overhead wire hangs lower so it fits under the roof, and no masts stand there.
+Rail and road tunnels start at the same height. Inside one, the overhead wire hangs lower so it fits under the roof, and no masts stand there.
 
 ## Tight turns and steep slopes
 
