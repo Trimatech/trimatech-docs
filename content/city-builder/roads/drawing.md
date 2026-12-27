@@ -24,7 +24,7 @@ The tool you picked last stays outlined while the road builder is stopped, and t
 
 ![Roads on terrain: an overpass on piers, a tunnel through a hill, a roundabout and a bridge over a river](../img/roads-network.jpg)
 
-Draw has three cards. **Draw settings** holds the road itself: its type, lanes, guardrail and street furniture. **Curves and corners** holds **Straight roads**, **Corners** and **Show lane paths**. **Height and bridges** holds **Height** and **Level**, and under them a folded **Bridges and tunnels** group with the bridge and tunnel settings.
+**Draw settings** holds the road type, lanes, guardrail and street furniture. **Curves and corners** holds **Straight roads**, **Corners** and **Show lane paths**. Set **Height** and **Level** in **Road height**. The **Bridges** and **Tunnels** cards below it open independently.
 
 ## Draw a road
 

@@ -4,7 +4,7 @@ sidebar_position: 2
 description: Grade a road to the ground, climb at an even slope, hold a height, and let the plugin build decks and tunnels.
 ---
 
-A road's height comes from the **Height** setting in the Draw tool's **Height and bridges** card. The plugin turns a road into a bridge or a tunnel on its own when it runs far enough above or below the ground.
+In **Draw → Road height**, choose how the road follows the ground. The plugin turns a road into a bridge or a tunnel on its own when it runs far enough above or below the ground.
 
 ## Height modes
 
@@ -26,7 +26,7 @@ A road far enough above the ground stands on a deck with piers. You do not pick 
 
 ![A two-lane road crossing a river on a short bridge deck](../img/roads-water-bridge.jpg)
 
-Open **Bridges and tunnels** in the **Height and bridges** card. **Bridge** picks the bridge type for the road, and **Bridge color** its paint. Choose an installed MaterialVariant directly, or select a part in Studio and pick **Like the selected part** to copy its tint, material, variant, transparency, reflectance and shadow setting. The bridge’s Edit card offers both options and your saved presets. The sliders button beside **Bridge color** [edits the look](drawing.md#use-a-custom-material) and saves a finish. **Guardrail**, in the Draw settings card, sets the railing a deck gets.
+Open **Draw → Bridges**. **Bridge** picks the bridge type for the road, and **Bridge color** its paint. Choose an installed MaterialVariant directly, or select a part in Studio and pick **Like the selected part** to copy its tint, material, variant, transparency, reflectance and shadow setting. The bridge’s Edit card offers both options and your saved presets. The sliders button beside **Bridge color** [edits the look](drawing.md#use-a-custom-material) and saves a finish. **Guardrail**, in the Draw settings card, sets the railing a deck gets.
 
 **Auto, by span** is the default. A road raised over land stays a deck on piers, however long it runs: over flat ground, across a dry valley or over another road. Arches, cable-stayed and suspension bridges only go up where the road crosses water. There Auto measures the span as the water plus 24 studs of each bank and picks by its length: a beam under 100 studs, an arch to 260, cable-stayed to 700, suspension past that. On a long raised road that crosses a stream, only the stream gets the bridge, and the rest of the road stays on piers. Pick a type yourself and the road builds it over land too. The [Edit](./editing.md) tool's violet bridge disc changes the type of a road you already drew.
 
@@ -62,7 +62,7 @@ A road far enough below the ground bores a tunnel. On terrain the plugin cuts th
 
 ![A four-lane road entering a tunnel through a grass hill](../img/roads-tunnel.jpg)
 
-Open **Height and bridges → Bridges and tunnels**. Pick a shape and lighting independently.
+Open **Draw → Tunnels**. Pick a shape and lighting independently.
 
 - **Tunnel** sets the shape of the ceiling and both entrances. Choose **Box, flat roof**, **Arched roof** or **Round bore**.
 - **Tunnel lights** offers **Ceiling lamps**, **Wall lamps**, **Light strip** and **No lights**. The strip runs along the roof.
@@ -97,11 +97,15 @@ Doors, hatches and cabinets appear in stretches of 20 studs or more. Each fixtur
 
 ### Resize an existing road tunnel
 
+In **Edit**, click the road between its ends and open **Tunnels**. The card shows that segment’s current settings. Change any setting to apply it immediately. Click another segment to switch. Your **Draw** settings stay the same.
+
+To apply the same settings to several segments at once, use **Upgrade**.
+
 1. Choose **Upgrade → Tunnels only**.
 2. Set the shape, lighting, wall details, width and height. For the wider opening above, enter **8** for **Extra width per side** and **10** for **Extra height**. The opening gets 16 studs wider overall.
 3. Click one road or drag across several segments. The lanes, sidewalks, road type and bridge settings stay the same.
 
-Set both numbers to zero and apply again to restore the usual dimensions. For a railway, use [Apply tunnel settings](../rails.md#tunnels-and-bridges). The [video](../rails.md#track-options) shows rail tunnels at **0:36**, road tunnels at **0:51** and tunnel details at **0:57**.
+Set both numbers to zero and apply again to restore the usual dimensions. For a railway, see [editing rail tunnels](../rails.md#tunnels-and-bridges). The [video](../rails.md#track-options) shows rail tunnels at **0:36**, road tunnels at **0:51** and tunnel details at **0:57**.
 
 ## Roads over roads
 

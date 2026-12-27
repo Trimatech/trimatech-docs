@@ -59,16 +59,18 @@ In **Draw**, open **Track** to set up the next track. The cursor estimates how m
 | Lightweight | 0.5 studs | 1.5 studs | Simple, every 16 studs |
 | Embedded tram | 0.2 studs | 0.15 studs | Hidden in a concrete slab |
 
-Choose one or two lines under **Tracks**. Both lines share a **Bed** of ballast, concrete or grass. **Sleepers** can be wood or concrete. Turn on **Overhead wires** to add masts and a wire over each line.
+Choose one or two lines under **Tracks**. Both lines share the same **Bed** setting. Choose ballast, concrete, grass or **None**. **Sleepers** can be wood or concrete. Turn on **Overhead wires** to add masts and a wire over each line.
 
 ### Track profile
+
+Choose **Bed → None** to lay track directly on an existing surface. Keep the sleepers or choose **Detail → Rails only** for bare rails. **Bed height** and **Sleeper image** are hidden until you select a bed again. Your previous bed height and image are saved.
 
 Open **Track profile** to adjust the heights and spacing in studs.
 
 | Setting | Range | What it measures |
 | --- | --- | --- |
 | **Bed height** | 0.1–2 | From the ground to the top of the bed |
-| **Rail height** | 0.1–2.1 with physical sleepers, 0.1–1.2 without | From the bed to the top of the rail |
+| **Rail height** | 0.1–2.1 with physical sleepers, 0.1–1.2 without | From the bed or ground to the top of the rail |
 | **Sleeper spacing** | 4–32 | Between sleepers or repeats of your image |
 
 Add the two heights to get the rail height above flat ground. For example, **Embedded tram** puts the rail 0.2 + 0.15 = 0.35 studs above ground. Joined ends keep their running height. Trains keep the same size and gauge.
@@ -95,9 +97,9 @@ This example uses a sample wood image every 8 studs. With an image, the bed star
 
 ## Tunnels and bridges
 
-In **Draw → Track**, open **Bridges and tunnels**. Choose a **Bridge** type or press **B** while drawing to cycle through the types.
+In **Draw** or **Style**, open **Bridges** below **Track**. Choose a **Bridge** type or press **B** while drawing to cycle through the types.
 
-Roads and rails share the same [tunnel shapes and lights](./roads/heights.md#tunnels). Choose **Tunnel** for the shape of the ceiling and both entrances. Set **Tunnel lights** separately. **Extra width per side** moves each wall out by 0 to 12 studs. **Extra height** raises the roof by 0 to 24 studs. Both openings match the wider, taller tunnel. Leave both at zero for the original size.
+Open **Tunnels** for the same [tunnel shapes and lights](./roads/heights.md#tunnels) as roads. Choose **Tunnel** for the shape of the ceiling and both entrances. Set **Tunnel lights** separately. **Extra width per side** moves each wall out by 0 to 12 studs. **Extra height** raises the roof by 0 to 24 studs. Both openings match the wider, taller tunnel. Leave both at zero for the original size.
 
 | Standard rail tunnel | 8 studs wider on each side and 10 studs taller |
 | :-: | :-: |
@@ -111,7 +113,9 @@ Under **Extra height**, choose the [tunnel details](./roads/heights.md#tunnel-de
 
 ![A pair of jet fans above two tracks with overhead wires and a light strip down the middle](./img/rail-tunnel-details.jpg)
 
-To change one detail on an existing track, open its paint bucket in **Edit** and choose **Tunnel details**. To change several settings at once, set the shape, lights, wall details and dimensions in **Draw**. In **Edit**, open the track’s paint bucket and choose **Apply tunnel settings**. The track keeps its layout, bed, wires and bridge.
+In **Edit**, click a track and open **Tunnels**. The card shows that track’s current settings. Change the shape, lights, dimensions or fittings to update just that track. Click another track to switch. Your **Draw** settings stay the same.
+
+To copy all the tunnel settings from **Draw**, open the track’s paint bucket in **Edit** and choose **Apply tunnel settings**. The track keeps its layout, bed, wires and bridge.
 
 Use **Hold** or **Slope** to run a track into a hill. Tracks dig into hills the same way roads do. Where the hill is tall enough, the track digs a tunnel with a portal at each end, and walls run along the way in until the ground is low again. Where the hill is lower, the track cuts through it with smooth sloped sides.
 

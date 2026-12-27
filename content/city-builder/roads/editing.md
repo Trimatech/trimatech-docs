@@ -8,7 +8,7 @@ Pick **Edit** under **Action**. Roads drawn by hand and roads of a generated cit
 
 <img src={require("../img/dock-edit.png").default} alt="The Edit settings card with the Height, Hug ground, Level and Bridge over water rows" width="380" />
 
-Use **Upgrade → Tunnels only** to [resize a tunnel or change its lighting](./heights.md#tunnels) along one or more road segments.
+Click a road between its ends, then open **Tunnels** to [change its shape, lights, dimensions or fittings](./heights.md#tunnels). Each change applies to the clicked segment. To give several segments the same settings, use **Upgrade → Tunnels only**.
 
 ## Move and bend
 
