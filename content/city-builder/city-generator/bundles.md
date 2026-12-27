@@ -82,6 +82,12 @@ When a Road tab slot holds more than one item, each spot on a road keeps the ite
 
 In the **Rails** tab, **Track pieces** changes the rails, sleepers, ballast and crossing decks. Pick **Rail kit**, **Low-poly rail kit**, **City Simulator kit** or **Plain parts**. This rebuilds drawn tracks. Each track keeps its own single or double layout, bed, sleeper choice and overhead wires.
 
+| Rail kit | Plain parts |
+| :-: | :-: |
+| ![A shaped steel rail with a narrow middle and a wide foot on the ballast](../img/rail-profile.jpg) | ![A rectangular rail resting flat on the same bed](../img/rail-plain-parts.jpg) |
+
+Choose **Plain parts** for straight-sided rectangular rails. The **Low detail** bundle already uses them. Both examples use [**Rails only**](../rails.md#track-profile) to hide sleepers on that track. You can also use rectangular rails with physical sleepers or a [repeating image](../rails.md#repeat-a-sleeper-image).
+
 Under **Track items**, choose an **Item** to see its models. You can change signals, sign boards, lamps, buffers, masts, crossing barriers, switch machines and fencing. Empty a slot to leave that item out. Fences leave gaps at platforms, crossings, bridges and tunnels. The crossing sign is also in this tab.
 
 These choices apply to drawn tracks and generated railways. To put a train on a line you draw, see [Run a train](../rails.md#run-a-train).

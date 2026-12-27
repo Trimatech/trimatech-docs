@@ -60,11 +60,48 @@ With **Bridge over water** on, a road drawn across water climbs to a bridge deck
 
 A road far enough below the ground bores a tunnel. On terrain the plugin cuts the bore, lines the walls and builds a portal that fits the hillside at each end. The quickest way to make one is to draw with **Hold** straight into a hill.
 
-Open **Height and bridges → Bridges and tunnels**. Choose **Box**, **Arched** or **Round** under **Tunnel**, then pick the lighting. **Extra width per side** adds up to 12 studs on each side. Set it to 4 to make the opening 8 studs wider while keeping the lanes and sidewalks the same size. **Extra height** raises the roof by up to 24 studs. The portal moves deeper into the hill if the roof needs more cover. If the hill is too low, the road stays in a cutting.
-
-For an existing road, choose **Upgrade → Tunnels only**. Set the shape, lighting, width and height, then click a road or drag across several segments. They keep their road types and bridge settings. Set both numbers to zero to restore the usual dimensions.
-
 ![A four-lane road entering a tunnel through a grass hill](../img/roads-tunnel.jpg)
+
+Open **Height and bridges → Bridges and tunnels**. Pick a shape and lighting independently.
+
+- **Tunnel** sets the shape of the ceiling and both entrances. Choose **Box, flat roof**, **Arched roof** or **Round bore**.
+- **Tunnel lights** offers **Ceiling lamps**, **Wall lamps**, **Light strip** and **No lights**. The strip runs along the roof.
+
+**Extra width per side** moves each wall out by 0 to 12 studs. **Extra height** raises the roof by 0 to 24 studs. Both openings match the wider, taller tunnel. A taller portal moves deeper into the hill if the roof needs more cover. If the hill is too low, the road stays in a cutting.
+
+| Box tunnel at the original size | Arched roof, 8 studs more on each side and 10 overhead |
+| :-: | :-: |
+| ![Two lanes pass through a flat-roofed portal with ceiling lamps](../img/road-tunnel-box.jpg) | ![The same two lanes pass through a taller arched portal with wall lamps and more room on both sides](../img/road-tunnel-enlarged.jpg) |
+
+### Tunnel details
+
+Under **Extra height**, turn on any combination of these options. They start off, so existing roads keep their appearance.
+
+- **Safety stripes** paint a yellow band along each wall.
+- **Reflectors** add white markers in dark frames at regular intervals. They work with or without the stripes and cast no light.
+- **Utility pipes** run red pipes along both walls and turn into the wall beside doorways.
+- **Maintenance doors** add green service doors with vents and handles.
+- **Access hatches** add round, bolted covers on the opposite wall.
+- **Fire extinguisher cabinets** add red cabinets beside the doors or on their own.
+- **Ceiling fans** hang pairs of jet fans in tunnels at least 120 studs long. They leave the center clear for lights.
+
+Doors, hatches and cabinets appear in stretches of 20 studs or more. Each fixture uses one mesh with the small details painted onto it. The doors stay closed and the fan blades are stationary. Only the cabinets have marker lights. Select **No lights** to switch off the markers along with the main lights.
+
+![A road tunnel with wall lamps, utility pipes, safety stripes, service doors and ceiling fans](../img/road-tunnel-details.jpg)
+
+| Maintenance door and extinguisher cabinet | Access hatch |
+| :-: | :-: |
+| ![A vented green door beside a red fire extinguisher cabinet](../img/tunnel-service-door.jpg) | ![A bolted access hatch between two sections of safety stripe](../img/tunnel-access-hatch.jpg) |
+
+![A close look at the two jet fans above a road tunnel](../img/tunnel-jet-fans.jpg)
+
+### Resize an existing road tunnel
+
+1. Choose **Upgrade → Tunnels only**.
+2. Set the shape, lighting, wall details, width and height. For the wider opening above, enter **8** for **Extra width per side** and **10** for **Extra height**. The opening gets 16 studs wider overall.
+3. Click one road or drag across several segments. The lanes, sidewalks, road type and bridge settings stay the same.
+
+Set both numbers to zero and apply again to restore the usual dimensions. For a railway, use [Apply tunnel settings](../rails.md#tunnels-and-bridges). The [video](../rails.md#track-options) shows rail tunnels at **0:36**, road tunnels at **0:51** and tunnel details at **0:57**.
 
 ## Roads over roads
 

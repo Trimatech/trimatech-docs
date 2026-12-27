@@ -19,7 +19,7 @@ Use **Rails** to draw tracks and place trains. For a first route, draw a straigh
 
 **Straight tracks** decides what a plain click lays, as **Straight roads** does for roads. When it is on, the track first curves off the end of the last one, as gently as a train likes, then runs straight to your click. A click too close for that gets one curve instead. When it is off, the track curves on from the last one. Press **C** to switch it. Hold still before releasing to reverse it for one track.
 
-Ends snap to the ends of existing tracks. Start or end a track on the middle of another one to branch off it. The other track is cut in two there, so the three tracks meet at one point. A track gets sleepers, fasteners and ballast. An end that joins nothing gets a buffer stop. Where a track meets a surface road, the plugin lays crossing panels and a pair of crossing signals.
+Ends snap to the ends of existing tracks. Start or end a track on the middle of another one to branch off it. The other track is cut in two there, so the three tracks meet at one point. The **Realistic** preset adds sleepers, fasteners and ballast. An end that joins nothing gets a buffer stop. Where a track meets a surface road, the plugin lays crossing panels and a pair of crossing signals.
 
 ![A level crossing with crossing signals on both sides of the street and buffer stops on the tracks behind](./img/rails-crossing.jpg)
 
@@ -42,7 +42,13 @@ Ends snap to the ends of existing tracks. Start or end a track on the middle of 
 
 ## Track options
 
-In **Draw**, the **Track** panel sets how the next track looks. Choose **Style** to apply those settings to each track you click. Press **Shift** over a track to copy its settings. In **Edit**, open the **paint bucket** to change individual settings on one track.
+<video src={require("./img/rails-and-tunnels.mp4").default} poster={require("./img/rails-and-tunnels-poster.jpg").default} controls muted loop playsInline preload="none" aria-label="Track presets, sleeper images, rail profiles and tunnel settings shown in Studio with a short explanation under each example" style={{ width: "100%", borderRadius: 8 }} />
+
+The video starts with the four presets. Skip to **0:21** for rails without sleepers, **0:27** for a repeating sleeper image, **0:36** for [tunnel shapes](#tunnels-and-bridges) or **0:57** for [tunnel details](./roads/heights.md#tunnel-details).
+
+### Track presets
+
+In **Draw**, open **Track** to set up the next track. The cursor estimates how many parts the track will use. Bridges, tunnels, fences, stations and other fixtures can add more.
 
 **Track preset** changes the bed, heights, sleeper spacing and detail. Try **Low profile** if the rails look too tall next to a car, or **Lightweight** to use fewer parts on long routes. A preset keeps your single or double layout, sleeper material, wires, bridge and tunnel settings.
 
@@ -53,30 +59,59 @@ In **Draw**, the **Track** panel sets how the next track looks. Choose **Style**
 | Lightweight | 0.5 studs | 1.5 studs | Simple, every 16 studs |
 | Embedded tram | 0.2 studs | 0.15 studs | Hidden in a concrete slab |
 
-Open **Track profile** to set **Bed height**, **Rail height** and **Sleeper spacing** individually. The height of the rail above flat ground is the two heights added together. For example, the tram rail stands 0.35 studs above the ground. Connected ends keep their running height. Trains keep the same size and gauge.
+Choose one or two lines under **Tracks**. Both lines share a **Bed** of ballast, concrete or grass. **Sleepers** can be wood or concrete. Turn on **Overhead wires** to add masts and a wire over each line.
 
-**Detail** controls the pieces along an ordinary stretch of track. **Simple sleepers** leaves out the fasteners. **Rails only** seats the rails directly on the bed. Lower **Rail height** to sink them farther into it. Switching back to physical sleepers restores the previous height unless you adjusted it. For **Sleeper image**, enter a Roblox image ID your place can use. Use a tile with one sleeper across its width. The image repeats once per sleeper spacing and once across each line. Switches keep their own working geometry.
+### Track profile
 
-With a **Sleeper image**, the bed starts 0.2 studs above ground and the rails rise 0.35 studs above the image. Adjust **Rail height** up to 1.2 studs to keep the rail feet on the bed. Clearing the image brings back simple sleepers and your previous heights.
+Open **Track profile** to adjust the heights and spacing in studs.
 
-While drawing, the cursor shows an approximate part count for the track itself. Bridges, tunnels, fences, stations and other fixtures can add more.
+| Setting | Range | What it measures |
+| --- | --- | --- |
+| **Bed height** | 0.1–2 | From the ground to the top of the bed |
+| **Rail height** | 0.1–2.1 with physical sleepers, 0.1–1.2 without | From the bed to the top of the rail |
+| **Sleeper spacing** | 4–32 | Between sleepers or repeats of your image |
 
-- **Tracks**: one line, or two lines side by side on one wide bed.
-- **Bed**: ballast, a concrete slab or grass.
-- **Sleepers**: wood or concrete.
-- **Overhead wires**: masts and a wire over each line.
+Add the two heights to get the rail height above flat ground. For example, **Embedded tram** puts the rail 0.2 + 0.15 = 0.35 studs above ground. Joined ends keep their running height. Trains keep the same size and gauge.
 
-Open **Bridges and tunnels** at the bottom of the panel for the rest:
+Under **Detail**, choose **Detailed** for sleepers with fasteners or **Simple sleepers** to leave out the fasteners. **Rails only** removes the sleepers and puts the rails directly on the bed with no gap. Lower **Rail height** to sink them farther into the bed. Switching back to physical sleepers restores the previous rail height unless you adjusted it.
 
-- **Bridge**: what holds the track up where it stands high. It has the same types as roads. Press **B** while drawing for the next type.
-- **Tunnel** and **Tunnel lights** set the shape and lighting.
-- **Extra width per side** moves each wall out by 0 to 12 studs. **Extra height** raises the roof by 0 to 24 studs. Leave both at zero for the original size. A taller tunnel needs more ground above the track.
+For rectangular rails, choose [**Plain parts** in your bundle](./city-generator/bundles.md#rails). You can use them with any **Detail** setting.
 
-To change an existing tunnel, set its dimensions, shape and lights in **Draw**. In **Edit**, open the track’s paint bucket and choose **Apply tunnel settings**. The track keeps its layout, bed, wires and bridge. You can also pick a **Track preset** directly in the paint bucket.
+### Repeat a sleeper image
 
-To reuse a track’s look, choose **Copy to Draw** in its paint bucket or press **Shift** over it while drawing. To apply the full look to another track, open that track’s paint bucket and choose **Use Draw settings**.
+1. In **Track profile → Detail**, choose **Sleeper image**.
+2. Enter the **Image ID** of a Roblox image your place can use. Make a tile with one sleeper across its width.
+3. Set **Sleeper spacing** to the distance between repeats. On double track each line gets its own strip.
+
+![Low rectangular rails resting on a ballast bed with a repeating wooden sleeper image](./img/rail-sleeper-image.jpg)
+
+This example uses a sample wood image every 8 studs. With an image, the bed starts 0.2 studs above ground and the rails rise 0.35 studs above the image. You can adjust both heights. Clear **Image ID** to bring back simple sleepers and your previous heights. Switches keep their own working geometry.
+
+### Change an existing track
+
+- To change one setting or pick a preset, choose **Edit** and open the track’s **paint bucket**.
+- To copy a track, press **Shift** over it while drawing or choose **Copy to Draw** in its paint bucket.
+- To apply the full look, choose **Style** and click each track, or choose **Use Draw settings** in one track’s paint bucket.
 
 ## Tunnels and bridges
+
+In **Draw → Track**, open **Bridges and tunnels**. Choose a **Bridge** type or press **B** while drawing to cycle through the types.
+
+Roads and rails share the same [tunnel shapes and lights](./roads/heights.md#tunnels). Choose **Tunnel** for the shape of the ceiling and both entrances. Set **Tunnel lights** separately. **Extra width per side** moves each wall out by 0 to 12 studs. **Extra height** raises the roof by 0 to 24 studs. Both openings match the wider, taller tunnel. Leave both at zero for the original size.
+
+| Standard rail tunnel | 8 studs wider on each side and 10 studs taller |
+| :-: | :-: |
+| ![A single track entering a box tunnel at the standard size](./img/rail-tunnel-box.jpg) | ![The same track with a higher roof and both approach walls moved out to meet the tunnel walls](./img/rail-tunnel-enlarged.jpg) |
+
+| Arched roof | Round bore |
+| :-: | :-: |
+| ![The high arch over a single track continues to the front of the entrance](./img/rail-tunnel-arch.jpg) | ![A round entrance over two tracks with a light strip along the ceiling](./img/rail-tunnel-round.jpg) |
+
+Under **Extra height**, choose the [tunnel details](./roads/heights.md#tunnel-details) you want. **Maintenance doors**, **Access hatches** and **Fire extinguisher cabinets** fit along the walls alongside **Safety stripes**, **Reflectors** and **Utility pipes**. **Ceiling fans** add paired jet fans in tunnels at least 120 studs long. The fans leave room for the contact wires and light strip.
+
+![A pair of jet fans above two tracks with overhead wires and a light strip down the middle](./img/rail-tunnel-details.jpg)
+
+To change one detail on an existing track, open its paint bucket in **Edit** and choose **Tunnel details**. To change several settings at once, set the shape, lights, wall details and dimensions in **Draw**. In **Edit**, open the track’s paint bucket and choose **Apply tunnel settings**. The track keeps its layout, bed, wires and bridge.
 
 Use **Hold** or **Slope** to run a track into a hill. Tracks dig into hills the same way roads do. Where the hill is tall enough, the track digs a tunnel with a portal at each end, and walls run along the way in until the ground is low again. Where the hill is lower, the track cuts through it with smooth sloped sides.
 
