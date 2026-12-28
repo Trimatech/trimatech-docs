@@ -10,7 +10,7 @@ The build step is the same for a real place and a generated layout. Each heading
 
 **Presets** is the first group. Pick one from the **Preset** menu and it sets the groups below, and the Roads and Rails tools to match. Nothing is built until you press the build button. Each preset has a picture of the same small city built with it. Point at one in the menu to see it bigger. Once a place is loaded, the menu also shows how long the city would take. The menu says **Custom** when your settings match none of the presets.
 
-The pictures are drawn on flat ground, so they leave out hills and prop scatter.
+The pictures show which ground each preset uses. Rough grass is terrain, with hills where the preset has them. Large blocks are part ground, and checkers are a base plate. The block lines and checkers are only in the pictures: the ground you get is plain green. The hills are an example, because yours come from the real place. Prop scatter is left out.
 
 | Preset | What you get |
 | --- | --- |
