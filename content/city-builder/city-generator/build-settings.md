@@ -6,13 +6,40 @@ description: Terrain, building detail, roads, props, walls and optional details 
 
 The build step is the same for a real place and a generated layout. Each heading below is a group in the dock.
 
+## Presets
+
+**Presets** is the first group. Pick one from the **Preset** menu and it sets the groups below, and the Roads and Rails tools to match. Nothing is built until you press the build button. Each preset has a picture of the same small city built with it. Point at one in the menu to see it bigger. Once a place is loaded, the menu also shows how long the city would take. The menu says **Custom** when your settings match none of the presets.
+
+The pictures are drawn on flat ground, so they leave out hills and prop scatter.
+
+| Preset | What you get |
+| --- | --- |
+| **Full quality** | Everything on: the Realistic bundle's detailed buildings with yards, real hills, painted ground, footpaths, cars, props and game stops. The slowest build, with the most parts. |
+| **High** | Facade buildings in mapped colors, real hills, painted ground, parked cars and street details. |
+| **Standard** | What a new dock starts with. Facade buildings on flat terrain, with trees, cars and street furniture. |
+| **Driving** | Smooth curves, real hills and clean curbs with no parked cars. Has game stops, such as gas stations and garages. |
+| **Cartoony** | The Cartoony bundle with pastel facades, on flat part ground. |
+| **Mobile** | Facade buildings from the Low detail bundle on a base plate, with a few trees and no small props. |
+| **Low poly** | Graybox buildings in mapped colors on a base plate, with a few trees. |
+| **Base plate** | Gray graybox buildings and plain roads on a base plate. No plants, props or sports fields. The fastest build. |
+
+Buildings follow the map's outlines in all of them. On a generated layout the presets leave the land alone, because you pick it in Step 1. They never change **Build with**, **Max count**, **Max stories**, the lane width or the walls.
+
+**Go back to my settings** undoes the preset and keeps anything you changed after it. Roads that already stand keep their look until you press **Apply to all roads** in the Roads dock.
+
+### Save your own settings
+
+Open **My saved settings**, type a name and press **Save my settings**. This keeps every setting of the City Generator, the Roads tool and the Rails tool. It leaves out the place, the tiles, where the city goes and the auto-upload switches. You can copy saved settings as text and send them to a friend, who pastes the text into **Preset text**.
+
+If your settings use a bundle you made yourself, the other place needs that bundle too. Without it, the dock keeps the bundle it had and tells you.
+
 ## The estimate
 
 Above the build button the dock shows an estimate: how many buildings and parts the city will have, and how long it takes to build. When the numbers are large it marks the build as a **Big build** and lists ways to lighten it:
 
 - **Facade** or **Graybox** buildings
 - **Mesh** roads, which use far fewer parts
-- a smaller rectangle, fewer blocks, or a lower **Max count**
+- fewer tiles, fewer blocks, or a lower **Max count**
 
 The time beside **Roads** includes shaping the ground under the streets. Untick **Roads** to see how much time that saves. **Ground paint** has a separate estimate. After a build, the plugin uses measured times to improve later estimates for the same settings.
 
@@ -20,10 +47,10 @@ The time beside **Roads** includes shaping the ground under the streets. Untick 
 
 | Setting | Options |
 | --- | --- |
-| **Ground** | The same three kinds as the road tools' [ground](../roads/ground.md). **Terrain** paints voxel terrain over the whole area, with water where the map or the layout has it. **Part ground** lays one plate under a flat city, or blocks and wedges under hills, with water as flat blue parts where the map or the layout has it. It builds faster and moves with the city. **On the surface (baseplate)** lays no ground at all: the city stands flat at its build height and whatever is already there shows between the lots. It is the fastest build. |
-| **Ground material** | Appears for **Part ground**. **Bundle** follows **Bundles → Plants → Ground**. Choose a material here to override it for this city. |
+| **Ground** | The same three kinds as the road tools' [ground](../roads/ground.md), and a base plate. **Terrain** paints voxel terrain over the whole area, with water where the map or the layout has it. **Part ground** lays one plate under a flat city, or blocks and wedges under hills, with water as flat blue parts where the map or the layout has it. It moves with the city. **Base plate** is one flat slab under the whole city, with water as flat blue parts. Roads do not cut into it, so it builds the fastest, but tunnels and underpasses are hidden under it. **On the surface (baseplate)** lays no ground at all: the city stands flat at its build height and whatever is already there shows between the lots. |
+| **Ground material** | Appears for **Part ground** and **Base plate**. **Bundle** follows **Bundles → Plants → Ground**. Choose a material here to override it for this city. |
 | **Ground color** and **Presets** | Click a preset, enter RGB values or click the color chip to open the picker. The first preset restores the original green. Color tints the material you chose. When editing a city on Part ground, the color and material update in place. Undo restores the previous appearance. |
-| **Land** | **Flat**, **Hills** from noise, or **Real**, which reads the place's real elevation. Real needs Terrain ground and a real place. On the surface is always flat. |
+| **Land** | **Flat**, **Hills** from noise, or **Real**, which reads the place's real elevation. Real needs Terrain ground and a real place. A base plate and On the surface are always flat. |
 | **Hill height**, **Hill spacing** | How far the hills rise and about how far apart they are. |
 | **Exaggerate** | Multiplies real elevation differences. 1 keeps the map's scale. |
 
@@ -95,6 +122,7 @@ Roads built as meshes have to be uploaded before the place is saved. See [mesh r
 | --- | --- |
 | **Parked cars** | On, cars stand in the curbside parking bays, picked from the bundle's list. Turn it off for a game with its own traffic. |
 | **Courtyard props** | On, apartment blocks get waste containers behind the sidewalk and transformer kiosks in their courtyards. |
+| **Sports fields and playgrounds** | On, the map's or the layout's pitches get goals and lines, and its playgrounds get swings. Off, that ground stays open and nothing is built on it. |
 | **Road details** | On, the roads get manholes down the lanes, patched and worn asphalt, and utility covers in the sidewalks. Off, the roads stay clean. |
 | **Prop scatter** | On, small props such as luggage, carts, paper, sandbags or tents are scattered once the street furniture is down. **Preset** picks which [Prop Scatter](../set-dressing.md) preset places them. |
 

@@ -14,7 +14,7 @@ If you only want a city and not a real one, set **Source** to **Generated**. It 
 
 ### The build is slow
 
-Build time grows with the number of buildings. The estimate above the build button says how long it will take. Pick a smaller rectangle or lower **Max count** first. To test a layout, set **Build as** to **Graybox**, then use **Change buildings** once the streets look right.
+Build time grows with the number of buildings. The estimate above the build button says how long it will take. Mark fewer tiles or lower **Max count** first. To test a layout, set **Build as** to **Graybox**, then use **Change buildings** once the streets look right.
 
 ### Some streets from the map are missing
 

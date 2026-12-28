@@ -38,19 +38,72 @@ The dock draws a map of the place's main roads, water and parks.
 
 ## Step 2: Select area
 
-Drag the rectangle over the part to build and resize it by its edges. Drag the map to look around, and double-click to send the rectangle there.
+A city is built from square or hexagon tiles, so it can have any outline.
+
+1. Press a **Quick select** number to mark that many tiles at once, all with buildings. They go round the tiles you have marked, or in the middle of the map when there are none.
+2. To mark tiles one by one, press **Mark tiles**. The map lies on the ground in the 3D view with the tiles drawn over it. The dock's map shows the same tiles.
+3. Click a tile to turn it on, and click it again to turn it off, on either map. Drag to do the same to several. On the dock's map, drag with the right mouse button to look around and scroll to zoom.
 
 | Setting | What it does |
 | --- | --- |
-| **Shape** | Holds the rectangle's width to depth while you drag. **Free** lets each side move alone. |
-| **Size** | The rectangle's long side. |
-| **Rotation** | Turns the rectangle on the map. The city is built with the rectangle square to the world, so streets along its sides come out along X and Z. |
-| **Align to streets** | Finds the main street direction inside the rectangle and turns it to match. |
-| **Round to** | The step the sides snap to: meters, studs, or off. |
+| **Quick select** | Marks 1, 9, 25, 49 or 81 squares, or 1, 7, 19, 37 or 61 hexagons. |
+| **Tile shape**, **Tile size** | The grid the tiles lie on. Changing either clears the marks. |
+| **Rotation** | Turns the tiles on the map about their own middle. The city is built with the tiles square to the world, so roads along them come out along X and Z. |
+| **Rotate to roads** | Finds the main road direction under the tiles and turns them to match. |
 
-Under **Position**, **Build at** is where the middle of the rectangle goes in the world, and **Set from camera** takes the ground under the middle of the view. **Show map on the ground** lays the map flat where the city will be built, at build size.
+The shape, size and rotation are fixed for a city once it is built.
 
-Under **Map detail**, press **Load detail**. The plugin fetches every street, building outline, land use and mapped tree inside the rectangle, and the map redraws with buildings colored by zone.
+**A click gives** picks what a tile gets when you turn it on. To change a tile that is already on, use its squares. New tiles and tiles that get more are hatched, and tiles you take away turn red.
+
+Each marked tile has three squares when you are close enough to see them.
+
+| Square | What the tile gets |
+| --- | --- |
+| **T** | Terrain only. |
+| **R** | Terrain and roads. |
+| **B** | Terrain, roads, buildings, plants and props. |
+
+A click on the highest marked square takes the tile down one level. The round **+** on the outline adds a ring of tiles all the way round.
+
+Once the map detail of a marked tile has loaded, it also says how many buildings and how much road the map has there. Under the buttons, **Tiles** adds these up for all marked tiles, with the time a build takes and how much of the roads one city can hold you have used. Past that limit the smallest streets are left out.
+
+| Key | What it does |
+| --- | --- |
+| **1**, **2**, **3** | Picks the level a click gives. |
+| **Shift** + drag | Takes tiles off. |
+| **G** | Adds a ring. |
+| **Backspace** | Undoes the last marks. |
+| **Esc** | Stops marking. |
+
+Streets and buildings load by themselves when you pause. Tiles that are still loading say so.
+
+To make a built city bigger, mark more tiles, or raise ones you have, and press **Add the new tiles**. Only those are built. The tiles you already have stay as they are, with everything you changed by hand.
+
+- Land runs about 100 m past the tiles and streets up to 90 m, to the next junction they meet. The next tile carries on from those ends, so the streets you have stay as they are.
+- A building on the edge of a tile is built whole, with whichever of its tiles you build first.
+- New tiles use the bundle and settings the city was built with.
+- One undo takes the new tiles away again.
+
+Tiles you lower or take away stay as they are until you press **Regenerate**. That builds the whole city again, so changes you made by hand are lost.
+
+Tiles only line up with the city where it was built. If the map has moved, press **Put the map back**.
+
+Cities made of tiles have no city walls and no road round the city. The map opens 1.6 km from the place in each direction. Mark tiles near its edge and more of it loads on that side, up to 8 km out.
+
+Under **Position**, **Set from camera** puts the map under the middle of the view. **Show map on the ground** lays it flat where the city will be built, at build size.
+
+#### Cities from earlier versions
+
+A city that an earlier version built from a rectangle opens as square tiles that cover it. Their size is fitted to the rectangle, so it can be an odd number of meters.
+
+- With the tiles left as they are, everything works as before. **Regenerate** builds the same rectangle again, walls and the road round the city included.
+- Mark more tiles and press **Add the new tiles** to make it bigger. New streets carry on from where the old ones stop. City walls are taken away, since they stand where the new tiles go. Ground you shaped by hand within 64 studs of the old edge can be laid again there.
+- **Regenerate** with tiles added or taken away builds the whole city from tiles, so its land runs on past them.
+- Cities from before October 9, 2026 lie the other way round on the map. Regenerate one before you add tiles to it.
+
+### Load the detail
+
+Under **Map detail**, press **Load detail**. The plugin fetches every street, building outline, land use and mapped tree under your tiles, and the map redraws with buildings colored by zone.
 
 Start small, and read the estimate in Step 3 before you build. A city holds at most 4,000 road segments. Over that, the plugin keeps the main roads and the streets that branch off them.
 
