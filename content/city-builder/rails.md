@@ -19,7 +19,7 @@ Use **Rails** to draw tracks and place trains. For a first route, draw a straigh
 
 **Straight tracks** decides what a plain click lays, as **Straight roads** does for roads. When it is on, the track first curves off the end of the last one, as gently as a train likes, then runs straight to your click. A click too close for that gets one curve instead. When it is off, the track curves on from the last one. Press **C** to switch it. Hold still before releasing to reverse it for one track.
 
-Ends snap to the ends of existing tracks. Start or end a track on the middle of another one to branch off it. The other track is cut in two there, so the three tracks meet at one point. The **Realistic** preset adds sleepers, fasteners and ballast. An end that joins nothing gets a buffer stop. Where a track meets a surface road, the plugin lays crossing panels and a pair of crossing signals.
+Ends snap to the ends of existing tracks. Start or end a track on the middle of another one to branch off it. The other track is cut in two there, so the three tracks meet at one point. The **Realistic** preset adds sleepers, fasteners and ballast. An end that joins nothing gets a buffer stop. Where a track meets a surface road, the plugin lays crossing panels and a pair of crossing signals. The road's lines end before the panels, with a stop line for the traffic coming from each side.
 
 ![A level crossing with crossing signals on both sides of the street and buffer stops on the tracks behind](./img/rails-crossing.jpg)
 
@@ -33,6 +33,16 @@ Ends snap to the ends of existing tracks. Start or end a track on the middle of 
 - **To split a double track**, join one single track to each line at its end. Any unconnected line keeps its buffer stop.
 - **To cross without joining**, continue through the other track and click beyond it. At the same height, the rails form a diamond. The train stays on its route. Avoid nearly parallel crossings and leave room between switches.
 - **To cross a road**, run the track through a surface street. The road can rise to meet the rails. When there is too little room for a ramp before a nearby junction, that junction can rise too. Check the approaches from street level.
+
+On a baseplate, where nothing fills the ground, a road that climbs up to 4.5 studs has gravel sloping down from both edges, so a car can drive back up. A higher road stands on walls.
+
+**Road crossings** in **Track** sets what is painted on roads the track crosses. Each track keeps its own choice, and **Restyle** changes it later.
+
+| Choice | What is painted |
+| --- | --- |
+| Lines up to the track | The road's own lines run on to the panels, at the track's angle. |
+| Yellow box | A yellow net between the stop lines, which stand further out. A side with a junction right behind it gets no net. |
+| White X with R R | The road's own lines, and an X between two R's in each lane before its stop line. It is left out where a junction is too near. |
 
 ## Height
 
