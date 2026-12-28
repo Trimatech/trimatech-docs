@@ -24,7 +24,11 @@ The plate uses as few parts as it can. Flat ground is one part per 2048 studs, s
 
 A road deep enough under a hill bores a tunnel, the same as on Terrain. The hill stays over the bore and steps up to it at each headwall.
 
-Where the natural ground is level, everything a city raises on it stands as a step: a lot's pad level with its sidewalk is a flat part with its side showing, not a slope. Only a rise deeper than the plate's slabs (4 studs) gets a bank.
+Buildings and parking lots leave the lawn at its natural height where the foundation or asphalt already reaches it. Where a gap would show, the support follows the footprint, including driveway edges and passages through buildings.
+
+Low roads use their own slab first. Where the slab falls short, the support follows the pavement. Above a rise of 4 studs, the ground gradually banks up to the road.
+
+For an existing city, use **Roads → Terrain → Shape ground across map** to rebuild Part ground from the saved roads and lot outlines.
 
 A city built on Part ground lays its rivers, lakes and sea as flat blue parts on the plate. Nothing is dug, so a flat city stays flat. Roads drawn across the water later still bridge it. A plate made in the Roads tool has no water.
 
