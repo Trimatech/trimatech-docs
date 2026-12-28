@@ -60,6 +60,6 @@ Give cars room to speed up. **New road length (studs)** sets how long the roads 
 - To change its speed or road, remove it and place it again.
 - One road meets each end, and it must run in straight. Another road can pass through a jump's gap or under a bridge if there is room. Anywhere else the tool refuses it.
 
-Loops, jumps and the other stunts are built of parts, on networks built as meshes too. Wheels then touch the exact shape you see, and there is nothing to upload. A spiral tower with three turns is about 3,000 parts. A jump is about 100.
+Loops, jumps and the other stunts follow the network's **Build with** choice. With **Parts**, short blocks follow the bends. A spiral tower with three turns is about 3,200 parts and a jump about 150. With **Mesh**, one smooth mesh covers the road, its rails and its paint. Wheels roll on invisible blocks underneath, so the part count stays high there too.
 
 The plugin does not add traffic. If your game has its own, a script can ask `stuntPath` for the line a car follows through each stunt.
