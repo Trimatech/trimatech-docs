@@ -68,9 +68,21 @@ Choose one or two lines under **Tracks**. Both lines share the same **Bed** sett
 - **Parts** is the default. It needs no upload.
 - **Mesh** joins the rails and the bed into a few long meshes. The bend has no seams, and the bed's texture follows the track round it. A 90° bend with a 300-stud radius takes about half the triangles. A long straight saves little.
 
-Upload meshes before you playtest, save or publish the place. Turn on **Upload meshes automatically** or click the **Upload** button above **Rebuild tracks**. Each 512 studs of detailed track is three meshes, and an upload takes about two seconds. After an edit, only the meshes that changed are uploaded again.
+Upload meshes before you playtest, save or publish the place. Turn on **Upload meshes automatically** or click the **Upload** button above **Rebuild tracks**. Each 512 studs of detailed track is three meshes at the normal length, and an upload takes about two seconds. After an edit, only the meshes that changed are uploaded again.
 
 Sleepers, switches and wires stay as they are. A bed with a [sleeper image](#repeat-a-sleeper-image) stays parts. If you save the place before uploading, the meshes come back empty. Click **Rebuild tracks** to make them again.
+
+#### Mesh length
+
+**Mesh length** sets how much track goes into one mesh: 512, 1,024 or 1,920 studs. A straight track 1,900 studs long is 12 meshes at the normal length and three at the longest.
+
+A mesh never runs from one track into the next, so tracks shorter than 512 studs gain nothing. A long mesh is drawn whole even when you see only its end, and its collision can be less exact on long bends. A bend with too many corners for one mesh is cut into shorter ones.
+
+#### Turn collision off
+
+Turn off **Solid rails and bed** when nobody needs to stand on the track. Players and cars then go through the rails and the bed to the ground below. Trains made with the plugin follow a path, so they still run. A train on physical wheels needs solid rails.
+
+Switches and road crossings stay solid, and so does a track built from parts.
 
 ### Track profile
 

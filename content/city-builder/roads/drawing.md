@@ -134,6 +134,22 @@ Changing the lane width lays every road in the place again when you press **Appl
 
 A mesh made in Studio is lost if you save the place before uploading it. Turn on **Upload meshes automatically**, or press **Upload** before you save. The dock counts the meshes still waiting. If road pieces come back empty after reopening a place, press **Rebuild them**.
 
+### Mesh size
+
+**Mesh size** joins the road surface in squares of 512, 1,024 or 2,048 studs. It shows under **Road settings → Advanced** and in the City Generator while **Build with** is **Mesh**. **Normal**, 512 studs, is the default and the smallest. The setting covers every road in the place. Click **Apply to all roads** to rebuild them at the new size.
+
+Bigger squares make fewer meshes to upload. How many depends on the roads. An open suburb went from 64 meshes to 16 at **Large** and 5 at **Largest**. A dense city block went from 63 to 39 at **Large**, because one mesh holds at most 20,000 triangles.
+
+Stay on **Normal** unless uploads take too long. With a bigger size:
+
+- **Collision can be off.** If Roblox refuses the exact collision, the mesh falls back to a rougher one, and that gets worse as meshes grow. Cars can hit bumps you can't see or sink into the road.
+- **Thin edges can look wrong.** Look for flickering, gaps or uneven shading along curbs and paint.
+- **Edits are slower.** One small edit rebuilds every mesh it touches. In our test it took two to ten times as long.
+- **Each edit uploads more.** The replaced meshes hold more of the road.
+- **More gets drawn.** Roblox draws a whole mesh when any part of it is in view.
+
+Drive over the roads after you switch. To go back, pick **Normal** and apply again.
+
 ## Undo
 
 Each road edit is one undo step. Removed pieces are kept out of sight until the undo history drops them, so Ctrl+Z brings a deleted road back exactly as it was.
