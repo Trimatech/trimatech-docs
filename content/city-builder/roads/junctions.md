@@ -46,6 +46,8 @@ What the tool lays is ordinary roads. Edit them afterwards like any other. On a 
 
 **Interchanges.** Overpass, diamond, cloverleaf, cloverleaf with loops only, trumpet and roundabout interchange.
 
+**Fun.** Loops, jumps, a wall ride, a spiral tower and ten more, on their own page: [Fun roads](./fun-roads.md).
+
 An interchange's highway and ramps have no sidewalks. **Guardrails**, on by default, stands a steel guardrail along both edges of each on the ground. The bridge keeps its concrete parapet. A cloverleaf's rails are about 13,600 parts, so switch it off for a lighter build. The preview at the cursor never shows them.
 
 ## Change how a junction is controlled
