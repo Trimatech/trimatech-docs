@@ -21,7 +21,7 @@ Any two roads that meet make a junction on their own. The **Junctions** tool is 
 ## Lay a junction
 
 1. Pick **Junctions** under **Action**.
-2. Pick a junction from the list and change its settings.
+2. Pick a junction from the list and change its settings. Picking one starts the road builder, and the list opens on your last pick next time.
 3. Click to place it.
 
 <img src={require("../img/dock-junctions.png").default} alt="The Junction settings card for a single-lane roundabout, with rows for the roads meeting, the road types, the diameter and the ring lanes" width="380" />
@@ -46,7 +46,7 @@ What the tool lays is ordinary roads. Edit them afterwards like any other. On a 
 
 **Interchanges.** Overpass, diamond, cloverleaf, cloverleaf with loops only, trumpet and roundabout interchange.
 
-**Fun.** Loops, jumps, a wall ride, a spiral tower and ten more, on their own page: [Fun roads](./fun-roads.md).
+Loops, jumps and other stunt roads have a list of their own: set **Click to** to **Fun**. See [Fun roads](./fun-roads.md).
 
 An interchange's highway and ramps have no sidewalks. **Guardrails**, on by default, stands a steel guardrail along both edges of each on the ground. The bridge keeps its concrete parapet. A cloverleaf's rails are about 13,600 parts, so switch it off for a lighter build. The preview at the cursor never shows them.
 

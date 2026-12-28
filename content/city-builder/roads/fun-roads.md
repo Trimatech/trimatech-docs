@@ -11,7 +11,7 @@ description: Lay loops, jumps, wall rides and other stunt roads for cars, and si
 ## Lay one
 
 1. Pick **Junctions** under **Action**.
-2. Type "fun" in the filter and pick one.
+2. Set **Click to** to **Fun** and pick a **Fun road**.
 3. Set the road and, where there is one, the car speed.
 4. Click open ground to place it.
 
