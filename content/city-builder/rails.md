@@ -61,6 +61,17 @@ In **Draw**, open **Track** to set up the next track. The cursor estimates how m
 
 Choose one or two lines under **Tracks**. Both lines share the same **Bed** setting. Choose ballast, concrete, grass or **None**. **Sleepers** can be wood or concrete. Turn on **Overhead wires** to add masts and a wire over each line.
 
+### Parts or Mesh
+
+**Build with** decides what the rails and the bed are made of. Every track keeps its own choice.
+
+- **Parts** is the default. It needs no upload.
+- **Mesh** joins the rails and the bed into a few long meshes. The bend has no seams, and the bed's texture follows the track round it. A 90° bend with a 300-stud radius takes about half the triangles. A long straight saves little.
+
+Upload meshes before you playtest, save or publish the place. Turn on **Upload meshes automatically** or click the **Upload** button above **Rebuild tracks**. Each 512 studs of detailed track is three meshes, and an upload takes about two seconds. After an edit, only the meshes that changed are uploaded again.
+
+Sleepers, switches and wires stay as they are. A bed with a [sleeper image](#repeat-a-sleeper-image) stays parts. If you save the place before uploading, the meshes come back empty. Click **Rebuild tracks** to make them again.
+
 ### Track profile
 
 Choose **Bed → None** to lay track directly on an existing surface. Keep the sleepers or choose **Detail → Rails only** for bare rails. **Bed height** and **Sleeper image** are hidden until you select a bed again. Your previous bed height and image are saved.
