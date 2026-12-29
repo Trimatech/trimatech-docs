@@ -18,7 +18,7 @@ The pictures show which ground each preset uses. Rough grass is terrain, with hi
 | **High** | Facade buildings in mapped colors, real hills, painted ground, parked cars and street details. |
 | **Standard** | What a new dock starts with. Facade buildings on flat terrain, with trees, cars and street furniture. |
 | **Driving** | Smooth curves, real hills and clean curbs with no parked cars. Has game stops, such as gas stations and garages. |
-| **Cartoony** | The Cartoony bundle with pastel facades, on flat part ground. |
+| **Cartoony** | The Cartoony bundle with simple facades in flat colors, on flat part ground. |
 | **Mobile** | Facade buildings from the Low detail bundle on a base plate, with a few trees and no small props. |
 | **Low poly** | Graybox buildings in mapped colors on a base plate, with a few trees. |
 | **Base plate** | Gray graybox buildings and plain roads on a base plate. No plants, props or sports fields. The fastest build. |
@@ -122,6 +122,7 @@ Roads built as meshes have to be uploaded before the place is saved. See [mesh r
 | --- | --- |
 | **Parked cars** | On, cars stand in the curbside parking bays, picked from the bundle's list. Turn it off for a game with its own traffic. |
 | **Courtyard props** | On, apartment blocks get waste containers behind the sidewalk and transformer kiosks in their courtyards. |
+| **Trees and bushes** | On, parks, yards and streets get the bundle's trees, bushes and rocks. Off, none are planted. Trees in road medians stay, since they belong to the road. |
 | **Sports fields and playgrounds** | On, the map's or the layout's pitches get goals and lines, and its playgrounds get swings. Off, that ground stays open and nothing is built on it. |
 | **Road details** | On, the roads get manholes down the lanes, patched and worn asphalt, and utility covers in the sidewalks. Off, the roads stay clean. |
 | **Prop scatter** | On, small props such as luggage, carts, paper, sandbags or tents are scattered once the street furniture is down. **Preset** picks which [Prop Scatter](../set-dressing.md) preset places them. |

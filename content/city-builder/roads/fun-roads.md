@@ -21,7 +21,7 @@ Each one comes with ordinary roads at its ends, so **Draw** can carry on from th
 
 | Fun road | What it does | Speed cars need, as first set |
 | --- | --- | --- |
-| Vertical loop | Upside down over the top, and out beside where you went in | 180 |
+| Vertical loop | Upside down over the top, and out beside where you went in | 300 |
 | Jump gap | A ramp, a gap and a ramp to land on, from either side | 150 |
 | Corkscrew | The road rolls right over once and comes out further to the side | 220 |
 | Loop crossroads | A loop on a bridge, with another road through underneath | 210 |
@@ -49,6 +49,7 @@ Give cars room to speed up. **New road length (studs)** sets how long the roads 
 ## Good to know
 
 - In a loop and a corkscrew, a car that goes in straight stays in its lane without steering.
+- A long car scrapes in a small loop. If yours does, raise **Car speed** to get a bigger one.
 - The two roads of a **Loop crossroads** and a **Jump crossroads** do not meet. To join them, draw a road between them.
 - The bowl and the funnel stand on the ground instead of being dug into it, so they also work on a baseplate.
 - Nothing joins the bowl to its ring road. Cars drive over the grass and up its side from anywhere.

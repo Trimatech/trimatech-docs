@@ -65,7 +65,7 @@ A small palette marks each picture you changed. Your changes stay when you pick 
 
 ### Recolor a model
 
-Press the palette button on a model's card. Each box is one color of the model. Click a box to swap that color everywhere on the model. The lamps of traffic lights keep their colors. A model that gets its colors from pictures has none to change.
+Press the palette button on a model's card. Each box is one color of the model. Click a box to swap that color everywhere on the model. The lamps of traffic lights keep their colors. A model that gets its colors from pictures has none to change. Track pieces and track signals have no palette button yet.
 
 New street lights and signs show on your roads at once, or with **Apply to all roads** when older roads still wait for a new look. Benches, trees and other city props change the next time you build the city.
 
