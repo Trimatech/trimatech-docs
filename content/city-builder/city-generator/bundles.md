@@ -79,7 +79,7 @@ Each type has its own color. **Concrete barriers** also covers the concrete edge
 
 ## Put changes on your roads
 
-Every change saves by itself. The next road, track, street light or model you place gets it. What you already have stays as it is until you press the button above the tabs. In the **Roads** tab the button is under the part you changed.
+Every change saves by itself. The next road, track, street light or model you place gets it. What you already have stays as it is until you press the button under the part you changed.
 
 | You changed | Press | What it does |
 | --- | --- | --- |
