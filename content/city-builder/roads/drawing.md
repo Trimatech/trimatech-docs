@@ -72,26 +72,28 @@ Pick **Upgrade**, then pick the new type under **Road**. Point at a segment to p
 
 ## Road style
 
-Open **Road settings**. It folds away once the place has roads. **Style** picks Realistic, Cartoony or Low detail. The style sets the materials and decides whether crosswalks, signals and island trees are drawn. The rows below it set the colors and materials of each part: road, sidewalks, curbs, islands and markings.
+The [bundle](../city-generator/bundles.md) sets how roads look. Press **Change road looks** in **Road settings**, or open **Bundles** and its **Roads** tab. **Style** picks Realistic, Cartoony or Low detail. The pictures below it set the colors and materials of each part: road, sidewalks, islands and their edges, markings, each type of guardrail, and walls and bridges. Colors you pick yourself stay when you change the style.
+
+**Road settings** holds how roads are built, such as the lane width.
 
 ### Use a custom material
 
-Open **Road settings → Road parts** and choose **Road**, **Sidewalks**, **Curbs** or **Islands**. The button with sliders beside each material list opens a small editor with three tabs: **Look**, **New material** and **Help**. You can also search the list by material name or base.
+Open **Bundles → Roads** and choose **Road**, **Sidewalks**, **Islands** or **Island edges**. The button with sliders beside **Look** opens a small editor with three tabs: **Look**, **New material** and **Help**. You can also search the list by material name or base.
 
-To try a wet asphalt finish, press the sliders button beside **Road** and open **New material**.
+To try a wet asphalt finish, click **Road**, press the sliders button and open **New material**.
 
 1. Choose **Asphalt** as the base and give the material a name. Select a textured part, MaterialVariant or SurfaceAppearance and click **Take from selection**. You can also paste Roblox image IDs. The **Help** tab links to the [Asset Manager](https://create.roblox.com/docs/projects/assets/manager) and [PBR map reference](https://create.roblox.com/docs/art/modeling/surface-appearance).
-2. Add a seamless color map. A normal map gives the asphalt relief. Darker areas of the roughness map look wetter. Leave metalness empty for asphalt. Leave **Keep current tint** off to preserve the artwork’s colors.
+2. Add a seamless color map. A normal map gives the asphalt relief. Darker areas of the roughness map look wetter. Leave metalness empty for asphalt. Leave **Keep the current color** off to preserve the artwork’s colors.
 3. Set **Studs per tile**. For mesh roads, enable **Follow road bends (Mesh)**. Adjust **Mesh tile (studs)** and **Rotation (°)** independently of the original material. A junction can have seams where roads meet. Parts and fallback wedges use the variant’s own world mapping.
-4. Choose **Create & use**. If the roads use Parts, **Switch roads to Mesh** appears under **Road parts** when alignment is active. **Apply to all roads** updates existing roads. Upload generated meshes before saving.
+4. Choose **Create & use**. If the roads use Parts, **Switch roads to Mesh** appears in **Road settings** when alignment is active. **Apply to all roads** updates existing roads. Upload generated meshes before saving.
 
-The **Look** tab changes tint, transparency, reflectance and shadow casting. **Find in Explorer** selects the installed material. To resize a variant independently, use **New material → Copy current**, give the copy a new name and adjust its tile size. Rebuild mapped roads after changing their source images.
+The **Look** tab changes color, transparency, reflectance and shadow casting. **Find in Explorer** selects the installed material. To resize a variant independently, use **New material → Copy current**, give the copy a new name and adjust its tile size. Rebuild mapped roads after changing their source images.
 
 **Save as preset** on the **Look** tab saves the draft in your plugin settings. Pick a **Saved** entry from any material list. If the place lacks the variant, **Restore** opens a filled-in form. Confirm with **Create & use**. The destination needs access to the images. [Sharing a bundle](../city-generator/bundles.md) can carry the definitions with it.
 
-**Like the selected part** copies a snapshot of the part’s appearance. The sample can be deleted. Keep the MaterialVariant in MaterialService. For child decals or textures, use **New material → Take from selection**. A custom island look also controls verges and hides **Island fill**.
+**Like the selected part** copies a snapshot of the part’s appearance. The sample can be deleted. Keep the MaterialVariant in MaterialService. For child decals or textures, use **New material → Take from selection**. An island look also controls grass verges, unless it is concrete.
 
-**Bridge color** supports the same finishes without road alignment. **Part ground**, **Plinth look** and the **Building Designer** use color, material and variant only. Picking a variant directly in Part ground or the Designer keeps the existing tint.
+**Bridge color** supports the same finishes without road alignment. **Part ground**, **Slab look** and the **Building Designer** use color, material and variant only. Picking a variant directly in Part ground or the Designer keeps the existing tint.
 
 ### Markings
 
@@ -108,11 +110,11 @@ The **Look** tab changes tint, transparency, reflectance and shadow casting. **F
 | **Center line only** | A white dashed center line and nothing else but crosswalks. |
 | **Unmarked** | Nothing. The asphalt stays bare. |
 
-A style change is not built until you apply it. **Apply to all roads** builds every road again with the new settings at once.
+New roads get a new style at once. **Apply to all roads** builds the roads you already have again, so they match.
 
 ## Lane width
 
-**Lane width**, under **Style**, sets how wide every traffic lane in the place is. The presets follow regional standards:
+**Lane width**, in **Road settings**, sets how wide every traffic lane in the place is. The presets follow regional standards:
 
 | Preset | Studs | Lane |
 | --- | --- | --- |

@@ -110,7 +110,7 @@ After a build, change one of these settings and **Change buildings** appears at 
 
 ## Roads
 
-**Style** sets the materials of the city's streets, and **Build with** picks parts or meshes. After a build, **Change roads** applies a new style to the city.
+**Lane width** sets how wide the lanes are, and **Build with** picks parts or meshes. The colors and materials of the streets are in the bundle: press **Change road looks** to open them. After a build, **Change roads** applies a new look to the city.
 
 Roads built as meshes have to be uploaded before the place is saved. See [mesh roads](../roads/drawing.md#mesh-roads).
 
@@ -134,7 +134,7 @@ Turn on **Enable walls** to keep players and vehicles inside the city. Choose a 
 
 | Setting | What it does |
 | --- | --- |
-| **Wall style** | **Bundle** uses the wall chosen in the bundle's Road tab. You can also pick concrete, chain-link fence, shipping containers, a quarantine wall, a landscape or an invisible barrier. Hover over a built-in style to see a sample. |
+| **Wall style** | **Bundle** uses the wall chosen in the bundle's Buildings tab. You can also pick concrete, chain-link fence, shipping containers, a quarantine wall, a landscape or an invisible barrier. Hover over a built-in style to see a sample. |
 | **Height** | How high the wall stands above the highest ground under each section. |
 | **Thickness** | For the concrete and invisible walls. A thin wall lets a fast car through, so keep it to a stud or more. |
 | **Distance from edge** | At 0 the boundary sits at the edge of the ground. Increase it to move the boundary toward the city. |

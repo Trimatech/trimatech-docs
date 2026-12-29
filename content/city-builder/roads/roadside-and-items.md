@@ -42,7 +42,7 @@ Pick **Details**, pick the item's button, and click the road. Clicking a placed 
 | Sign | The side of a road | A sign on the sidewalk, facing the traffic on that side. |
 | Driveway | The curb in front of a building or parking lot | A dropped curb with asphalt across the sidewalk. |
 
-To change the shelter model, edit the **Bus shelters** slot in the bundle’s **Road** tab. The **Realistic** bundle uses a large shelter at the curb and a narrow one behind a bus bay. Emptying it leaves the stop sign in place.
+To change the shelter model, edit the **Bus shelters** slot in the bundle’s **Street** tab. The **Realistic** bundle uses a large shelter at the curb and a narrow one behind a bus bay. Emptying it leaves the stop sign in place.
 
 The left picture above has a bus stop with **Bay with shelter**. The curb steps back into the sidewalk to make the pocket.
 
@@ -70,13 +70,13 @@ Three settings say where the model stands. The bundle keeps them, and each copy 
 
 A model can carry its place with it. Give it the attributes `RoadsideAnchor` (`curb`, `walk` or `back`), `RoadsideOffset`, `RoadsideFacing` (`road`, `along` or `away`), `RoadsideEvery` and `RoadsideStreets` (`all`, `main` or `side`, for [generated cities](#in-generated-cities)) before you add it, and the bundle takes those.
 
-**Repeat every** above 0 fills the whole side of the road you click as one row, a model every that many studs. The row grows and shrinks with its road. In **Edit**, click the row's disc to change its gap, its model or where it stands. If you split the road, the row stays with the part its disc is on. Near a junction the row ends a whole gap short of the corner rather than squeezing one more model in. A model can also keep a gap of its own, its **Default spacing** in the bundle's Road tab. **Repeat every** starts there when you pick that model.
+**Repeat every** above 0 fills the whole side of the road you click as one row, a model every that many studs. The row grows and shrinks with its road. In **Edit**, click the row's disc to change its gap, its model or where it stands. If you split the road, the row stays with the part its disc is on. Near a junction the row ends a whole gap short of the corner rather than squeezing one more model in. A model can also keep a gap of its own, its **Default spacing** in the bundle's Street tab. **Repeat every** starts there when you pick that model.
 
 ### Groups
 
 Select several models and press **Use 3 models as a group** to keep them as one entry. Each spot stands one of them and keeps it when the roads rebuild, so a row of trees is not the same tree over and over. The group stands where its first model says.
 
-Set the odds, add models or take them out on the group's card in the bundle's **Road** tab. Raising one model's odds only changes the spots it takes over. You can name a group there when you add it. The name can't change afterward, because the roads find the group by it.
+Set each model's **Chance**, add models or take them out under **Your models** in the bundle's **Street** tab. Raising one model's chance only changes the spots it takes over. You can name a group there when you add it. The name can't change afterward, because the roads find the group by it.
 
 ### When the roads change bundle
 
@@ -88,11 +88,11 @@ Keep a bundle while its models stand beside your roads or tracks. When you delet
 
 ### In generated cities
 
-On the model's card in the bundle's **Road** tab, **In generated cities** lets the City Generator stand it along the sidewalks by itself: on every street, on main streets or on local streets. It uses the card's **Default spacing**, or 80 studs at 0. It skips streets with no sidewalk, bridges and tunnels, and leaves room for street lights, bus stops, driveways and crossings. A city you already built changes when you regenerate it.
+On the model's card in the bundle's **Street** tab, **In generated cities** lets the City Generator stand it along the sidewalks by itself: on every street, on main streets or on local streets. It uses the card's **Default spacing**, or 80 studs at 0. It skips streets with no sidewalk, bridges and tunnels, and leaves room for street lights, bus stops, driveways and crossings. A city you already built changes when you regenerate it.
 
 Tracks use the same models. **Your model** in the rail builder's **Add** lists them, and a model you add there goes into the roads' bundle as well. See [rails](../rails.md#things-beside-the-track).
 
-Each copy is built from the model in the bundle's Models folder. To change a model, edit your own copy in Studio, select it and press **Update Kiosk in My Realistic**. That is the **Use** button: it says **Update** when the bundle already holds a model of that name, and keeps where the model stands. Every copy beside roads and tracks changes at once, in one undo step. Changes on a group's card, its odds and its models, show at once too. If you edit the model inside the bundle's Models folder instead, press **Update copies on roads and tracks** in the bundle's **Road** tab. Roads and tracks from before bundles held these models still find them in `ServerStorage.CityBuilderRoadModels`. The dock lists those as "saved before bundles", and picking one copies it into the bundle.
+Each copy is built from the model in the bundle's Models folder. To change a model, edit your own copy in Studio, select it and press **Update Kiosk in My Realistic**. That is the **Use** button: it says **Update** when the bundle already holds a model of that name, and keeps where the model stands. Every copy beside roads and tracks changes at once, in one undo step. Changes on a group's card, its odds and its models, show at once too. If you edit the model inside the bundle's Models folder instead, press **Update copies on roads and tracks** in the bundle's **Street** tab. Roads and tracks from before bundles held these models still find them in `ServerStorage.CityBuilderRoadModels`. The dock lists those as "saved before bundles", and picking one copies it into the bundle.
 
 ## Road signs
 
