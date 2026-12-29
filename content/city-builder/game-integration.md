@@ -24,12 +24,25 @@ What the copy leaves out or changes:
 - Building settings. Buildings become plain Models. A building stays as it was if its generator code is copied into the place.
 - Shadows on road tops.
 - The red `RoadWarnings` markers.
-- Buildings stream as whole Models (`ModelStreamingMode` is `Atomic`). With the default mode, Roblox sends every building's Model and folders to each player who joins, however far away it is.
+- The folders inside a building, one for each bay. Parts that carry on from each other and look the same become one part, such as a mullion that was cut at every floor. Parts with a MaterialVariant, a tag, an attribute of yours or anything inside them stay as they are. So do breakable buildings.
+- Buildings and props stream as whole Models (`ModelStreamingMode` is `Atomic`). With the default mode, Roblox sends every Model to each player who joins, however far away it is. In a LocalScript, a prop may therefore not be there yet. Use `CollectionService:GetInstanceAddedSignal`, as the scripts on this page do.
 - Raycasts hit a building's invisible collision blocks. In the editable city they hit the detailed parts instead. Tagged parts and breakable buildings still take raycasts.
 
 The dock lists instances, parts, shadow casters, attributes and saved data before and after. Terrain is shared by both and does not change.
 
 Changes you make to the copy itself are lost when you go back. Things you build beside it are kept.
+
+### Settings that save memory
+
+Set these once in the properties of `Workspace`:
+
+| Property | Value | Why |
+| --- | --- | --- |
+| `StreamingEnabled` | On | Players load only the part of the city near them. This saves far more than anything else here. |
+| `ModelStreamingBehavior` | `Improved` | Models left on the default mode are sent only when they are near. |
+| `StreamOutBehavior` | `Opportunistic` | Devices drop parts that are out of range, and not only when memory is already short. |
+
+If your game never rebuilds a building while it runs, you can also delete `ServerStorage.ProceduralSources` and `ServerStorage.CitySimulatorKit` from the copy of the place you publish. They hold the models buildings are made from, and only the server loads them. Keep them in the place you edit.
 
 ## Lights
 
