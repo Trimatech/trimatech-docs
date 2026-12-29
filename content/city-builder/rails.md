@@ -44,6 +44,17 @@ On a baseplate, where nothing fills the ground, a road that climbs up to 4.5 stu
 | Yellow box | A yellow net between the stop lines, which stand further out. A side with a junction right behind it gets no net. |
 | White X with R R | The road's own lines, and an X between two R's in each lane before its stop line. It is left out where a junction is too near. |
 
+A street light that would stand in front of a crossing signal or on the tracks moves along its road, so drivers can see the signal. It does not matter whether you draw the road or the track first. Lights and signs you place yourself stay where you put them.
+
+In **Play**, the crossing's lights and gates follow the trains:
+
+- With no train near, the lights are off and the gates are up. A place without a train looks like this all the time, and so does **Edit**.
+- About eight seconds before a train arrives, the lights start to flash. The gates come down two seconds later.
+- They stay down until the last car has passed. When several trains come, on one track or on two, they stay down until all have passed.
+- A train that stops before the crossing, at a platform for example, leaves it open until it is about to go on.
+
+The script inside each train does this. Crossings have no scripts of their own. For tracks and trains you already have, click **Rebuild tracks** once.
+
 ## Height
 
 **Follow** uses the surface under the track. Over water it runs straight from bank to bank and stays at least 6 studs above the water. **Slope** grades between its ends. **Hold** keeps the start height. Ends that join another track keep that track's height.

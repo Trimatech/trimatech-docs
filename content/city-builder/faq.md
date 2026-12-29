@@ -68,7 +68,7 @@ Roblox lets each building keep 1 KB of settings while the game runs, and some bu
 
 Not for roads, buildings or generated cities. With the default settings those are geometry, tags and attributes. Four things do add scripts, and only when you add them yourself:
 
-- A [train](./rails.md) carries the script that drives it.
+- A [train](./rails.md) carries the script that drives it. The same script works the lights and gates of the level crossings on its way.
 - A car from **Spawn Car** carries the scripts it needs to drive.
 - [Camera shots](./cinematic.md) that play in your game need a player script.
 - **Generator code** set to a copy in ServerStorage or ReplicatedStorage stores the code that rebuilds buildings.
