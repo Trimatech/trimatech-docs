@@ -41,8 +41,10 @@ The dock draws a map of the place's main roads, water and parks.
 A city is built from square or hexagon tiles, so it can have any outline.
 
 1. Press a **Quick select** number to mark that many tiles at once, all with buildings. They go round the tiles you have marked, or in the middle of the map when there are none.
-2. To mark tiles one by one, press **Mark tiles**. The map lies on the ground in the 3D view with the tiles drawn over it. The dock's map shows the same tiles.
-3. Click a tile to turn it on, and click it again to turn it off, on either map. Drag to do the same to several. On the dock's map, drag with the right mouse button to look around and scroll to zoom.
+2. The map also lies on the ground in the 3D view, with the same tiles drawn over it. You can mark tiles on either map as soon as the place has loaded.
+3. Click a tile to turn it on, and click it again to turn it off. Drag to do the same to several. On the dock's map, drag with the right mouse button to look around and scroll to zoom.
+
+Picking another tool, such as Studio's Select or Move, stops the marking in the 3D view. To go on, press **Mark tiles in the 3D view** or click a tile on the dock's map. After a build, marking goes on by itself, with the map laid out beside the city you have.
 
 | Setting | What it does |
 | --- | --- |
@@ -73,7 +75,7 @@ Once the map detail of a marked tile has loaded, it also says how many buildings
 | **Shift** + drag | Takes tiles off. |
 | **G** | Adds a ring. |
 | **Backspace** | Undoes the last marks. |
-| **Esc** | Stops marking. |
+| **Esc** | Stops marking in the 3D view. |
 
 Streets and buildings load by themselves when you pause. Tiles that are still loading say so.
 
