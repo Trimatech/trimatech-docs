@@ -67,7 +67,7 @@ A small palette marks each picture you changed. Your changes stay when you pick 
 
 Press the palette button on a model's card. Each box is one color of the model. Click a box to swap that color everywhere on the model. The lamps of traffic lights keep their colors. A model that gets its colors from pictures has none to change. Track pieces and track signals have no palette button yet.
 
-New street lights and signs show on your roads at once, or with **Apply to all roads** when older roads still wait for a new look. Benches, trees and other city props change the next time you build the city.
+The next one you place gets the new colors. The ones you already have keep theirs until you press **Apply to all roads**. For the trees, benches and buildings of a city, press **Apply to your city**.
 
 ### Change the guardrail color
 
@@ -79,9 +79,20 @@ Each type has its own color. **Concrete barriers** also covers the concrete edge
 
 ## Put changes on your roads
 
-Every change saves by itself. Models, such as another street light, show on your roads at once, unless older roads still wait for a new look. Then they wait too.
+Every change saves by itself. The next road, track, street light or model you place gets it. What you already have stays as it is until you press the button above the tabs. In the **Roads** tab the button is under the part you changed.
 
-A new color, material or style goes on the next road you draw. Older roads keep their look until you press **Apply to all roads**, which builds every road again. In a big city that takes a while. One undo puts the old looks back. That holds where a new road joins or crosses an old one too: the old road keeps its own colors, lines and models, and so does the junction. Switching between **Parts** and **Mesh**, or changing the lane width, keeps every road's look too.
+| You changed | Press | What it does |
+| --- | --- | --- |
+| A road color, material or style | **Apply to all roads** | Builds every road again. In a big city that takes a while. |
+| Street lights, signs, furniture or your own models | **Apply to all roads** | Changes only those things. |
+| Anything in the **Rails** tab | **Apply to all tracks** | Changes the tracks and what stands beside them. |
+| Buildings or plants of a generated city | **Apply to your city** | Puts the city's buildings, or its plants and street furniture, down again. |
+
+When both roads and tracks wait, the button in the Roads and Street tabs says **Apply to all roads and tracks**. Lots, parking lots and ground change when you press **Regenerate** in the City Generator. The wall changes with **Update walls** there.
+
+One undo puts the old looks back. Where a new road joins or crosses an old one, the old road keeps its own colors, lines and models, and so does the junction. A new street light beside an old road gets the new look. Switching between **Parts** and **Mesh**, or changing the lane width, keeps every road's look too.
+
+Picking another bundle works the same way. So does deleting one: the roads that use it keep their look until you apply another. For this the plugin keeps a copy of the old bundle in `ServerStorage.CityBuilderBundles`, in a folder named **Older versions**. It removes the copy once nothing uses it.
 
 If your roads use another bundle, the dock says which one. Press **Apply to all roads** to switch them.
 
@@ -140,7 +151,7 @@ When a list of road items holds more than one, each spot on a road keeps the ite
 
 ### Rails
 
-In the **Rails** tab, **Track pieces** changes the rails, sleepers, ballast and crossing decks. Pick **Rail kit**, **Low-poly rail kit**, **City Simulator kit** or **Plain parts**. This rebuilds drawn tracks. Each track keeps its own single or double layout, bed, sleeper choice and overhead wires.
+In the **Rails** tab, **Track pieces** changes the rails, sleepers, ballast and crossing decks. Pick **Rail kit**, **Low-poly rail kit**, **City Simulator kit** or **Plain parts**. New tracks get it. **Apply to all tracks** rebuilds the ones you have. Each track keeps its own single or double layout, bed, sleeper choice and overhead wires.
 
 | Rail kit | Plain parts |
 | :-: | :-: |

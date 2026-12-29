@@ -187,7 +187,7 @@ You can also work directly on the selected track.
 
 Press **Esc** or click outside a menu to close it and discard any pending changes. If the discs overlap, open **Visual indicators** and hide the ones you don't need.
 
-**Rebuild tracks** lays every track again. To replace a model everywhere it appears, select the updated model in Studio and choose **Update** in the **Your model** menu. See [your own models](roads/roadside-and-items.md#your-own-models).
+**Rebuild tracks** lays every track again. To replace a model everywhere it appears, select the updated model in Studio and choose **Update** in the **Your model** menu. New copies use it, and **Apply to all tracks** in the bundle's **Rails** tab changes the rest. See [your own models](roads/roadside-and-items.md#your-own-models).
 
 **Remove** deletes the track you click, with everything that stands beside it.
 

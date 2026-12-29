@@ -80,11 +80,11 @@ Set each model's **Chance**, add models or take them out under **Your models** i
 
 ### When the roads change bundle
 
-Each copy remembers the bundle it came from. Switch the roads to another bundle, and a model the new bundle has under the same name takes the old one's place. A model it doesn't have stays as it is. So if your low-poly and your detailed bundle both hold a "Kiosk", switching between them swaps every kiosk, beside roads and tracks alike.
+Each copy remembers the bundle it came from. Switch the roads to another bundle and press **Apply to all roads**, and a model the new bundle has under the same name takes the old one's place. A model it doesn't have stays as it is. So if your low-poly and your detailed bundle both hold a "Kiosk", switching between them swaps every kiosk, beside roads and tracks alike.
 
 The dock's **Model** list keeps a model that still stands from the old bundle, marked like "Oak group (from My Realistic)". Pick it to place more of it without switching back. The Edit tool's **Your models…** lists it the same way.
 
-Keep a bundle while its models stand beside your roads or tracks. When you delete one, the dock says in how many places they stand. Those copies stay until the next rebuild, then they are gone.
+Keep a bundle while its models stand beside your roads or tracks. When you delete one, the dock says in how many places they stand. Those copies can go away the next time the roads or tracks are rebuilt.
 
 ### In generated cities
 
@@ -92,7 +92,7 @@ On the model's card in the bundle's **Street** tab, **In generated cities** lets
 
 Tracks use the same models. **Your model** in the rail builder's **Add** lists them, and a model you add there goes into the roads' bundle as well. See [rails](../rails.md#things-beside-the-track).
 
-Each copy is built from the model in the bundle's Models folder. To change a model, edit your own copy in Studio, select it and press **Update Kiosk in My Realistic**. That is the **Use** button: it says **Update** when the bundle already holds a model of that name, and keeps where the model stands. Every copy beside roads and tracks changes at once, in one undo step. Changes on a group's card, its odds and its models, show at once too. If you edit the model inside the bundle's Models folder instead, press **Update copies on roads and tracks** in the bundle's **Street** tab. Roads and tracks from before bundles held these models still find them in `ServerStorage.CityBuilderRoadModels`. The dock lists those as "saved before bundles", and picking one copies it into the bundle.
+Each copy is built from the model in the bundle's Models folder. To change a model, edit your own copy in Studio, select it and press **Update Kiosk in My Realistic**. That is the **Use** button: it says **Update** when the bundle already holds a model of that name, and keeps where the model stands. The next copies you place are the new model. Press **Apply to all roads and tracks** to change the ones you already have, in one undo step. Changes on a group's card, its odds and its models, work the same way. If you edit the model inside the bundle's Models folder instead, press **Update placed copies** in the bundle's **Street** tab. Roads and tracks from before bundles held these models still find them in `ServerStorage.CityBuilderRoadModels`. The dock lists those as "saved before bundles", and picking one copies it into the bundle.
 
 ## Road signs
 
