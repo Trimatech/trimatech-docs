@@ -26,7 +26,7 @@ Each one comes with ordinary roads at its ends, so **Draw** can carry on from th
 | Corkscrew | The road rolls right over once and comes out further to the side | 220 |
 | Loop crossroads | A loop on a bridge, with another road through underneath | 210 |
 | Jump crossroads | One road jumps over another | 175 |
-| Wall ride | A bend that leans 66 degrees, so you drive on the wall | 170 |
+| Wall ride | A bend that leans up to 66 degrees, so you drive on the wall | 100 |
 | Roller coaster road | Three hills with a swerve each way | Any. Over 150, wheels leave the road |
 | Half-pipe road | A flat road with curved sides to swing up on | Any |
 | Spiral tower | Winds up a tower and leaves on a high road | Any |
@@ -44,11 +44,24 @@ Speeds are in studs per second, for Roblox's normal gravity of 196.2.
 
 The message in the dock says how fast cars must go for the one you are about to place. Loops and corkscrews include 10% for what a car loses on the way up. Test with your own car, because a weak engine loses more.
 
-Give cars room to speed up. **New road length (studs)** sets how long the roads at the ends are.
+Give cars room to speed up. New roads at the ends are 200 studs long, which is too short for most loops and jumps. The dock then says how much straight road cars need first. Raise **New road length (studs)**, or draw a longer road in front.
+
+The plugin's own car gets this fast from a stand:
+
+| Straight road | Speed |
+| --- | --- |
+| 200 studs | 110 |
+| 400 studs | 150 |
+| 500 studs | 175 |
+| 1,000 studs | 235 |
+
+At 240 that car got round a loop set for 300 in all 10 tries, though the dock asks for 300. The dock's number is for a car with Roblox's full gravity. The plugin's car has lighter gravity of its own, so it needs less.
 
 ## Good to know
 
 - In a loop and a corkscrew, a car that goes in straight stays in its lane without steering.
+- A wall ride needs steering, like any bend. Come in much faster than its speed and the car runs wide into the outer wall.
+- A short bend or a wide road leans less in a wall ride. That gives cars room to lean over and back without being thrown off.
 - A long car scrapes in a small loop. If yours does, raise **Car speed** to get a bigger one.
 - The two roads of a **Loop crossroads** and a **Jump crossroads** do not meet. To join them, draw a road between them.
 - The bowl and the funnel stand on the ground instead of being dug into it, so they also work on a baseplate.
