@@ -34,11 +34,13 @@ Find the place one of three ways.
 
 Six quick picks under the search skip the typing: Amsterdam, Tallinn, Paris, New York, Pärnu and Malé.
 
-The dock draws a map of the place's main roads, water and parks.
+The dock draws a map of the place's main roads, water and parks. The same map is laid on the ground, and the 3D view zooms to it.
 
 ## Step 2: Select area
 
 A city is built from square or hexagon tiles, so it can have any outline.
+
+A new place opens with nine squares, or seven hexagons, marked in its middle. Keep them or change them. When their streets have loaded and most run the same way, the tiles turn once to line up with them, and a notification says by how much. Tiles you have already changed stay as they are, and so do tiles over a tangle of streets. Press **0°** to turn them back.
 
 1. Press a **Quick select** number to mark that many tiles at once, all with buildings. They go round the tiles you have marked, or in the middle of the map when there are none.
 2. The map also lies on the ground in the 3D view, with the same tiles drawn over it. You can mark tiles on either map as soon as the place has loaded.
