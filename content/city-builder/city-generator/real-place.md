@@ -134,7 +134,33 @@ The generator works in this order.
 
 Where OpenStreetMap provides enough detail, the generator places traffic signals, stop and yield signs on the relevant approaches, crosswalks, speed limits and speed bumps. It also reads supported traffic sign codes. Directions to an airport or city center can appear on overhead signs when the destination is known.
 
+Bus lanes and bus stops come from the map too. A bus lane is painted beside the curb it runs along, on roads that keep a lane for cars. A bus lane in the middle of a road, or one that runs against a one-way street, is left out. A bus stop stands on its own side of the street, moved a little where a junction, crosswalk or driveway is in the way. It gets a shelter when the map says it has one and no lot is in the way. Where the map has no bus stop within 500 m, big roads get made-up ones.
+
+Bike lanes painted on the real road are painted on yours, and the road is laid wider so cars keep their lanes. Bike tracks behind the curb are left out. Parking follows the map as well: parking spaces on the sides it lists, and none on a street where it says parking is not allowed. A narrow street with parking on both sides gets it on one, so cars can still pass. Side streets the map says nothing about get a made-up row of parked cars.
+
+Turn lanes follow the map too. Where it says which way each lane goes at a junction, the arrows on the road say the same, and a two-way road may give more of its lanes to the side that needs them. Where the lanes or streets in your city do not match the map, the junction keeps the arrows City Builder picks. Change any of them in **Roads → Edit**.
+
+Where the map shows more lanes at a junction than the street has, City Builder makes the end of the street wider and adds the missing turn lanes. A short street gets wider all the way along. The street stays as it is when there is no room, on bridges and in tunnels, and on most roads with an island in the middle.
+
 The bundle’s [sign pack](./bundles.md#plants-and-props) chooses local sign faces and speed units. Map coverage varies. Check the junction in **Roads → Edit** and use the [road controls](../roads/editing.md#items-on-the-road) to move a crossing or add missing signs and speed bumps.
+
+## Squares and walking paths from the map
+
+Squares on the map are paved and kept open. Only buildings that are really there stand on them. Tick **Footpaths** to lay the real walking paths from the map, including paths through parks and between buildings. A path stops at buildings and water, and joins the sidewalk where it meets a street. If the map shows no path through an open block, City Builder makes one up.
+
+## Benches, hedges and fences from the map
+
+Benches, trash cans, fire hydrants and mailboxes stand where the map has them, using the models in your bundle. Bike racks stand there too, as a row of City Builder's own bike stands, one for every two bikes the map gives and 8 at most. One that would stand in a road or a building moves up to 3 m, or is left out. Within 150 m of a real one, the plugin does not make up more of the same kind. Lights in parks and squares come from the map too, if your bundle has street lights from the plugin's own set.
+
+Hedges, fences and walls follow the map and the ground. They stop at roads, sidewalks, building lots, driveways, water and train tracks, and leave a gap where a path goes through. A fence is made of rails, wooden boards or wire mesh, as the map says, and of rails when it does not. Hedges need a bush in your bundle, and go away when **Trees and bushes** is off.
+
+## Gas stations from the map
+
+A gas station on the map gets City Builder’s own gas station model, within 60 m of the real spot. It needs a straight, level street with about 30 m of free curb, so on short blocks it is left out. It stands even when **Game stops** is off, but not in a graybox city. With **Game stops** on, no other gas stations are made up once a real one stands.
+
+## Tram tracks from the map
+
+If the place has trams, the city gets their tracks. In a street, the rails sit in the road and follow its lanes. Away from streets, they run on a bed of their own, and no buildings or trees are put on it. A track is left out where it can't fit, such as over water. You'll find the tracks in the city's `Tramways` folder, and you can delete any you don't want. If you move a road later, its tram tracks stay where they were.
 
 ## Freeways
 
