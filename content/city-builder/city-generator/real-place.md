@@ -134,7 +134,7 @@ The generator works in this order.
 
 Where OpenStreetMap provides enough detail, the generator places traffic signals, stop and yield signs on the relevant approaches, crosswalks, speed limits and speed bumps. It also reads supported traffic sign codes. Directions to an airport or city center can appear on overhead signs when the destination is known.
 
-Bus lanes and bus stops come from the map too. A bus lane is painted beside the curb it runs along, on roads that keep a lane for cars. A bus lane in the middle of a road, or one that runs against a one-way street, is left out. A bus stop stands on its own side of the street, moved a little where a junction, crosswalk or driveway is in the way. It gets a shelter when the map says it has one and no lot is in the way. Where the map has no bus stop within 500 m, big roads get made-up ones.
+Bus lanes and bus stops come from the map too. A bus lane is painted beside the curb it runs along, on roads that keep a lane for cars. A bus lane in the middle of a road, or one that runs against a one-way street, is left out. A bus stop stands on its own side of the street, moved a little where a junction, crosswalk or driveway is in the way. It gets a shelter when the map says it has one and no lot is in the way. Where the map has no bus stop within 500 m, big roads get made-up ones. Bus lanes have "BUS" painted in them, and bike lanes have a bike symbol.
 
 Bike lanes painted on the real road are painted on yours, and the road is laid wider so cars keep their lanes. Bike tracks behind the curb are left out. Parking follows the map as well: parking spaces on the sides it lists, and none on a street where it says parking is not allowed. A narrow street with parking on both sides gets it on one, so cars can still pass. Side streets the map says nothing about get a made-up row of parked cars.
 
@@ -160,7 +160,7 @@ A gas station on the map gets City Builder’s own gas station model, within 60 
 
 ## Tram tracks from the map
 
-If the place has trams, the city gets their tracks. In a street, the rails sit in the road and follow its lanes. Away from streets, they run on a bed of their own, and no buildings or trees are put on it. A track is left out where it can't fit, such as over water. You'll find the tracks in the city's `Tramways` folder, and you can delete any you don't want. If you move a road later, its tram tracks stay where they were.
+If the place has trams, the city gets their tracks. In a street, the rails sit in the road and follow its lanes. Away from streets, they run on a bed of their own, and no buildings or trees are put on it. A track is left out where it can't fit, such as over water. Overhead wires hang above the tracks from poles on the sidewalks, unless the map says the trams run without wires. Tram stops from the map stand on the sidewalk beside the track. If a bus stops at the same spot, they share one stop. You'll find the tracks in the city's `Tramways` folder, and you can delete any you don't want. The wires and poles are in `Props`. If you move a road later, its tram tracks stay where they were.
 
 ## Freeways
 
