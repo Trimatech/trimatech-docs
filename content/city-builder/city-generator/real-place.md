@@ -115,7 +115,7 @@ Start small, and read the estimate in Step 3 before you build. A city holds at m
 
 The build step's settings are covered in [build settings](./build-settings.md). The defaults give a detailed city on flat Terrain.
 
-Press **Generate city**. The dock shows the stage it is on, the progress and the time left.
+Press **Generate city**. The dock folds its settings away and opens **Build progress**, which lists each step with its time and shows how long is left. When the build ends, its report is there too. Open **Step 3** again to change settings.
 
 The generator works in this order.
 
