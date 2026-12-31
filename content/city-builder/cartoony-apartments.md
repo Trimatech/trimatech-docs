@@ -19,6 +19,21 @@ In **Buildings → Cartoony apartments**, pick a preset and click beside a road.
 
 *The same building with different names and styles. Clearing the name brings back the smaller ground-floor window.*
 
+### Choose a sign
+
+**Sign style** changes how the shop sign is built. **Auto** looks at the name first, so a hotel gets neon and a bank gets thick raised letters. Other names get a style picked from the name and the building's **Style**. The same pair always gives the same sign, also after you resize the building.
+
+| Sign style | What you get |
+| --- | --- |
+| Painted wood | Gold capitals on a dark wooden board, under a ledge with lamps |
+| Light box | A white lit box with a bold name and a colored band |
+| Raised letters | Thick letters standing off a pale stone board |
+| Hanging sign | A cream board over the window and a round sign on an iron bracket beside the door |
+| Neon lights | Glowing letters and tubes on a dark panel |
+| Movie lights | A yellow frame with light bulbs, as on a cinema |
+
+**Small sign text** adds a second line, such as "Fresh bread" or a street number. Long names get smaller letters so they stay on the board. The colors come from the building's **Style**.
+
 Corner shop starts with opaque glass, a closed entrance and no upper floors inside. For a shop players can enter, enable **Open entrance**, **Floors** and **See-through windows**. Add **Stairs** for access upstairs. Transparent door panes alone leave the doorway blocked.
 
 ## Skyline tower
@@ -43,6 +58,8 @@ For a street of background buildings, select the apartments and click **Exterior
 | --- | --- | --- |
 | Style | `Style` | Choose from 18 palettes with coordinated walls, trim, awnings and roof details. The original styles are Maple, Mint and Bluebell. |
 | Shop name | `ShopName` | Text for the shop sign. Leave blank for a residential entrance. |
+| Sign style | `SignStyle` | How the shop sign is built: `Auto`, `Painted`, `LightBox`, `Letters`, `Hanging`, `Neon` or `Marquee`. Used only with a shop name. |
+| Small sign text | `SignLine` | A short second line on the shop sign. Leave blank for the name alone. |
 | See-through windows | `Windows` | Controls the glass in both windows and fixed doors. Turn off for opaque blue glass. The recessed frames, awnings, balconies and flower boxes stay in place. |
 | Rescue windows | `RescueWindows` | Open the +X end above the ground floor and add yellow frames with invisible collision guards. These openings stay clear even with tinted glass. |
 | Open entrance | `Entrance` | Turn off to fit a fixed double door with recessed panes and handles mounted on the solid centre stiles. The door blocks players even with clear glass. The canopy and lamps stay in place. |
