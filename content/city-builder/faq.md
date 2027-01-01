@@ -4,6 +4,14 @@ sidebar_position: 11
 description: Common questions about maps, lights, performance, old places and assets.
 ---
 
+## Before you buy
+
+### Is there a demo or a trial?
+
+There is a playable demo: [City Builder Demos](https://www.roblox.com/games/104065693010388/City-Builder-Demos) on Roblox. You can drive through New York, San Francisco and City Islands, all made with the plugin, and see how they look and run on your own device.
+
+There is no trial version. The demo has the finished cities, not the plugin's tools.
+
 ## City Generator
 
 ### The map does not load

@@ -12,6 +12,8 @@ City Builder is a Roblox Studio plugin for making cities. You can draw one road 
 
 [Get City Builder on the Creator Store](https://create.roblox.com/store/asset/136382184501618).
 
+[Play the demo on Roblox](https://www.roblox.com/games/104065693010388/City-Builder-Demos) to drive around cities made with the plugin. The plugin's own tools are not in the demo.
+
 <video src={require("./img/hero-orbit.mp4").default} poster={require("./img/hero-orbit-poster.jpg").default} autoPlay loop muted playsInline controls style={{ width: "100%", borderRadius: 8 }} />
 
 *A generated city: 35 blocks with a river, a coast and roundabouts where the avenues cross.*
