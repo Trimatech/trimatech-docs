@@ -32,6 +32,7 @@ The map servers Studio may name in its prompt:
 | `overpass-api.de` and `overpass.private.coffee` | The same OpenStreetMap data, straight from public OpenStreetMap servers. |
 | `nominatim.openstreetmap.org` | The place search in Step 1. |
 | `s3.amazonaws.com` | Ground heights, from the Terrain Tiles open data set. |
+| `data.geopf.fr` | Finer ground heights and building heights for France and Monaco, from the survey of the French mapping agency, IGN. |
 
 The plugin sends the map area you picked and the place name you typed. It sends nothing about you or your place file.
 
