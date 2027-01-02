@@ -50,12 +50,14 @@ Picking another tool, such as Studio's Select or Move, stops the marking in the 
 
 | Setting | What it does |
 | --- | --- |
-| **Quick select** | Marks 1, 9, 25, 49 or 81 squares, or 1, 7, 19, 37 or 61 hexagons. |
+| **Quick select** | Marks 1, 9, 25, 49 or 81 squares, or 1, 7, 19, 37 or 61 hexagons. A red number is bigger than any city we have timed, and Studio may run out of memory. |
 | **Tile shape**, **Tile size** | The grid the tiles lie on. Changing either clears the marks. |
 | **Rotation** | Turns the tiles on the map about their own middle. The city is built with the tiles square to the world, so roads along them come out along X and Z. |
 | **Rotate to roads** | Finds the main road direction under the tiles and turns them to match. |
 
 The shape, size and rotation are fixed for a city once it is built.
+
+**What this city costs** shows what the marked tiles need: memory, build time and mesh uploads. A bigger city needs more of each. Yellow means a lot, and red means the city may be too big. Roads built with **Parts** need no uploads but take more memory than **Mesh** roads. The upload count is the least to expect, because bridges and dense streets add more.
 
 **A click gives** picks what a tile gets when you turn it on. To change a tile that is already on, use its squares. New tiles and tiles that get more are hatched, and tiles you take away turn red.
 
@@ -69,7 +71,7 @@ Each marked tile has three squares when you are close enough to see them.
 
 A click on the highest marked square takes the tile down one level. The round **+** on the outline adds a ring of tiles all the way round.
 
-Once the map detail of a marked tile has loaded, it also says how many buildings and how much road the map has there. Under the buttons, **Tiles** adds these up for all marked tiles, with the time a build takes and how much of the roads one city can hold you have used. Past that limit the smallest streets are left out.
+Once the map detail of a marked tile has loaded, it also says how many buildings and how much road the map has there. Under the buttons, **Tiles** adds these up for all marked tiles, and shows how much of the roads one city can hold you have used. Past that limit the smallest streets are left out.
 
 | Key | What it does |
 | --- | --- |
